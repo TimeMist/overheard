@@ -69,6 +69,15 @@ const App = () => {
     setMessage({ appearance: 'success', text: `Demo backlog ready: ${r.created} of ${r.total} tickets created (the rest already existed). Matching: ${r.extraction}.` });
   });
   const regroup = () => run(async () => { const r = await invoke('regroup'); setMessage({ appearance: 'info', text: `Regrouping: ${r.extraction}.` }); });
+  const fileBug = (c) => run(async () => {
+    const r = await invoke('fileGroupAsBug', { groupId: c.id });
+    setMessage({ appearance: 'success', text: `Filed ${r.key}: ${c.title}.` });
+  });
+  const linkGroup = (c, key) => run(async () => {
+    await invoke('linkGroup', { groupId: c.id, ticketKey: key });
+    setMessage({ appearance: 'success', text: key ? `Linked “${c.title}” to ${key}.` : `Removed the link from “${c.title}”.` });
+  });
+  const ticketOptions = [{ label: 'No ticket', value: '' }, ...(state?.tickets ?? []).map((t) => ({ label: `${t.key}: ${t.summary}`, value: t.key }))];
   const loadDemo = (slug) => run(async () => {
     await invoke('setAppId', { appId: `demo:${slug}` });
     setMessage({ appearance: 'info', text: fetchMessage(await invoke('ingestNow')) });
@@ -83,7 +92,18 @@ const App = () => {
       { key: 'reviews', content: String(c.reviews) },
       { key: 'negative', content: String(c.negative) },
       { key: 'quote', content: <Stack space="space.050">{c.quotes.slice(0, 2).map((q, n) => <Text key={n}>{`“${q}”`}</Text>)}</Stack> },
-      { key: 'ticket', content: c.ticket ? <Stack space="space.050"><Link href={`/browse/${c.ticket.key}`} openNewTab>{c.ticket.key}</Link><Text>{c.ticket.summary}</Text></Stack> : <Text>—</Text> },
+      { key: 'ticket', content: (
+        <Stack space="space.050">
+          {c.ticket && <Link href={`/browse/${c.ticket.key}`} openNewTab>{c.ticket.key}</Link>}
+          {c.ticket && <Text>{c.ticket.summary}{c.manual ? ' (linked by you)' : ''}</Text>}
+          {!c.ticket && state?.project && <Button onClick={() => fileBug(c)} isDisabled={busy}>File as bug</Button>}
+          {state?.project && (
+            <Select aria-label={`Link “${c.title}” to a Jira ticket`} options={ticketOptions} isDisabled={busy} spacing="compact"
+              value={ticketOptions.find((o) => o.value === (c.ticket?.key ?? '')) ?? null}
+              placeholder="Link to a ticket" onChange={(o) => o && o.value !== (c.ticket?.key ?? '') && linkGroup(c, o.value || null)} />
+          )}
+        </Stack>
+      ) },
       { key: 'status', content: STATUS[c.status] ? <Lozenge appearance={STATUS[c.status][0]}>{STATUS[c.status][1]}</Lozenge> : <Text>Pick a Jira space</Text> },
       { key: 'reply', content: <Text>{c.reply ?? (c.status === 'possible' || c.status === 'caused' ? 'Check the match before replying.' : '—')}</Text> },
       { key: 'latest', content: dateOf(c.latest) },

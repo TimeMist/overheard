@@ -6,9 +6,9 @@ import {
   migrate, getSetting, setSetting, upsertReviews, latestReviews, unextractedReviews, saveIssues,
   extractionProgress, addUsage, usageOn, deleteAppData, clusterList, unclusteredIssues, createCluster, assignIssue,
   unclusteredCount, topClusters, resetClusters, clusterSummaries, mergeClusters,
-  replaceTickets, ticketsFor, clearMatches, unmatchedGroups, saveMatch,
+  replaceTickets, ticketsFor, clearMatches, unmatchedGroups, saveMatch, groupForFiling, upsertTicket,
 } from './db';
-import { listProjects, fetchBacklog, loadDemoBacklog } from './jira';
+import { listProjects, fetchBacklog, loadDemoBacklog, fileBug } from './jira';
 import { matchUntilDone } from './match';
 import { playerStatus } from './status';
 import { draftReply } from './reply';
@@ -44,9 +44,13 @@ async function withStatuses(clusters) {
   return clusters.map((c) => {
     const checked = c.matched !== null && c.matched !== undefined; // a match row exists, even if it says "no ticket"
     const ticket = c.ticket_key ? tickets.get(c.ticket_key) : null;
+    // Linked to a ticket the cache can't see yet (just created, or not synced): never fall back to "New".
+    if (c.ticket_key && !ticket) {
+      return { ...c, manual: Boolean(Number(c.manual)), ticket: { key: c.ticket_key, summary: 'Syncing from Jira…' }, status: 'checking', reply: null };
+    }
     const match = ticket ? { relation: c.relation, confidence: Number(c.confidence) } : null;
     const status = !project ? 'no project' : (ticket || checked) ? playerStatus(match, ticket, dateOf(c.latest)) : 'checking';
-    return { ...c, ticket: ticket ? { key: ticket.key, summary: ticket.summary } : null, status, reply: draftReply(status, ticket) };
+    return { ...c, manual: Boolean(Number(c.manual)), ticket: ticket ? { key: ticket.key, summary: ticket.summary } : null, status, reply: draftReply(status, ticket) };
   });
 }
 
@@ -94,6 +98,7 @@ resolver.define('getState', async () => {
     unmatched: source && (await getSetting('jiraProjectKey')) ? (await unmatchedGroups(appKey(source), 1)).length : 0,
     clusters: source ? await withStatuses(await topClusters(appKey(source))) : [],
     project: await getSetting('jiraProjectKey'),
+    tickets: await (async () => { const k = await getSetting('jiraProjectKey'); return k ? (await ticketsFor(k)).map((t) => ({ key: t.key, summary: t.summary })) : []; })(),
     extracting: Number(await getSetting('extractLockUntil')) > Date.now(),
     tokensToday: usage.input + usage.output,
     tokenCap: DAILY_TOKEN_CAP,
@@ -126,6 +131,38 @@ resolver.define('getTicketImpact', async ({ context }) => {
     groups: linked.map((g) => ({ id: String(g.id), title: g.title, reviews: g.reviews, negative: g.negative,
       status: g.status, quotes: g.quotes.slice(0, 2), reply: g.reply })),
   };
+});
+
+const gameName = (source) => (isDemo(source) && DEMO_GAMES[source.slice(5)] ? `${DEMO_GAMES[source.slice(5)].game.name} (demo game)` : `Steam app ${source}`);
+
+// File a group players report as a Jira bug. Refuses if the group already has a ticket, so it's never filed twice.
+resolver.define('fileGroupAsBug', async ({ payload }) => {
+  await migrate();
+  const source = await getSetting('steamAppId');
+  const project = await getSetting('jiraProjectKey');
+  if (!source || !project) throw new Error('Choose a game and a Jira space first');
+  const group = await groupForFiling(appKey(source), payload?.groupId);
+  if (!group) throw new Error('That group no longer exists. Refresh the page.');
+  if (group.ticket_key) throw new Error(`Already linked to ${group.ticket_key}`);
+  const key = await fileBug(project, group, gameName(source));
+  await saveMatch(appKey(source), group.id, { ticketKey: key, relation: 'addresses', confidence: 1 }, true);
+  // Jira's search takes a few seconds to index a new ticket, so cache it directly instead of re-reading the backlog.
+  await upsertTicket(project, { key, summary: group.title, done: false, fixVersions: [] });
+  return { key };
+});
+
+// Link a group to an existing ticket by hand, or clear the link with ticketKey null. Kept through re-matching.
+resolver.define('linkGroup', async ({ payload }) => {
+  await migrate();
+  const source = await getSetting('steamAppId');
+  const project = await getSetting('jiraProjectKey');
+  if (!source || !project) throw new Error('Choose a game and a Jira space first');
+  const group = await groupForFiling(appKey(source), payload?.groupId);
+  if (!group) throw new Error('That group no longer exists. Refresh the page.');
+  const key = payload?.ticketKey ?? null;
+  if (key && !(await ticketsFor(project)).some((t) => t.key === key)) throw new Error(`${key} isn't in the ${project} space`);
+  await saveMatch(appKey(source), group.id, key ? { ticketKey: key, relation: 'addresses', confidence: 1 } : null, true);
+  return { key };
 });
 
 resolver.define('extractNow', async () => ({ extraction: await startExtraction() }));
@@ -220,7 +257,7 @@ export const extractWorker = async () => {
         // Once grouping is complete, combine groups that turned out to be the same topic.
         if (clustering.stoppedBy === 'done' && clustering.issues > 0) {
           clustering.merged = await mergePass(app, shared);
-          await clearMatches(app); // groups changed, so every match is judged again
+          await clearMatches(app, { keepManual: true }); // groups changed: judge again, but keep links a person made
         }
         if (clustering.stoppedBy === 'done' && (await getSetting('jiraProjectKey'))) {
           const { tickets } = await refreshBacklog();
@@ -245,8 +282,7 @@ async function agentGroups() {
   await migrate();
   const source = await getSetting('steamAppId');
   if (!source) return { game: null, groups: [] };
-  const demo = isDemo(source) && DEMO_GAMES[source.slice(5)];
-  const game = demo ? `${demo.game.name} (demo game)` : `Steam app ${source}`;
+  const game = gameName(source);
   return { game, groups: await withStatuses(await topClusters(appKey(source), 100)) };
 }
 

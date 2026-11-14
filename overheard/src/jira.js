@@ -90,3 +90,37 @@ export async function loadDemoBacklog(project, demo, now = Date.now()) {
   }
   return { created, total: demo.tickets.length };
 }
+
+// Jira description (Atlassian Document Format) for a bug filed from a group of player reviews.
+// Quotes are player text: inserted as plain text nodes only, never as markup.
+export function bugDescription(group, game) {
+  const p = (text) => ({ type: 'paragraph', content: [{ type: 'text', text }] });
+  const quotes = (group.quotes ?? []).slice(0, 5);
+  return {
+    type: 'doc',
+    version: 1,
+    content: [
+      p(`Reported by players in ${group.reviews} review${group.reviews === 1 ? '' : 's'} of ${game}, ${group.negative} of them negative. Filed from Overheard.`),
+      ...(quotes.length ? [{
+        type: 'bulletList',
+        content: quotes.map((q) => ({ type: 'listItem', content: [p(`“${q}”`)] })),
+      }] : []),
+    ],
+  };
+}
+
+// Files a group as a Bug in the project and returns its key.
+export async function fileBug(projectKey, group, game) {
+  const meta = await json(await jira(route`/rest/api/3/issue/createmeta/${projectKey}/issuetypes`), 'issue types');
+  const types = (meta.issueTypes ?? meta.values ?? []).filter((t) => !t.subtask);
+  const type = types.find((t) => t.name === 'Bug') ?? types.find((t) => t.name === 'Task') ?? types[0];
+  if (!type) throw new Error(`No issue type available in ${projectKey}`);
+  const res = await post(route`/rest/api/3/issue`, { fields: {
+    project: { key: projectKey },
+    summary: group.title.slice(0, 250),
+    issuetype: { id: type.id },
+    labels: ['overheard'],
+    description: bugDescription(group, game),
+  } }, 'file bug');
+  return res.key;
+}

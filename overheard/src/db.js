@@ -53,6 +53,7 @@ const MIGRATIONS = [
     confidence DOUBLE NULL,
     INDEX idx_app (app_id)
   )`],
+  ['v011_manual_matches', `ALTER TABLE cluster_matches ADD COLUMN manual BOOLEAN NOT NULL DEFAULT FALSE`],
 ];
 
 // The runner skips migrations already applied, so calling this on every entry point is safe.
@@ -175,7 +176,7 @@ export async function unclusteredCount(appId) {
 
 // The biggest problems first: how many reviews mention each, how many of those are negative, and up to 3 quotes.
 export async function topClusters(appId, limit = 30) {
-  const res = await sql.prepare(`SELECT c.id, c.title, c.category, m.cluster_id AS matched, m.ticket_key, m.relation, m.confidence,
+  const res = await sql.prepare(`SELECT c.id, c.title, c.category, m.cluster_id AS matched, m.ticket_key, m.relation, m.confidence, m.manual,
       COUNT(DISTINCT i.review_id) AS reviews,
       COUNT(DISTINCT CASE WHEN r.voted_up = 0 THEN r.id END) AS negative,
       MAX(r.updated_at) AS latest
@@ -184,7 +185,7 @@ export async function topClusters(appId, limit = 30) {
     JOIN reviews r ON r.id = i.review_id
     LEFT JOIN cluster_matches m ON m.cluster_id = c.id
     WHERE c.app_id = ?
-    GROUP BY c.id, c.title, c.category, m.cluster_id, m.ticket_key, m.relation, m.confidence
+    GROUP BY c.id, c.title, c.category, m.cluster_id, m.ticket_key, m.relation, m.confidence, m.manual
     ORDER BY reviews DESC, latest DESC LIMIT ${Number(limit)}`).bindParams(Number(appId)).execute();
   const clusters = res.rows.map((c) => ({ ...c, reviews: Number(c.reviews), negative: Number(c.negative), quotes: [] }));
   if (!clusters.length) return clusters;
@@ -252,8 +253,10 @@ export async function ticketsFor(projectKey) {
   return res.rows.map((t) => ({ key: t.ticket_key, summary: t.summary, done: Boolean(Number(t.done)), fixVersions: JSON.parse(t.fix_versions) }));
 }
 
-export async function clearMatches(appId) {
-  await sql.prepare('DELETE FROM cluster_matches WHERE app_id = ?').bindParams(Number(appId)).execute();
+// keepManual: links a person made (or bugs they filed) survive routine re-matching.
+export async function clearMatches(appId, { keepManual = false } = {}) {
+  await sql.prepare(`DELETE FROM cluster_matches WHERE app_id = ?${keepManual ? ' AND manual = FALSE' : ''}`)
+    .bindParams(Number(appId)).execute();
 }
 
 // Groups that have issues but no match decision yet, with up to 3 example issue summaries each.
@@ -276,9 +279,22 @@ export async function unmatchedGroups(appId, limit) {
   return groups;
 }
 
-export async function saveMatch(appId, clusterId, match) {
-  await sql.prepare(`INSERT INTO cluster_matches (cluster_id, app_id, ticket_key, relation, confidence) VALUES (?, ?, ?, ?, ?)
-    ON DUPLICATE KEY UPDATE ticket_key = VALUES(ticket_key), relation = VALUES(relation), confidence = VALUES(confidence)`)
-    .bindParams(Number(clusterId), Number(appId), match?.ticketKey ?? null, match?.relation ?? null, match?.confidence ?? null)
+export async function saveMatch(appId, clusterId, match, manual = false) {
+  await sql.prepare(`INSERT INTO cluster_matches (cluster_id, app_id, ticket_key, relation, confidence, manual) VALUES (?, ?, ?, ?, ?, ?)
+    ON DUPLICATE KEY UPDATE ticket_key = VALUES(ticket_key), relation = VALUES(relation), confidence = VALUES(confidence), manual = VALUES(manual)`)
+    .bindParams(Number(clusterId), Number(appId), match?.ticketKey ?? null, match?.relation ?? null, match?.confidence ?? null, manual)
     .execute();
+}
+
+// One group's title, counts and quotes, for filing it as a bug.
+export async function groupForFiling(appId, clusterId) {
+  const groups = await topClusters(appId, 300);
+  return groups.find((g) => String(g.id) === String(clusterId)) ?? null;
+}
+
+// Adds or updates one ticket in the cached backlog, e.g. one just created, before Jira's search has indexed it.
+export async function upsertTicket(projectKey, t) {
+  await sql.prepare(`INSERT INTO tickets (ticket_key, project_key, summary, done, fix_versions) VALUES (?, ?, ?, ?, ?)
+    ON DUPLICATE KEY UPDATE summary = VALUES(summary), done = VALUES(done), fix_versions = VALUES(fix_versions)`)
+    .bindParams(t.key, projectKey, t.summary.slice(0, 512), t.done, JSON.stringify(t.fixVersions)).execute();
 }

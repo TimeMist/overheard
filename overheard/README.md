@@ -13,7 +13,7 @@ Matches Steam player reviews to your Jira backlog, so community managers can ans
 | `src/frontend/index.jsx` | UI Kit page: set the Steam app ID, fetch, list the latest reviews |
 | `src/extract.js` | Issue extraction: the Haiku prompt, a strict parser for its reply, and the batch loop with the daily token cap |
 | `src/cluster.js` | Groups extracted issues into problems: the Haiku prompt, a strict parser with a fallback for anything it drops, the batch loop, and a merge pass that combines overlapping groups (never across categories) |
-| `src/jira.js` | Lists spaces, reads a space's backlog (summary, done, fix versions) and loads a demo game's versions and tickets into a space without duplicating them |
+| `src/jira.js` | Lists spaces, reads a space's backlog (summary, done, fix versions), loads a demo game's tickets without duplicating them, and files a group as a Bug with its player quotes |
 | `src/match.js` | Matches each group to a ticket: picks candidates, has Haiku judge the relation (addresses / caused / same topic), validates the answer |
 | `src/reply.js` | Suggested public replies built by code from the Jira status, version name and release date only; no draft when a person must check the match first |
 | `src/agent.js` | What the Rovo agent's two read-only actions return: problems matching a topic, or the player impact of one Jira ticket |

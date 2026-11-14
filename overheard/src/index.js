@@ -12,6 +12,7 @@ import { listProjects, fetchBacklog, loadDemoBacklog } from './jira';
 import { matchUntilDone } from './match';
 import { playerStatus } from './status';
 import { draftReply } from './reply';
+import { findIssues, ticketImpact } from './agent';
 import { fetchReviewsSince } from './steam';
 import { extractUntilDone, DAILY_TOKEN_CAP } from './extract';
 import { clusterUntilDone, buildMergePrompt, parseMerges, MERGE_TOKEN_ESTIMATE } from './cluster';
@@ -224,4 +225,26 @@ export const extractWorker = async () => {
   }
   console.log('Overheard extraction', result, 'clustering', clustering, 'matching', matching);
   if ([result, clustering, matching].some((r) => r.stoppedBy === 'time')) await startExtraction();
+};
+
+// Rovo agent actions (manifest: find-player-issues, get-ticket-player-impact). Read-only.
+async function agentGroups() {
+  await migrate();
+  const source = await getSetting('steamAppId');
+  if (!source) return { game: null, groups: [] };
+  const demo = isDemo(source) && DEMO_GAMES[source.slice(5)];
+  const game = demo ? `${demo.game.name} (demo game)` : `Steam app ${source}`;
+  return { game, groups: await withStatuses(await topClusters(appKey(source), 100)) };
+}
+
+export const findPlayerIssues = async (payload) => {
+  const { game, groups } = await agentGroups();
+  if (!game) return { error: 'Overheard has no game set up yet. Open the Overheard page in Jira and choose a Steam game or a demo game.' };
+  return { game, ...findIssues(groups, payload?.query) };
+};
+
+export const getTicketPlayerImpact = async (payload) => {
+  const { game, groups } = await agentGroups();
+  if (!game) return { error: 'Overheard has no game set up yet. Open the Overheard page in Jira and choose a Steam game or a demo game.' };
+  return { game, ...ticketImpact(groups, payload?.ticketKey) };
 };

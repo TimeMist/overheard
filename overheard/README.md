@@ -16,6 +16,7 @@ Matches Steam player reviews to your Jira backlog, so community managers can ans
 | `src/jira.js` | Lists spaces, reads a space's backlog (summary, done, fix versions) and loads a demo game's versions and tickets into a space without duplicating them |
 | `src/match.js` | Matches each group to a ticket: picks candidates, has Haiku judge the relation (addresses / caused / same topic), validates the answer |
 | `src/reply.js` | Suggested public replies built by code from the Jira status, version name and release date only; no draft when a person must check the match first |
+| `src/agent.js` | What the Rovo agent's two read-only actions return: problems matching a topic, or the player impact of one Jira ticket |
 | `src/demo-games.js` | Bundles the demo games and turns them into reviews the app can load |
 | `src/demo.js` | Turns a demo-data file's "days ago" into real dates, so the demo always looks recent |
 | `demo-data/` | Three fictional games (*Tidebound Outpost*, *Lanternfall*, *Hollow Courier*): versions, tickets, and 20 reviews each, with the expected match and status for every review |

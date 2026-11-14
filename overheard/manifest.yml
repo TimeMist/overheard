@@ -1,0 +1,55 @@
+modules:
+  jira:globalPage:
+    - key: overheard-page
+      resource: main
+      resolver:
+        function: resolver
+      render: native
+      title: Overheard
+  scheduledTrigger:
+    - key: ingest-reviews-hourly
+      function: ingest
+      interval: hour
+  sql:
+    - key: main
+      engine: mysql
+  llm:
+    - key: main-llm
+      model:
+        - claude
+  consumer:
+    - key: extract-consumer
+      queue: extract-queue
+      function: extract-worker
+  function:
+    - key: extract-worker
+      handler: index.extractWorker
+      timeoutSeconds: 600
+    - key: resolver
+      handler: index.handler
+    - key: ingest
+      handler: index.ingest
+      timeoutSeconds: 300
+resources:
+  - key: main
+    path: src/frontend/index.jsx
+permissions:
+  scopes:
+    - read:jira-work
+    - write:jira-work # only to create the fictional demo game's tickets
+    - manage:jira-project # only to create the demo game's versions
+  external:
+    fetch:
+      backend:
+        - remote: steam-api
+remotes:
+  - key: steam-api
+    baseUrl: https://api.steampowered.com
+    operations:
+      - fetch
+app:
+  runtime:
+    name: nodejs24.x
+    memoryMB: 256
+    architecture: arm64
+  id: ari:cloud:ecosystem::app/203d734a-f2ca-48a7-b22f-f7b9d6e12be4

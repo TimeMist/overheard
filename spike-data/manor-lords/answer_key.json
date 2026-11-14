@@ -1,0 +1,902 @@
+[
+ {
+  "id": "221884129",
+  "group": "post",
+  "window_patch": "Major Update #6",
+  "true_date": "2026-03-28"
+ },
+ {
+  "id": "222101299",
+  "group": "post",
+  "window_patch": "Major Update #6",
+  "true_date": "2026-03-30"
+ },
+ {
+  "id": "221775322",
+  "group": "post",
+  "window_patch": "Major Update #6",
+  "true_date": "2026-03-26"
+ },
+ {
+  "id": "221340191",
+  "group": "post",
+  "window_patch": "Major Update #6",
+  "true_date": "2026-03-22"
+ },
+ {
+  "id": "222185903",
+  "group": "post",
+  "window_patch": "Major Update #6",
+  "true_date": "2026-03-31"
+ },
+ {
+  "id": "222138476",
+  "group": "post",
+  "window_patch": "Major Update #6",
+  "true_date": "2026-03-30"
+ },
+ {
+  "id": "221521968",
+  "group": "post",
+  "window_patch": "Major Update #6",
+  "true_date": "2026-03-23"
+ },
+ {
+  "id": "222122478",
+  "group": "post",
+  "window_patch": "Major Update #6",
+  "true_date": "2026-03-30"
+ },
+ {
+  "id": "221843650",
+  "group": "post",
+  "window_patch": "Major Update #6",
+  "true_date": "2026-03-27"
+ },
+ {
+  "id": "221448234",
+  "group": "post",
+  "window_patch": "Major Update #6",
+  "true_date": "2026-03-23"
+ },
+ {
+  "id": "221036576",
+  "group": "post",
+  "window_patch": "Major Update #6",
+  "true_date": "2026-03-19"
+ },
+ {
+  "id": "221548151",
+  "group": "post",
+  "window_patch": "Major Update #6",
+  "true_date": "2026-03-24"
+ },
+ {
+  "id": "221980779",
+  "group": "post",
+  "window_patch": "Major Update #6",
+  "true_date": "2026-03-29"
+ },
+ {
+  "id": "222205287",
+  "group": "post",
+  "window_patch": "Major Update #6",
+  "true_date": "2026-03-31"
+ },
+ {
+  "id": "222127213",
+  "group": "post",
+  "window_patch": "Major Update #6",
+  "true_date": "2026-03-30"
+ },
+ {
+  "id": "221704302",
+  "group": "post",
+  "window_patch": "Major Update #6",
+  "true_date": "2026-03-25"
+ },
+ {
+  "id": "221743945",
+  "group": "post",
+  "window_patch": "Major Update #6",
+  "true_date": "2026-03-26"
+ },
+ {
+  "id": "221048483",
+  "group": "post",
+  "window_patch": "Major Update #6",
+  "true_date": "2026-03-19"
+ },
+ {
+  "id": "221960781",
+  "group": "post",
+  "window_patch": "Major Update #6",
+  "true_date": "2026-03-28"
+ },
+ {
+  "id": "221326443",
+  "group": "post",
+  "window_patch": "Major Update #6",
+  "true_date": "2026-03-21"
+ },
+ {
+  "id": "221471067",
+  "group": "post",
+  "window_patch": "Major Update #6",
+  "true_date": "2026-03-23"
+ },
+ {
+  "id": "221018897",
+  "group": "post",
+  "window_patch": "Major Update #6",
+  "true_date": "2026-03-19"
+ },
+ {
+  "id": "221229010",
+  "group": "post",
+  "window_patch": "Major Update #6",
+  "true_date": "2026-03-21"
+ },
+ {
+  "id": "222114249",
+  "group": "post",
+  "window_patch": "Major Update #6",
+  "true_date": "2026-03-30"
+ },
+ {
+  "id": "221975769",
+  "group": "post",
+  "window_patch": "Major Update #6",
+  "true_date": "2026-03-29"
+ },
+ {
+  "id": "221050935",
+  "group": "post",
+  "window_patch": "Major Update #6",
+  "true_date": "2026-03-19"
+ },
+ {
+  "id": "221920551",
+  "group": "post",
+  "window_patch": "Major Update #6",
+  "true_date": "2026-03-28"
+ },
+ {
+  "id": "221614707",
+  "group": "post",
+  "window_patch": "Major Update #6",
+  "true_date": "2026-03-24"
+ },
+ {
+  "id": "221982578",
+  "group": "post",
+  "window_patch": "Major Update #6",
+  "true_date": "2026-03-29"
+ },
+ {
+  "id": "222211778",
+  "group": "post",
+  "window_patch": "Major Update #6",
+  "true_date": "2026-03-31"
+ },
+ {
+  "id": "221528689",
+  "group": "post",
+  "window_patch": "Major Update #6",
+  "true_date": "2026-03-23"
+ },
+ {
+  "id": "221459370",
+  "group": "post",
+  "window_patch": "Major Update #6",
+  "true_date": "2026-03-23"
+ },
+ {
+  "id": "221941446",
+  "group": "post",
+  "window_patch": "Major Update #6",
+  "true_date": "2026-03-28"
+ },
+ {
+  "id": "221395132",
+  "group": "post",
+  "window_patch": "Major Update #6",
+  "true_date": "2026-03-22"
+ },
+ {
+  "id": "220989072",
+  "group": "post",
+  "window_patch": "Major Update #6",
+  "true_date": "2026-03-18"
+ },
+ {
+  "id": "220360905",
+  "group": "control",
+  "window_patch": "Major Update #6",
+  "true_date": "2026-03-10"
+ },
+ {
+  "id": "220648265",
+  "group": "control",
+  "window_patch": "Major Update #6",
+  "true_date": "2026-03-14"
+ },
+ {
+  "id": "220077370",
+  "group": "control",
+  "window_patch": "Major Update #6",
+  "true_date": "2026-03-07"
+ },
+ {
+  "id": "220659089",
+  "group": "control",
+  "window_patch": "Major Update #6",
+  "true_date": "2026-03-14"
+ },
+ {
+  "id": "220035447",
+  "group": "control",
+  "window_patch": "Major Update #6",
+  "true_date": "2026-03-07"
+ },
+ {
+  "id": "220470477",
+  "group": "control",
+  "window_patch": "Major Update #6",
+  "true_date": "2026-03-12"
+ },
+ {
+  "id": "220049213",
+  "group": "control",
+  "window_patch": "Major Update #6",
+  "true_date": "2026-03-07"
+ },
+ {
+  "id": "220621894",
+  "group": "control",
+  "window_patch": "Major Update #6",
+  "true_date": "2026-03-14"
+ },
+ {
+  "id": "220687418",
+  "group": "control",
+  "window_patch": "Major Update #6",
+  "true_date": "2026-03-14"
+ },
+ {
+  "id": "220621652",
+  "group": "control",
+  "window_patch": "Major Update #6",
+  "true_date": "2026-03-14"
+ },
+ {
+  "id": "220391702",
+  "group": "control",
+  "window_patch": "Major Update #6",
+  "true_date": "2026-03-11"
+ },
+ {
+  "id": "220010001",
+  "group": "control",
+  "window_patch": "Major Update #6",
+  "true_date": "2026-03-06"
+ },
+ {
+  "id": "220794789",
+  "group": "control",
+  "window_patch": "Major Update #6",
+  "true_date": "2026-03-16"
+ },
+ {
+  "id": "220472597",
+  "group": "control",
+  "window_patch": "Major Update #6",
+  "true_date": "2026-03-12"
+ },
+ {
+  "id": "220837748",
+  "group": "control",
+  "window_patch": "Major Update #6",
+  "true_date": "2026-03-16"
+ },
+ {
+  "id": "230753374",
+  "group": "post",
+  "window_patch": "Major Update #7",
+  "true_date": "2026-07-18"
+ },
+ {
+  "id": "230607312",
+  "group": "post",
+  "window_patch": "Major Update #7",
+  "true_date": "2026-07-16"
+ },
+ {
+  "id": "230392112",
+  "group": "post",
+  "window_patch": "Major Update #7",
+  "true_date": "2026-07-13"
+ },
+ {
+  "id": "230506911",
+  "group": "post",
+  "window_patch": "Major Update #7",
+  "true_date": "2026-07-15"
+ },
+ {
+  "id": "230694511",
+  "group": "post",
+  "window_patch": "Major Update #7",
+  "true_date": "2026-07-17"
+ },
+ {
+  "id": "230278445",
+  "group": "post",
+  "window_patch": "Major Update #7",
+  "true_date": "2026-07-12"
+ },
+ {
+  "id": "230875571",
+  "group": "post",
+  "window_patch": "Major Update #7",
+  "true_date": "2026-07-20"
+ },
+ {
+  "id": "230636990",
+  "group": "post",
+  "window_patch": "Major Update #7",
+  "true_date": "2026-07-16"
+ },
+ {
+  "id": "230494976",
+  "group": "post",
+  "window_patch": "Major Update #7",
+  "true_date": "2026-07-15"
+ },
+ {
+  "id": "230190320",
+  "group": "post",
+  "window_patch": "Major Update #7",
+  "true_date": "2026-07-11"
+ },
+ {
+  "id": "230834767",
+  "group": "post",
+  "window_patch": "Major Update #7",
+  "true_date": "2026-07-19"
+ },
+ {
+  "id": "230881724",
+  "group": "post",
+  "window_patch": "Major Update #7",
+  "true_date": "2026-07-20"
+ },
+ {
+  "id": "230948757",
+  "group": "post",
+  "window_patch": "Major Update #7",
+  "true_date": "2026-07-21"
+ },
+ {
+  "id": "230269532",
+  "group": "post",
+  "window_patch": "Major Update #7",
+  "true_date": "2026-07-12"
+ },
+ {
+  "id": "231018129",
+  "group": "post",
+  "window_patch": "Major Update #7",
+  "true_date": "2026-07-22"
+ },
+ {
+  "id": "230377928",
+  "group": "post",
+  "window_patch": "Major Update #7",
+  "true_date": "2026-07-13"
+ },
+ {
+  "id": "230249469",
+  "group": "post",
+  "window_patch": "Major Update #7",
+  "true_date": "2026-07-11"
+ },
+ {
+  "id": "231079884",
+  "group": "post",
+  "window_patch": "Major Update #7",
+  "true_date": "2026-07-22"
+ },
+ {
+  "id": "230498633",
+  "group": "post",
+  "window_patch": "Major Update #7",
+  "true_date": "2026-07-15"
+ },
+ {
+  "id": "230218788",
+  "group": "post",
+  "window_patch": "Major Update #7",
+  "true_date": "2026-07-11"
+ },
+ {
+  "id": "230542637",
+  "group": "post",
+  "window_patch": "Major Update #7",
+  "true_date": "2026-07-15"
+ },
+ {
+  "id": "230114862",
+  "group": "post",
+  "window_patch": "Major Update #7",
+  "true_date": "2026-07-10"
+ },
+ {
+  "id": "230867215",
+  "group": "post",
+  "window_patch": "Major Update #7",
+  "true_date": "2026-07-19"
+ },
+ {
+  "id": "230687504",
+  "group": "post",
+  "window_patch": "Major Update #7",
+  "true_date": "2026-07-17"
+ },
+ {
+  "id": "230893925",
+  "group": "post",
+  "window_patch": "Major Update #7",
+  "true_date": "2026-07-20"
+ },
+ {
+  "id": "230453733",
+  "group": "post",
+  "window_patch": "Major Update #7",
+  "true_date": "2026-07-14"
+ },
+ {
+  "id": "231080694",
+  "group": "post",
+  "window_patch": "Major Update #7",
+  "true_date": "2026-07-22"
+ },
+ {
+  "id": "231064803",
+  "group": "post",
+  "window_patch": "Major Update #7",
+  "true_date": "2026-07-22"
+ },
+ {
+  "id": "230552308",
+  "group": "post",
+  "window_patch": "Major Update #7",
+  "true_date": "2026-07-15"
+ },
+ {
+  "id": "230112153",
+  "group": "post",
+  "window_patch": "Major Update #7",
+  "true_date": "2026-07-10"
+ },
+ {
+  "id": "231034554",
+  "group": "post",
+  "window_patch": "Major Update #7",
+  "true_date": "2026-07-22"
+ },
+ {
+  "id": "230425706",
+  "group": "post",
+  "window_patch": "Major Update #7",
+  "true_date": "2026-07-14"
+ },
+ {
+  "id": "231043890",
+  "group": "post",
+  "window_patch": "Major Update #7",
+  "true_date": "2026-07-22"
+ },
+ {
+  "id": "230202788",
+  "group": "post",
+  "window_patch": "Major Update #7",
+  "true_date": "2026-07-11"
+ },
+ {
+  "id": "230310990",
+  "group": "post",
+  "window_patch": "Major Update #7",
+  "true_date": "2026-07-12"
+ },
+ {
+  "id": "229509708",
+  "group": "control",
+  "window_patch": "Major Update #7",
+  "true_date": "2026-07-03"
+ },
+ {
+  "id": "230043988",
+  "group": "control",
+  "window_patch": "Major Update #7",
+  "true_date": "2026-07-09"
+ },
+ {
+  "id": "229124169",
+  "group": "control",
+  "window_patch": "Major Update #7",
+  "true_date": "2026-06-29"
+ },
+ {
+  "id": "230026589",
+  "group": "control",
+  "window_patch": "Major Update #7",
+  "true_date": "2026-07-09"
+ },
+ {
+  "id": "229006634",
+  "group": "control",
+  "window_patch": "Major Update #7",
+  "true_date": "2026-06-27"
+ },
+ {
+  "id": "229300392",
+  "group": "control",
+  "window_patch": "Major Update #7",
+  "true_date": "2026-07-01"
+ },
+ {
+  "id": "229263904",
+  "group": "control",
+  "window_patch": "Major Update #7",
+  "true_date": "2026-06-30"
+ },
+ {
+  "id": "229712519",
+  "group": "control",
+  "window_patch": "Major Update #7",
+  "true_date": "2026-07-05"
+ },
+ {
+  "id": "229629670",
+  "group": "control",
+  "window_patch": "Major Update #7",
+  "true_date": "2026-07-04"
+ },
+ {
+  "id": "229095091",
+  "group": "control",
+  "window_patch": "Major Update #7",
+  "true_date": "2026-06-28"
+ },
+ {
+  "id": "229627050",
+  "group": "control",
+  "window_patch": "Major Update #7",
+  "true_date": "2026-07-04"
+ },
+ {
+  "id": "229198605",
+  "group": "control",
+  "window_patch": "Major Update #7",
+  "true_date": "2026-06-30"
+ },
+ {
+  "id": "229352592",
+  "group": "control",
+  "window_patch": "Major Update #7",
+  "true_date": "2026-07-01"
+ },
+ {
+  "id": "229199086",
+  "group": "control",
+  "window_patch": "Major Update #7",
+  "true_date": "2026-06-30"
+ },
+ {
+  "id": "229444922",
+  "group": "control",
+  "window_patch": "Major Update #7",
+  "true_date": "2026-07-02"
+ },
+ {
+  "id": "234849271",
+  "group": "post",
+  "window_patch": "Major Update #8",
+  "true_date": "2026-09-09"
+ },
+ {
+  "id": "234816919",
+  "group": "post",
+  "window_patch": "Major Update #8",
+  "true_date": "2026-09-09"
+ },
+ {
+  "id": "234555832",
+  "group": "post",
+  "window_patch": "Major Update #8",
+  "true_date": "2026-09-05"
+ },
+ {
+  "id": "234179063",
+  "group": "post",
+  "window_patch": "Major Update #8",
+  "true_date": "2026-08-31"
+ },
+ {
+  "id": "233966719",
+  "group": "post",
+  "window_patch": "Major Update #8",
+  "true_date": "2026-08-29"
+ },
+ {
+  "id": "233999277",
+  "group": "post",
+  "window_patch": "Major Update #8",
+  "true_date": "2026-08-29"
+ },
+ {
+  "id": "233833777",
+  "group": "post",
+  "window_patch": "Major Update #8",
+  "true_date": "2026-08-27"
+ },
+ {
+  "id": "234852301",
+  "group": "post",
+  "window_patch": "Major Update #8",
+  "true_date": "2026-09-09"
+ },
+ {
+  "id": "233922583",
+  "group": "post",
+  "window_patch": "Major Update #8",
+  "true_date": "2026-08-28"
+ },
+ {
+  "id": "233865178",
+  "group": "post",
+  "window_patch": "Major Update #8",
+  "true_date": "2026-08-28"
+ },
+ {
+  "id": "234493554",
+  "group": "post",
+  "window_patch": "Major Update #8",
+  "true_date": "2026-09-05"
+ },
+ {
+  "id": "234012268",
+  "group": "post",
+  "window_patch": "Major Update #8",
+  "true_date": "2026-08-29"
+ },
+ {
+  "id": "234066523",
+  "group": "post",
+  "window_patch": "Major Update #8",
+  "true_date": "2026-08-30"
+ },
+ {
+  "id": "233971286",
+  "group": "post",
+  "window_patch": "Major Update #8",
+  "true_date": "2026-08-29"
+ },
+ {
+  "id": "234214081",
+  "group": "post",
+  "window_patch": "Major Update #8",
+  "true_date": "2026-09-01"
+ },
+ {
+  "id": "234519126",
+  "group": "post",
+  "window_patch": "Major Update #8",
+  "true_date": "2026-09-05"
+ },
+ {
+  "id": "234296213",
+  "group": "post",
+  "window_patch": "Major Update #8",
+  "true_date": "2026-09-02"
+ },
+ {
+  "id": "234412482",
+  "group": "post",
+  "window_patch": "Major Update #8",
+  "true_date": "2026-09-03"
+ },
+ {
+  "id": "234894803",
+  "group": "post",
+  "window_patch": "Major Update #8",
+  "true_date": "2026-09-10"
+ },
+ {
+  "id": "234182889",
+  "group": "post",
+  "window_patch": "Major Update #8",
+  "true_date": "2026-08-31"
+ },
+ {
+  "id": "234386143",
+  "group": "post",
+  "window_patch": "Major Update #8",
+  "true_date": "2026-09-03"
+ },
+ {
+  "id": "234708002",
+  "group": "post",
+  "window_patch": "Major Update #8",
+  "true_date": "2026-09-07"
+ },
+ {
+  "id": "234042445",
+  "group": "post",
+  "window_patch": "Major Update #8",
+  "true_date": "2026-08-30"
+ },
+ {
+  "id": "234788861",
+  "group": "post",
+  "window_patch": "Major Update #8",
+  "true_date": "2026-09-08"
+ },
+ {
+  "id": "234155036",
+  "group": "post",
+  "window_patch": "Major Update #8",
+  "true_date": "2026-08-31"
+ },
+ {
+  "id": "233912888",
+  "group": "post",
+  "window_patch": "Major Update #8",
+  "true_date": "2026-08-28"
+ },
+ {
+  "id": "234627408",
+  "group": "post",
+  "window_patch": "Major Update #8",
+  "true_date": "2026-09-06"
+ },
+ {
+  "id": "233999128",
+  "group": "post",
+  "window_patch": "Major Update #8",
+  "true_date": "2026-08-29"
+ },
+ {
+  "id": "234759101",
+  "group": "post",
+  "window_patch": "Major Update #8",
+  "true_date": "2026-09-08"
+ },
+ {
+  "id": "234571746",
+  "group": "post",
+  "window_patch": "Major Update #8",
+  "true_date": "2026-09-05"
+ },
+ {
+  "id": "234274409",
+  "group": "post",
+  "window_patch": "Major Update #8",
+  "true_date": "2026-09-02"
+ },
+ {
+  "id": "234075954",
+  "group": "post",
+  "window_patch": "Major Update #8",
+  "true_date": "2026-08-30"
+ },
+ {
+  "id": "234045996",
+  "group": "post",
+  "window_patch": "Major Update #8",
+  "true_date": "2026-08-30"
+ },
+ {
+  "id": "234824042",
+  "group": "post",
+  "window_patch": "Major Update #8",
+  "true_date": "2026-09-09"
+ },
+ {
+  "id": "234029191",
+  "group": "post",
+  "window_patch": "Major Update #8",
+  "true_date": "2026-08-29"
+ },
+ {
+  "id": "233210103",
+  "group": "control",
+  "window_patch": "Major Update #8",
+  "true_date": "2026-08-19"
+ },
+ {
+  "id": "233259028",
+  "group": "control",
+  "window_patch": "Major Update #8",
+  "true_date": "2026-08-20"
+ },
+ {
+  "id": "232985894",
+  "group": "control",
+  "window_patch": "Major Update #8",
+  "true_date": "2026-08-16"
+ },
+ {
+  "id": "233396699",
+  "group": "control",
+  "window_patch": "Major Update #8",
+  "true_date": "2026-08-22"
+ },
+ {
+  "id": "233664496",
+  "group": "control",
+  "window_patch": "Major Update #8",
+  "true_date": "2026-08-25"
+ },
+ {
+  "id": "233210458",
+  "group": "control",
+  "window_patch": "Major Update #8",
+  "true_date": "2026-08-19"
+ },
+ {
+  "id": "232902298",
+  "group": "control",
+  "window_patch": "Major Update #8",
+  "true_date": "2026-08-15"
+ },
+ {
+  "id": "232902603",
+  "group": "control",
+  "window_patch": "Major Update #8",
+  "true_date": "2026-08-15"
+ },
+ {
+  "id": "233236258",
+  "group": "control",
+  "window_patch": "Major Update #8",
+  "true_date": "2026-08-20"
+ },
+ {
+  "id": "233304908",
+  "group": "control",
+  "window_patch": "Major Update #8",
+  "true_date": "2026-08-20"
+ },
+ {
+  "id": "233277260",
+  "group": "control",
+  "window_patch": "Major Update #8",
+  "true_date": "2026-08-20"
+ },
+ {
+  "id": "233469375",
+  "group": "control",
+  "window_patch": "Major Update #8",
+  "true_date": "2026-08-23"
+ },
+ {
+  "id": "233715704",
+  "group": "control",
+  "window_patch": "Major Update #8",
+  "true_date": "2026-08-26"
+ },
+ {
+  "id": "233780785",
+  "group": "control",
+  "window_patch": "Major Update #8",
+  "true_date": "2026-08-26"
+ },
+ {
+  "id": "233675385",
+  "group": "control",
+  "window_patch": "Major Update #8",
+  "true_date": "2026-08-25"
+ }
+]

@@ -1,0 +1,21 @@
+{
+  "name": "overheard",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "test": "node --test 'test/*.test.js'",
+    "forge": "forge"
+  },
+  "dependencies": {
+    "@forge/api": "^8.4.0",
+    "@forge/bridge": "^7.2.1",
+    "@forge/events": "^3.0.9",
+    "@forge/llm": "^1.0.9",
+    "@forge/react": "^12.4.0",
+    "@forge/resolver": "^2.0.2",
+    "@forge/sql": "^4.0.9"
+  },
+  "devDependencies": {
+    "@forge/cli": "^15.0.0"
+  }
+}

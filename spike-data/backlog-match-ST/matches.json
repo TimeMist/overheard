@@ -1,0 +1,1651 @@
+[
+ {
+  "id": "228513747",
+  "category": "concrete",
+  "issues": [
+   "Aeonglass boss counters Defect"
+  ],
+  "matches": [
+   {
+    "key": "ST-998",
+    "relation": "caused",
+    "why": "Ticket introduced Aeonglass as the Act 3 boss on main"
+   },
+   {
+    "key": "ST-1343",
+    "relation": "addresses",
+    "why": "Nerfs Aeonglass front-loaded Ebb damage"
+   }
+  ]
+ },
+ {
+  "id": "224192492",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "222124379",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "228478551",
+  "category": "concrete",
+  "issues": [
+   "Aeonglass boss design invalidates runs",
+   "wants Doormaker back"
+  ],
+  "matches": [
+   {
+    "key": "ST-998",
+    "relation": "caused",
+    "why": "Ticket introduced Aeonglass as the Act 3 boss on main"
+   },
+   {
+    "key": "ST-688",
+    "relation": "caused",
+    "why": "Beta patch replaced Doormaker with Aeonglass"
+   },
+   {
+    "key": "ST-1343",
+    "relation": "addresses",
+    "why": "Nerfs Aeonglass front-loaded Ebb damage"
+   }
+  ]
+ },
+ {
+  "id": "224405183",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "222861170",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "223893513",
+  "category": "concrete",
+  "issues": [
+   "crash on Steam Deck when playing attack cards"
+  ],
+  "matches": [
+   {
+    "key": "ST-681",
+    "relation": "same_topic",
+    "why": "Beta work on Steam Deck/controller crashes, different trigger"
+   }
+  ]
+ },
+ {
+  "id": "222445068",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "224065996",
+  "category": "concrete",
+  "issues": [
+   "frequent crashes after update",
+   "difficulty increase"
+  ],
+  "matches": []
+ },
+ {
+  "id": "220447313",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "223139578",
+  "category": "concrete",
+  "issues": [
+   "Act 3 boss negates Silent poison build",
+   "clone option rarely offered"
+  ],
+  "matches": []
+ },
+ {
+  "id": "223280883",
+  "category": "concrete",
+  "issues": [
+   "all progress deleted"
+  ],
+  "matches": [
+   {
+    "key": "ST-250",
+    "relation": "addresses",
+    "why": "Fixes bug where save could be reset"
+   },
+   {
+    "key": "ST-737",
+    "relation": "addresses",
+    "why": "Fixes save files being lost or corrupted"
+   }
+  ]
+ },
+ {
+  "id": "224028847",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "224290178",
+  "category": "concrete",
+  "issues": [
+   "Doormaker debuffs undermine character mechanics",
+   "Doormaker distorts deck building"
+  ],
+  "matches": [
+   {
+    "key": "ST-276",
+    "relation": "caused",
+    "why": "Rework gave Doormaker a disruptive power each phase"
+   },
+   {
+    "key": "ST-361",
+    "relation": "caused",
+    "why": "Added lose-energy-per-card Doormaker power"
+   },
+   {
+    "key": "ST-998",
+    "relation": "addresses",
+    "why": "Removes Doormaker, replacing it with Aeonglass"
+   }
+  ]
+ },
+ {
+  "id": "222104162",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "227473783",
+  "category": "concrete",
+  "issues": [
+   "Aeonglass scales too hard",
+   "Infested Prism tainted mechanic"
+  ],
+  "matches": [
+   {
+    "key": "ST-998",
+    "relation": "caused",
+    "why": "Ticket introduced Aeonglass as the Act 3 boss on main"
+   },
+   {
+    "key": "ST-985",
+    "relation": "caused",
+    "why": "Infested Prism totally reworked, introducing the complained mechanic"
+   },
+   {
+    "key": "ST-1343",
+    "relation": "addresses",
+    "why": "Nerfs Aeonglass front-loaded Ebb damage"
+   }
+  ]
+ },
+ {
+  "id": "227745640",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "224387644",
+  "category": "concrete",
+  "issues": [
+   "crash when friends invite/join multiplayer"
+  ],
+  "matches": [
+   {
+    "key": "ST-263",
+    "relation": "addresses",
+    "why": "Fixes crash when retrying multiplayer joins"
+   }
+  ]
+ },
+ {
+  "id": "228759140",
+  "category": "concrete",
+  "issues": [
+   "Infested Prism taints whole hand"
+  ],
+  "matches": [
+   {
+    "key": "ST-985",
+    "relation": "caused",
+    "why": "Infested Prism rework on main introduced tainting"
+   },
+   {
+    "key": "ST-787",
+    "relation": "caused",
+    "why": "Beta patch reworked Infested Prism"
+   }
+  ]
+ },
+ {
+  "id": "224224324",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "228636251",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "229262011",
+  "category": "concrete",
+  "issues": [
+   "Defect nerfed",
+   "shiv/knife build nerfed"
+  ],
+  "matches": [
+   {
+    "key": "ST-1025",
+    "relation": "caused",
+    "why": "Shatter Defect card damage decreased"
+   },
+   {
+    "key": "ST-690",
+    "relation": "caused",
+    "why": "Nerfed Inky Shiv enchantment damage"
+   }
+  ]
+ },
+ {
+  "id": "223911430",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "228944038",
+  "category": "concrete",
+  "issues": [
+   "Ironclad no longer viable",
+   "enemy damage too high to block"
+  ],
+  "matches": []
+ },
+ {
+  "id": "220868601",
+  "category": "concrete",
+  "issues": [
+   "multiplayer disconnects"
+  ],
+  "matches": [
+   {
+    "key": "ST-560",
+    "relation": "addresses",
+    "why": "Resolved many Error 5008 multiplayer disconnection issues"
+   },
+   {
+    "key": "ST-676",
+    "relation": "same_topic",
+    "why": "Better error message for connection timeout, not a fix"
+   }
+  ]
+ },
+ {
+  "id": "221407084",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "223286609",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "228362179",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "224283167",
+  "category": "concrete",
+  "issues": [
+   "Silent card pool too binary (shiv vs poison)"
+  ],
+  "matches": []
+ },
+ {
+  "id": "229056712",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "229248251",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "223946148",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "222080610",
+  "category": "concrete",
+  "issues": [
+   "multiplayer enemy health scaling"
+  ],
+  "matches": [
+   {
+    "key": "ST-1219",
+    "relation": "same_topic",
+    "why": "Changes 2-player enemy scaling, but block not health"
+   }
+  ]
+ },
+ {
+  "id": "222105878",
+  "category": "concrete",
+  "issues": [
+   "multiplayer enemy HP/damage scaling",
+   "boss debuff limiting cards played"
+  ],
+  "matches": [
+   {
+    "key": "ST-1219",
+    "relation": "same_topic",
+    "why": "Changes 2-player enemy scaling, but block not HP"
+   }
+  ]
+ },
+ {
+  "id": "220434256",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "224028029",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "224068148",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "224123026",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "221593475",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "221452851",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "221610389",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "220806422",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "228025851",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "221606456",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "221448058",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "228851803",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "224117532",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "228640741",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "220378318",
+  "category": "concrete",
+  "issues": [
+   "frequent crashes during fights"
+  ],
+  "matches": []
+ },
+ {
+  "id": "221989951",
+  "category": "concrete",
+  "issues": [
+   "Necrobinder Doom kills resolve after enemy attacks"
+  ],
+  "matches": []
+ },
+ {
+  "id": "222530471",
+  "category": "concrete",
+  "issues": [
+   "Doormaker overtuned",
+   "wants Steam Workshop",
+   "Speedster/Compact nerfs"
+  ],
+  "matches": [
+   {
+    "key": "ST-998",
+    "relation": "addresses",
+    "why": "Removes Doormaker, replacing it with Aeonglass"
+   },
+   {
+    "key": "ST-974",
+    "relation": "addresses",
+    "why": "Adds Steam Workshop mod support"
+   },
+   {
+    "key": "ST-366",
+    "relation": "caused",
+    "why": "Nerfed Speedster damage"
+   }
+  ]
+ },
+ {
+  "id": "229204959",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "229113592",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "223978370",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "227585347",
+  "category": "concrete",
+  "issues": [
+   "enemy floods deck with slime cards"
+  ],
+  "matches": []
+ },
+ {
+  "id": "223211022",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "223158082",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "220777812",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "224003201",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "222431525",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "220823906",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "222796246",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "221850737",
+  "category": "concrete",
+  "issues": [
+   "Act 1 rock boss goes invincible"
+  ],
+  "matches": []
+ },
+ {
+  "id": "221407235",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "220432991",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "221464755",
+  "category": "concrete",
+  "issues": [
+   "lack of energy relics / boss relic choice"
+  ],
+  "matches": [
+   {
+    "key": "ST-1338",
+    "relation": "addresses",
+    "why": "Darv blessing pools now offer Energy relics more often"
+   }
+  ]
+ },
+ {
+  "id": "223900129",
+  "category": "concrete",
+  "issues": [
+   "Doormaker change",
+   "co-op feels like StS1 mod"
+  ],
+  "matches": [
+   {
+    "key": "ST-546",
+    "relation": "caused",
+    "why": "Major update brought drastic Doormaker reworks to main"
+   },
+   {
+    "key": "ST-361",
+    "relation": "caused",
+    "why": "Reworked Doormaker Grasp power"
+   },
+   {
+    "key": "ST-998",
+    "relation": "addresses",
+    "why": "Removes Doormaker, replacing it with Aeonglass"
+   }
+  ]
+ },
+ {
+  "id": "224004810",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "223885717",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "222110117",
+  "category": "concrete",
+  "issues": [
+   "game closes on launch",
+   "needs steam_appid workaround"
+  ],
+  "matches": []
+ },
+ {
+  "id": "227919992",
+  "category": "concrete",
+  "issues": [
+   "update deleted save data"
+  ],
+  "matches": [
+   {
+    "key": "ST-250",
+    "relation": "addresses",
+    "why": "Fixes bug where save could be reset"
+   },
+   {
+    "key": "ST-737",
+    "relation": "addresses",
+    "why": "Fixes save files being lost or corrupted"
+   }
+  ]
+ },
+ {
+  "id": "228411018",
+  "category": "concrete",
+  "issues": [
+   "Regent underpowered",
+   "overtuned dog-like enemy"
+  ],
+  "matches": [
+   {
+    "key": "ST-536",
+    "relation": "addresses",
+    "why": "Regent card pool buffed to address him feeling weaker"
+   }
+  ]
+ },
+ {
+  "id": "228403262",
+  "category": "concrete",
+  "issues": [
+   "mods break unless reinstalled"
+  ],
+  "matches": []
+ },
+ {
+  "id": "223966201",
+  "category": "concrete",
+  "issues": [
+   "Aeonglass punishes cycle decks",
+   "unplayable Wither status cards",
+   "Silent nerfs / Prism buff"
+  ],
+  "matches": [
+   {
+    "key": "ST-998",
+    "relation": "caused",
+    "why": "Ticket introduced Aeonglass as the Act 3 boss on main"
+   },
+   {
+    "key": "ST-816",
+    "relation": "caused",
+    "why": "Reworked Wither status and Withering Presence"
+   },
+   {
+    "key": "ST-985",
+    "relation": "caused",
+    "why": "Reworked Infested Prism enemy"
+   }
+  ]
+ },
+ {
+  "id": "222404172",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "223353615",
+  "category": "concrete",
+  "issues": [
+   "Necrobinder nerfed too much"
+  ],
+  "matches": [
+   {
+    "key": "ST-150",
+    "relation": "caused",
+    "why": "Nerfed Necrobinder Borrowed Time card"
+   },
+   {
+    "key": "ST-153",
+    "relation": "caused",
+    "why": "Nerfed Necrobinder Capture Spirit card"
+   }
+  ]
+ },
+ {
+  "id": "227534839",
+  "category": "concrete",
+  "issues": [
+   "Doormaker boss design"
+  ],
+  "matches": [
+   {
+    "key": "ST-998",
+    "relation": "addresses",
+    "why": "Removes Doormaker, replacing it with Aeonglass"
+   },
+   {
+    "key": "ST-688",
+    "relation": "addresses",
+    "why": "Beta replaced Doormaker over complexity and lingering issues"
+   }
+  ]
+ },
+ {
+  "id": "228389290",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "221635838",
+  "category": "concrete",
+  "issues": [
+   "Queen boss shuts down damage and block"
+  ],
+  "matches": []
+ },
+ {
+  "id": "224090947",
+  "category": "concrete",
+  "issues": [
+   "new Doormaker counters many decks",
+   "update raised difficulty"
+  ],
+  "matches": [
+   {
+    "key": "ST-546",
+    "relation": "caused",
+    "why": "Major update brought drastic Doormaker reworks to main"
+   },
+   {
+    "key": "ST-361",
+    "relation": "caused",
+    "why": "Reworked Doormaker Grasp power to drain energy"
+   },
+   {
+    "key": "ST-998",
+    "relation": "addresses",
+    "why": "Removes Doormaker, replacing it with Aeonglass"
+   }
+  ]
+ },
+ {
+  "id": "228599222",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "222492985",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "222116725",
+  "category": "concrete",
+  "issues": [
+   "corrupted save"
+  ],
+  "matches": [
+   {
+    "key": "ST-737",
+    "relation": "addresses",
+    "why": "Fixes save files lost or corrupted after crash"
+   },
+   {
+    "key": "ST-28",
+    "relation": "addresses",
+    "why": "Fixes rare save data loss on power loss"
+   }
+  ]
+ },
+ {
+  "id": "228587095",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "228701544",
+  "category": "concrete",
+  "issues": [
+   "Aeonglass released despite beta feedback",
+   "2-player borderline impossible"
+  ],
+  "matches": [
+   {
+    "key": "ST-998",
+    "relation": "caused",
+    "why": "Ticket introduced Aeonglass as the Act 3 boss on main"
+   },
+   {
+    "key": "ST-1343",
+    "relation": "addresses",
+    "why": "Nerfs Aeonglass front-loaded Ebb damage"
+   },
+   {
+    "key": "ST-1219",
+    "relation": "addresses",
+    "why": "Nerfs enemy block scaling in 2-player multiplayer"
+   }
+  ]
+ },
+ {
+  "id": "222082706",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "221449457",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "220528205",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "222677608",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "228484539",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "227980995",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "224262681",
+  "category": "concrete",
+  "issues": [
+   "too little player interaction in co-op"
+  ],
+  "matches": [
+   {
+    "key": "ST-1162",
+    "relation": "addresses",
+    "why": "Big batch of new multiplayer cards"
+   },
+   {
+    "key": "ST-1200",
+    "relation": "addresses",
+    "why": "New card adds Shivs to all players hands"
+   },
+   {
+    "key": "ST-1202",
+    "relation": "addresses",
+    "why": "New card gives another player Dexterity"
+   }
+  ]
+ },
+ {
+  "id": "228770545",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "222059148",
+  "category": "concrete",
+  "issues": [
+   "slow unskippable unlock animations"
+  ],
+  "matches": [
+   {
+    "key": "ST-1534",
+    "relation": "addresses",
+    "why": "Speeds up Epoch unlock VFX in fast mode"
+   }
+  ]
+ },
+ {
+  "id": "224406957",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "227274280",
+  "category": "concrete",
+  "issues": [
+   "Doormaker eliminates decks not built for it"
+  ],
+  "matches": [
+   {
+    "key": "ST-998",
+    "relation": "addresses",
+    "why": "Removes Doormaker, replacing it with Aeonglass"
+   },
+   {
+    "key": "ST-688",
+    "relation": "addresses",
+    "why": "Beta replaced Doormaker with Aeonglass"
+   }
+  ]
+ },
+ {
+  "id": "224397022",
+  "category": "concrete",
+  "issues": [
+   "card unlocks dilute archetype pool",
+   "card offers feel anti-build"
+  ],
+  "matches": []
+ },
+ {
+  "id": "220601634",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "228183114",
+  "category": "concrete",
+  "issues": [
+   "Defect nerfed further"
+  ],
+  "matches": [
+   {
+    "key": "ST-1025",
+    "relation": "caused",
+    "why": "Shatter Defect card damage decreased"
+   },
+   {
+    "key": "ST-1188",
+    "relation": "caused",
+    "why": "Nerfed Compact Fuel token"
+   }
+  ]
+ },
+ {
+  "id": "229177602",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "228510656",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "220728920",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "228524160",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "229379964",
+  "category": "concrete",
+  "issues": [
+   "Aeonglass in co-op"
+  ],
+  "matches": [
+   {
+    "key": "ST-998",
+    "relation": "caused",
+    "why": "Ticket introduced Aeonglass as the Act 3 boss on main"
+   },
+   {
+    "key": "ST-1343",
+    "relation": "addresses",
+    "why": "Nerfs Aeonglass front-loaded Ebb damage"
+   }
+  ]
+ },
+ {
+  "id": "221678338",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "227823851",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "223982910",
+  "category": "concrete",
+  "issues": [
+   "new Act 3 boss shuts down slow/poison strategies"
+  ],
+  "matches": [
+   {
+    "key": "ST-546",
+    "relation": "caused",
+    "why": "Main update drastically reworked the Act 3 boss Doormaker"
+   }
+  ]
+ },
+ {
+  "id": "227629633",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "221510369",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "224058571",
+  "category": "concrete",
+  "issues": [
+   "Doormaker April change"
+  ],
+  "matches": [
+   {
+    "key": "ST-546",
+    "relation": "caused",
+    "why": "Major update brought drastic Doormaker reworks to main"
+   },
+   {
+    "key": "ST-361",
+    "relation": "caused",
+    "why": "Reworked Doormaker Grasp power"
+   },
+   {
+    "key": "ST-998",
+    "relation": "addresses",
+    "why": "Removes Doormaker, replacing it with Aeonglass"
+   }
+  ]
+ },
+ {
+  "id": "221818180",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "227505652",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "221712606",
+  "category": "concrete",
+  "issues": [
+   "enemies spam Frail",
+   "repeated ? room events"
+  ],
+  "matches": []
+ },
+ {
+  "id": "228590117",
+  "category": "concrete",
+  "issues": [
+   "Aeonglass not fun"
+  ],
+  "matches": [
+   {
+    "key": "ST-998",
+    "relation": "caused",
+    "why": "Ticket introduced Aeonglass as the Act 3 boss on main"
+   },
+   {
+    "key": "ST-1343",
+    "relation": "addresses",
+    "why": "Nerfs Aeonglass front-loaded Ebb damage"
+   }
+  ]
+ },
+ {
+  "id": "221267327",
+  "category": "concrete",
+  "issues": [
+   "Prepared card bricked",
+   "Doormaker eats cards"
+  ],
+  "matches": [
+   {
+    "key": "ST-98",
+    "relation": "caused",
+    "why": "Reworked Prepared into Prepare"
+   },
+   {
+    "key": "ST-270",
+    "relation": "addresses",
+    "why": "Restores Prepared card"
+   },
+   {
+    "key": "ST-998",
+    "relation": "addresses",
+    "why": "Removes Doormaker, replacing it with Aeonglass"
+   }
+  ]
+ },
+ {
+  "id": "224238882",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "220418150",
+  "category": "concrete",
+  "issues": [
+   "targeting enemies unreliable on Mac"
+  ],
+  "matches": []
+ },
+ {
+  "id": "222139096",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "222052218",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "223995669",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "228341848",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "222045477",
+  "category": "concrete",
+  "issues": [
+   "multiplayer HP scaling",
+   "restricted energy access",
+   "damage miscalculation bugs"
+  ],
+  "matches": [
+   {
+    "key": "ST-1219",
+    "relation": "same_topic",
+    "why": "Changes 2-player enemy scaling, but block not HP"
+   }
+  ]
+ },
+ {
+  "id": "221455042",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "221473320",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "223983561",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "227556108",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "223956666",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "221846649",
+  "category": "concrete",
+  "issues": [
+   "crash from Steam cloud save when switching devices"
+  ],
+  "matches": [
+   {
+    "key": "ST-396",
+    "relation": "addresses",
+    "why": "Fixes startup crash after Steam Cloud sync conflict"
+   },
+   {
+    "key": "ST-558",
+    "relation": "addresses",
+    "why": "Fixes common Steam cloud sync Fatal Error"
+   }
+  ]
+ },
+ {
+  "id": "228310568",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "228637150",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "228310440",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "228642566",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "228527899",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "221870234",
+  "category": "concrete",
+  "issues": [
+   "enemy ability reducing damage to 1",
+   "long Weak debuffs"
+  ],
+  "matches": []
+ },
+ {
+  "id": "228917991",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "221634071",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "224137292",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "222668002",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "227949730",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "229222184",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "220786312",
+  "category": "concrete",
+  "issues": [
+   "cards gated behind unlock runs"
+  ],
+  "matches": []
+ },
+ {
+  "id": "221948636",
+  "category": "concrete",
+  "issues": [
+   "frequent hard crashes"
+  ],
+  "matches": []
+ },
+ {
+  "id": "224185942",
+  "category": "concrete",
+  "issues": [
+   "statue enemy hits 25 every turn",
+   "Frail makes blocking impossible"
+  ],
+  "matches": []
+ },
+ {
+  "id": "224161672",
+  "category": "concrete",
+  "issues": [
+   "Doormaker counters every deck",
+   "Act 3 bosses need opposite archetypes",
+   "A9+ enemies overtuned"
+  ],
+  "matches": [
+   {
+    "key": "ST-546",
+    "relation": "caused",
+    "why": "Major update brought drastic Doormaker reworks to main"
+   },
+   {
+    "key": "ST-998",
+    "relation": "addresses",
+    "why": "Removes Doormaker, replacing it with Aeonglass"
+   }
+  ]
+ },
+ {
+  "id": "220292551",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "228379310",
+  "category": "concrete",
+  "issues": [
+   "Aeonglass unbalanced in 2-player",
+   "permanent Wither status cards"
+  ],
+  "matches": [
+   {
+    "key": "ST-998",
+    "relation": "caused",
+    "why": "Ticket introduced Aeonglass as the Act 3 boss on main"
+   },
+   {
+    "key": "ST-816",
+    "relation": "caused",
+    "why": "Reworked Wither status and Withering Presence"
+   },
+   {
+    "key": "ST-1343",
+    "relation": "addresses",
+    "why": "Nerfs Aeonglass front-loaded Ebb damage"
+   }
+  ]
+ },
+ {
+  "id": "221380721",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "228177641",
+  "category": "concrete",
+  "issues": [
+   "correlated RNG seeding clusters rewards"
+  ],
+  "matches": [
+   {
+    "key": "ST-970",
+    "relation": "addresses",
+    "why": "Replaced PRNG to remove correlations between random systems"
+   },
+   {
+    "key": "ST-963",
+    "relation": "same_topic",
+    "why": "Explains seeds were correlated across PRNGs"
+   }
+  ]
+ },
+ {
+  "id": "223986313",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ },
+ {
+  "id": "220616031",
+  "category": "generic",
+  "issues": [
+   "general negative sentiment"
+  ],
+  "matches": []
+ }
+]

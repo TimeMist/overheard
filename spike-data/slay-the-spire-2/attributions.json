@@ -1,0 +1,1352 @@
+[
+ {
+  "id": "228513747",
+  "attributed": true,
+  "patch_version": "v0.107.1",
+  "change": "Replaced the Act 3 boss Doormaker with a brand-new boss, Aeonglass",
+  "review_quote": "Defect didn't take kindly to The Aeonglass' disturbance.",
+  "confidence": 0.7,
+  "complaint_topic": "Aeonglass boss difficulty"
+ },
+ {
+  "id": "224192492",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Ignoring Chinese player feedback"
+ },
+ {
+  "id": "222124379",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Unfair RNG-heavy balance"
+ },
+ {
+  "id": "228478551",
+  "attributed": true,
+  "patch_version": "v0.107.1",
+  "change": "Replaced the Act 3 boss Doormaker with a brand-new boss, Aeonglass",
+  "review_quote": "just for Aeonglass to invalidate my entire run",
+  "confidence": 0.9,
+  "complaint_topic": "Aeonglass boss difficulty"
+ },
+ {
+  "id": "224405183",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Vague insult"
+ },
+ {
+  "id": "222861170",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Balance at high ascension"
+ },
+ {
+  "id": "223893513",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Steam Deck crashes after update"
+ },
+ {
+  "id": "222445068",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Paid playtester balance"
+ },
+ {
+  "id": "224065996",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Crashes and difficulty after update"
+ },
+ {
+  "id": "220447313",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Restrictive design punishes players"
+ },
+ {
+  "id": "223139578",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Too hard, RNG draws"
+ },
+ {
+  "id": "223280883",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Progress deleted"
+ },
+ {
+  "id": "224028847",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Solo play too punishing"
+ },
+ {
+  "id": "224290178",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Doormaker boss design"
+ },
+ {
+  "id": "222104162",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Rigged balance, ignored feedback"
+ },
+ {
+  "id": "227473783",
+  "attributed": true,
+  "patch_version": "v0.107.1",
+  "change": "Replaced the Act 3 boss Doormaker with a brand-new boss, Aeonglass",
+  "review_quote": "Aeonglass scales WAYYYYYYYY too hard compared to literally every other boss in the game",
+  "confidence": 0.9,
+  "complaint_topic": "Aeonglass and Infested Prism"
+ },
+ {
+  "id": "227745640",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Not worth buying now"
+ },
+ {
+  "id": "224387644",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Crashes on multiplayer invite"
+ },
+ {
+  "id": "228759140",
+  "attributed": true,
+  "patch_version": "v0.107.1",
+  "change": "Reworked Infested Prism",
+  "review_quote": "Oh, the floating triangle tainted every card.",
+  "confidence": 0.85,
+  "complaint_topic": "Infested Prism Tainted mechanic"
+ },
+ {
+  "id": "224224324",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Overtuned since last patch"
+ },
+ {
+  "id": "228636251",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Too similar to StS1"
+ },
+ {
+  "id": "229262011",
+  "attributed": true,
+  "patch_version": "v0.107.1",
+  "change": "Nerfed Blade of Ink card: Inky enchantment damage decreased from +2 -> +1",
+  "review_quote": "now they went for the knife build",
+  "confidence": 0.6,
+  "complaint_topic": "Too much randomness, nerfs"
+ },
+ {
+  "id": "223911430",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Patch driven by Chinese feedback"
+ },
+ {
+  "id": "228944038",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Ironclad unbalanced, high damage"
+ },
+ {
+  "id": "220868601",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Disconnection issues"
+ },
+ {
+  "id": "221407084",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Steep curve, RNG dominates"
+ },
+ {
+  "id": "223286609",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Same as StS1, stale builds"
+ },
+ {
+  "id": "228362179",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Excessive RNG layers"
+ },
+ {
+  "id": "224283167",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "RNG outweighs strategy"
+ },
+ {
+  "id": "229056712",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Bosses too strong, rigged RNG"
+ },
+ {
+  "id": "229248251",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Vague insult"
+ },
+ {
+  "id": "223946148",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Patches keep raising difficulty"
+ },
+ {
+  "id": "222080610",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Multiplayer health scaling"
+ },
+ {
+  "id": "222105878",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Multiplayer enemy scaling"
+ },
+ {
+  "id": "220434256",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Balance changed drastically"
+ },
+ {
+  "id": "224028029",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Sarcastic RNG frustration"
+ },
+ {
+  "id": "224068148",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Unbalanced game"
+ },
+ {
+  "id": "224123026",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Update ruined fun"
+ },
+ {
+  "id": "221593475",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "More frustrating than StS1"
+ },
+ {
+  "id": "221452851",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Upcoming nerfs reduce fun"
+ },
+ {
+  "id": "221610389",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Slot-machine balance"
+ },
+ {
+  "id": "220806422",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Too much RNG, high damage"
+ },
+ {
+  "id": "228025851",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Punishing unfair balance"
+ },
+ {
+  "id": "221606456",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Update ruined game"
+ },
+ {
+  "id": "221448058",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Same as StS1, bland"
+ },
+ {
+  "id": "228851803",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Punishes broken decks"
+ },
+ {
+  "id": "224117532",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Last update made unplayable"
+ },
+ {
+  "id": "228640741",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Not innovative over StS1"
+ },
+ {
+  "id": "220378318",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Frequent crashes"
+ },
+ {
+  "id": "221989951",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Unfair enemies, Necrobinder doom"
+ },
+ {
+  "id": "222530471",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Doormaker and balancing"
+ },
+ {
+  "id": "229204959",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Single-player poorly balanced"
+ },
+ {
+  "id": "229113592",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "No real content"
+ },
+ {
+  "id": "223978370",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "High ascension overtuned damage"
+ },
+ {
+  "id": "227585347",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Slime card spam enemy"
+ },
+ {
+  "id": "223211022",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Difficulty too high"
+ },
+ {
+  "id": "223158082",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Not fun"
+ },
+ {
+  "id": "220777812",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Unbalanced casino gameplay"
+ },
+ {
+  "id": "224003201",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Early enemies too strong"
+ },
+ {
+  "id": "222431525",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Game always counters you"
+ },
+ {
+  "id": "220823906",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "New characters weaker"
+ },
+ {
+  "id": "222796246",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Pure randomness solo"
+ },
+ {
+  "id": "221850737",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Act 1 boss invincible"
+ },
+ {
+  "id": "221407235",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Enemies counter builds"
+ },
+ {
+  "id": "220432991",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Too similar to StS1"
+ },
+ {
+  "id": "221464755",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "No boss energy relics"
+ },
+ {
+  "id": "223900129",
+  "attributed": true,
+  "patch_version": "v0.103.2",
+  "change": "the Doormaker has seen the most drastic reworks",
+  "review_quote": "It finally crystalized with the Doormaker change, after which all of my friends quit playing",
+  "confidence": 0.75,
+  "complaint_topic": "Doormaker change, mod-like game"
+ },
+ {
+  "id": "224004810",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "No release timeline"
+ },
+ {
+  "id": "223885717",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Nerfs and enemy buffs"
+ },
+ {
+  "id": "222110117",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Game fails to launch"
+ },
+ {
+  "id": "227919992",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Update deleted save data"
+ },
+ {
+  "id": "228411018",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Regent weak, enemy damage"
+ },
+ {
+  "id": "228403262",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Mods break, StS1 better"
+ },
+ {
+  "id": "223966201",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Aeonglass and Silent nerfs"
+ },
+ {
+  "id": "222404172",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Too hard, uphill battle"
+ },
+ {
+  "id": "223353615",
+  "attributed": true,
+  "patch_version": "v0.103.2",
+  "change": "Aside from that, she's received a handful of buffs and nerfs.",
+  "review_quote": "Necrobinder sucks now. The nerf was too much.",
+  "confidence": 0.65,
+  "complaint_topic": "Necrobinder nerf"
+ },
+ {
+  "id": "227534839",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Doormaker boss design"
+ },
+ {
+  "id": "228389290",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Anita Sarkeesian consultant"
+ },
+ {
+  "id": "221635838",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Queen boss unfair"
+ },
+ {
+  "id": "224090947",
+  "attributed": true,
+  "patch_version": "v0.103.2",
+  "change": "the Doormaker has seen the most drastic reworks",
+  "review_quote": "the new door maker needs to be removed or changed.",
+  "confidence": 0.85,
+  "complaint_topic": "Doormaker rework too hard"
+ },
+ {
+  "id": "228599222",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Short runs, too difficult"
+ },
+ {
+  "id": "222492985",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Same old characters and cards"
+ },
+ {
+  "id": "222116725",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Corrupted save"
+ },
+ {
+  "id": "228587095",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Too simple, repetitive"
+ },
+ {
+  "id": "228701544",
+  "attributed": true,
+  "patch_version": "v0.107.1",
+  "change": "Replaced the Act 3 boss Doormaker with a brand-new boss, Aeonglass",
+  "review_quote": "EVERYONE in the open beta despised the aeonglass and the devs chose to just release it as is?",
+  "confidence": 0.85,
+  "complaint_topic": "Aeonglass in co-op"
+ },
+ {
+  "id": "222082706",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Poor balancing, multiplayer fun"
+ },
+ {
+  "id": "221449457",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Too hard, poor rewards"
+ },
+ {
+  "id": "220528205",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Too difficult"
+ },
+ {
+  "id": "222677608",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Arbitrary overtuned difficulty"
+ },
+ {
+  "id": "228484539",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Anita Sarkeesian consultant"
+ },
+ {
+  "id": "227980995",
+  "attributed": true,
+  "patch_version": "v0.107.1",
+  "change": "Replaced the Act 3 boss Doormaker with a brand-new boss, Aeonglass",
+  "review_quote": "introduced a completely overtuned boss that results in a lost run 33% of the time",
+  "confidence": 0.7,
+  "complaint_topic": "Overtuned new boss"
+ },
+ {
+  "id": "224262681",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Weak multiplayer interaction"
+ },
+ {
+  "id": "228770545",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Anita Sarkeesian consultant"
+ },
+ {
+  "id": "222059148",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Slow unskippable unlocks"
+ },
+ {
+  "id": "224406957",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Waste of time"
+ },
+ {
+  "id": "227274280",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Doormaker boss design"
+ },
+ {
+  "id": "224397022",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Anti-synergy card offers"
+ },
+ {
+  "id": "220601634",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Mobile-game quality, Anita"
+ },
+ {
+  "id": "228183114",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Defect made worse"
+ },
+ {
+  "id": "229177602",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Too hard"
+ },
+ {
+  "id": "228510656",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Mixed review ratio"
+ },
+ {
+  "id": "220728920",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Little new content"
+ },
+ {
+  "id": "228524160",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "High ascension too hard"
+ },
+ {
+  "id": "229379964",
+  "attributed": true,
+  "patch_version": "v0.107.1",
+  "change": "Replaced the Act 3 boss Doormaker with a brand-new boss, Aeonglass",
+  "review_quote": "I just really don't like the new Aeonglass boss in co-op.",
+  "confidence": 0.85,
+  "complaint_topic": "Aeonglass in co-op"
+ },
+ {
+  "id": "221678338",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Enemies do too much"
+ },
+ {
+  "id": "227823851",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Too hard to progress"
+ },
+ {
+  "id": "223982910",
+  "attributed": true,
+  "patch_version": "v0.103.2",
+  "change": "the Doormaker has seen the most drastic reworks",
+  "review_quote": "the recently added third-floor boss totally goes against what makes a roguelike deckbuilder fun",
+  "confidence": 0.65,
+  "complaint_topic": "Doormaker rework kills strategies"
+ },
+ {
+  "id": "227629633",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Too hard for casuals"
+ },
+ {
+  "id": "221510369",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Too similar to StS1"
+ },
+ {
+  "id": "224058571",
+  "attributed": true,
+  "patch_version": "v0.103.2",
+  "change": "the Doormaker has seen the most drastic reworks",
+  "review_quote": "Doormaker change (as of april 2026) fucking sucks and ruins the game",
+  "confidence": 0.9,
+  "complaint_topic": "Doormaker rework"
+ },
+ {
+  "id": "221818180",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Feels like StS1 expansion"
+ },
+ {
+  "id": "227505652",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Ascension difficulty ramp"
+ },
+ {
+  "id": "221712606",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Frail spam, repetitive events"
+ },
+ {
+  "id": "228590117",
+  "attributed": true,
+  "patch_version": "v0.107.1",
+  "change": "Replaced the Act 3 boss Doormaker with a brand-new boss, Aeonglass",
+  "review_quote": "every time I face aeonglass I just stop playing the game",
+  "confidence": 0.8,
+  "complaint_topic": "Aeonglass not fun"
+ },
+ {
+  "id": "221267327",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Clone of StS1, card nerfs"
+ },
+ {
+  "id": "224238882",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Too much rebalancing"
+ },
+ {
+  "id": "220418150",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Mac targeting bug"
+ },
+ {
+  "id": "222139096",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Requires studying to win"
+ },
+ {
+  "id": "222052218",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Draw pile stacked against you"
+ },
+ {
+  "id": "223995669",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Boss difficulty spike"
+ },
+ {
+  "id": "228341848",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Self-torture difficulty"
+ },
+ {
+  "id": "222045477",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Bugs, energy, multiplayer scaling"
+ },
+ {
+  "id": "221455042",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Gets worse each patch"
+ },
+ {
+  "id": "221473320",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Out-of-touch balancing"
+ },
+ {
+  "id": "223983561",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "High ascension overtuned"
+ },
+ {
+  "id": "227556108",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Devs hate players"
+ },
+ {
+  "id": "223956666",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Worse than StS1"
+ },
+ {
+  "id": "221846649",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Steam cloud save crash"
+ },
+ {
+  "id": "228310568",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Update requires sweating"
+ },
+ {
+  "id": "228637150",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Too similar to StS1"
+ },
+ {
+  "id": "228310440",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Update made game harder"
+ },
+ {
+  "id": "228642566",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Current patch kills fun"
+ },
+ {
+  "id": "228527899",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Over-tuned enemies"
+ },
+ {
+  "id": "221870234",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Rigged RNG, enemy abilities"
+ },
+ {
+  "id": "228917991",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Worse than predecessor"
+ },
+ {
+  "id": "221634071",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Rigged unfair hands"
+ },
+ {
+  "id": "224137292",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Updates ruined game"
+ },
+ {
+  "id": "222668002",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Unfinished early access"
+ },
+ {
+  "id": "227949730",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Anita Sarkeesian consultant"
+ },
+ {
+  "id": "229222184",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Arbitrary enemy damage"
+ },
+ {
+  "id": "220786312",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Progress gating unlocks"
+ },
+ {
+  "id": "221948636",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Frequent hard crashes"
+ },
+ {
+  "id": "224185942",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Needlessly difficult enemies"
+ },
+ {
+  "id": "224161672",
+  "attributed": true,
+  "patch_version": "v0.103.2",
+  "change": "the Doormaker has seen the most drastic reworks",
+  "review_quote": "completely remade him into atrocious unbeatable dogshit",
+  "confidence": 0.9,
+  "complaint_topic": "Doormaker rework, overtuned A9"
+ },
+ {
+  "id": "220292551",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Clone of StS1"
+ },
+ {
+  "id": "228379310",
+  "attributed": true,
+  "patch_version": "v0.107.1",
+  "change": "Replaced the Act 3 boss Doormaker with a brand-new boss, Aeonglass",
+  "review_quote": "It has not been a good replacement to Doormaker.",
+  "confidence": 0.9,
+  "complaint_topic": "Aeonglass in multiplayer"
+ },
+ {
+  "id": "221380721",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Elites too punishing"
+ },
+ {
+  "id": "228177641",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Clustered RNG seeding"
+ },
+ {
+  "id": "223986313",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Devs don't playtest"
+ },
+ {
+  "id": "220616031",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.8,
+  "complaint_topic": "Act 3 boss counters decks"
+ }
+]

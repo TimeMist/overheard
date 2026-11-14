@@ -1,0 +1,1798 @@
+[
+ {
+  "id": "234708002",
+  "category": "generic",
+  "issues": [
+   "slow development"
+  ],
+  "matches": []
+ },
+ {
+  "id": "230310990",
+  "category": "generic",
+  "issues": [
+   "shallow features, slow progress"
+  ],
+  "matches": []
+ },
+ {
+  "id": "222185903",
+  "category": "concrete",
+  "issues": [
+   "trade import fees too high",
+   "no automation of resources"
+  ],
+  "matches": [
+   {
+    "key": "ML-23",
+    "relation": "addresses",
+    "why": "Planned trade system rework adding depth and strategy to trade."
+   }
+  ]
+ },
+ {
+  "id": "233966719",
+  "category": "concrete",
+  "issues": [
+   "pastures shrank and cost planks",
+   "livestock starve in winter without feed"
+  ],
+  "matches": [
+   {
+    "key": "ML-707",
+    "relation": "caused",
+    "why": "Pastures now need 2.2x area for same space."
+   },
+   {
+    "key": "ML-706",
+    "relation": "caused",
+    "why": "Pastures now cost Planks scaling with size."
+   },
+   {
+    "key": "ML-635",
+    "relation": "caused",
+    "why": "Pasture animals become hungry in winter and need Animal Feed."
+   }
+  ]
+ },
+ {
+  "id": "230494976",
+  "category": "generic",
+  "issues": [
+   "wants more content"
+  ],
+  "matches": []
+ },
+ {
+  "id": "229444922",
+  "category": "generic",
+  "issues": [
+   "underdeveloped for price"
+  ],
+  "matches": []
+ },
+ {
+  "id": "230636990",
+  "category": "generic",
+  "issues": [
+   "no change since launch"
+  ],
+  "matches": []
+ },
+ {
+  "id": "229352592",
+  "category": "generic",
+  "issues": [
+   "bugs and balance, nothing named"
+  ],
+  "matches": []
+ },
+ {
+  "id": "230542637",
+  "category": "generic",
+  "issues": [
+   "too many bugs"
+  ],
+  "matches": []
+ },
+ {
+  "id": "220049213",
+  "category": "generic",
+  "issues": [
+   "incomplete after two years"
+  ],
+  "matches": []
+ },
+ {
+  "id": "229300392",
+  "category": "generic",
+  "issues": [
+   "no visible changes, slow pacing"
+  ],
+  "matches": []
+ },
+ {
+  "id": "229198605",
+  "category": "generic",
+  "issues": [
+   "no change since launch"
+  ],
+  "matches": []
+ },
+ {
+  "id": "231034554",
+  "category": "concrete",
+  "issues": [
+   "soil fertility harvest yield bug"
+  ],
+  "matches": [
+   {
+    "key": "ML-745",
+    "relation": "same_topic",
+    "why": "Another fertility calculation bug fix, for Rye."
+   },
+   {
+    "key": "ML-560",
+    "relation": "same_topic",
+    "why": "Fertility display in field UI fixed."
+   }
+  ]
+ },
+ {
+  "id": "230893925",
+  "category": "concrete",
+  "issues": [
+   "never enough food",
+   "cannot gain influence to claim regions",
+   "trade routes too expensive"
+  ],
+  "matches": [
+   {
+    "key": "ML-697",
+    "relation": "addresses",
+    "why": "Settlement level milestones now grant Influence."
+   },
+   {
+    "key": "ML-698",
+    "relation": "addresses",
+    "why": "Wooden Church construction now grants Influence."
+   }
+  ]
+ },
+ {
+  "id": "222211778",
+  "category": "generic",
+  "issues": [
+   "incomplete"
+  ],
+  "matches": []
+ },
+ {
+  "id": "232985894",
+  "category": "concrete",
+  "issues": [
+   "clunky resource management",
+   "opaque food conversion",
+   "regional wealth currency"
+  ],
+  "matches": []
+ },
+ {
+  "id": "233210458",
+  "category": "concrete",
+  "issues": [
+   "crashes every hour"
+  ],
+  "matches": []
+ },
+ {
+  "id": "230278445",
+  "category": "concrete",
+  "issues": [
+   "work area adjustment undiscoverable",
+   "no tutorial",
+   "micromanagement"
+  ],
+  "matches": [
+   {
+    "key": "ML-121",
+    "relation": "same_topic",
+    "why": "Adds preview of limited Work Area when hovering Work Area buttons."
+   }
+  ]
+ },
+ {
+  "id": "234571746",
+  "category": "concrete",
+  "issues": [
+   "crashes within minutes of launch"
+  ],
+  "matches": []
+ },
+ {
+  "id": "230687504",
+  "category": "generic",
+  "issues": [
+   "slow development"
+  ],
+  "matches": []
+ },
+ {
+  "id": "234042445",
+  "category": "generic",
+  "issues": [
+   "half baked"
+  ],
+  "matches": []
+ },
+ {
+  "id": "234066523",
+  "category": "concrete",
+  "issues": [
+   "military underdeveloped",
+   "moving resources between regions",
+   "missing tooltips and statistics"
+  ],
+  "matches": [
+   {
+    "key": "ML-27",
+    "relation": "addresses",
+    "why": "Planned trade rework streamlines inter-regional trade and bartering."
+   }
+  ]
+ },
+ {
+  "id": "231018129",
+  "category": "concrete",
+  "issues": [
+   "no tutorial or key map",
+   "clicking units does nothing"
+  ],
+  "matches": [
+   {
+    "key": "ML-379",
+    "relation": "addresses",
+    "why": "Added logistics tutorial and reworked early tutorials."
+   }
+  ]
+ },
+ {
+  "id": "234759101",
+  "category": "generic",
+  "issues": [
+   "late game lacks content"
+  ],
+  "matches": []
+ },
+ {
+  "id": "220360905",
+  "category": "generic",
+  "issues": [
+   "price"
+  ],
+  "matches": []
+ },
+ {
+  "id": "221614707",
+  "category": "concrete",
+  "issues": [
+   "awful UI",
+   "atrocious pacing"
+  ],
+  "matches": [
+   {
+    "key": "ML-625",
+    "relation": "addresses",
+    "why": "Main HUD refactored with new layout and features."
+   }
+  ]
+ },
+ {
+  "id": "230043988",
+  "category": "generic",
+  "issues": [
+   "not yet a full game"
+  ],
+  "matches": []
+ },
+ {
+  "id": "234214081",
+  "category": "generic",
+  "issues": [
+   "bug blocks progress"
+  ],
+  "matches": []
+ },
+ {
+  "id": "230506911",
+  "category": "concrete",
+  "issues": [
+   "battlefield circle combat",
+   "crash loses progress"
+  ],
+  "matches": [
+   {
+    "key": "ML-66",
+    "relation": "same_topic",
+    "why": "Changes Battlefield participation area mechanic."
+   },
+   {
+    "key": "ML-94",
+    "relation": "same_topic",
+    "why": "Changes Battlefield placement."
+   }
+  ]
+ },
+ {
+  "id": "234788861",
+  "category": "concrete",
+  "issues": [
+   "battles boring, no tactics",
+   "church upgrades have no purpose"
+  ],
+  "matches": [
+   {
+    "key": "ML-643",
+    "relation": "same_topic",
+    "why": "Adds Large Stone Church upgrade."
+   }
+  ]
+ },
+ {
+  "id": "234012268",
+  "category": "concrete",
+  "issues": [
+   "cannot raise troops after conquering AI region"
+  ],
+  "matches": [
+   {
+    "key": "ML-156",
+    "relation": "same_topic",
+    "why": "Fixes enemy squads not disbanded when conquering a region."
+   },
+   {
+    "key": "ML-399",
+    "relation": "same_topic",
+    "why": "Fixes broken task processing in captured AI regions."
+   }
+  ]
+ },
+ {
+  "id": "230392112",
+  "category": "generic",
+  "issues": [
+   "only balancing patches"
+  ],
+  "matches": []
+ },
+ {
+  "id": "222138476",
+  "category": "generic",
+  "issues": [
+   "slow progress, weak modes"
+  ],
+  "matches": []
+ },
+ {
+  "id": "222114249",
+  "category": "generic",
+  "issues": [
+   "placeholder content"
+  ],
+  "matches": []
+ },
+ {
+  "id": "220648265",
+  "category": "concrete",
+  "issues": [
+   "no resource sharing between regions",
+   "seasonal reassignment tedious",
+   "influence via church illogical"
+  ],
+  "matches": [
+   {
+    "key": "ML-645",
+    "relation": "addresses",
+    "why": "Buildings can auto-cycle assigned families each season."
+   },
+   {
+    "key": "ML-27",
+    "relation": "addresses",
+    "why": "Planned rework streamlines inter-regional trade."
+   },
+   {
+    "key": "ML-697",
+    "relation": "addresses",
+    "why": "Settlement milestones give Influence, not only church."
+   }
+  ]
+ },
+ {
+  "id": "230269532",
+  "category": "concrete",
+  "issues": [
+   "random battlefield placement",
+   "enemy units never break",
+   "inefficient hauling"
+  ],
+  "matches": [
+   {
+    "key": "ML-94",
+    "relation": "addresses",
+    "why": "Battlefield placement now avoids overlapping settlements."
+   },
+   {
+    "key": "ML-155",
+    "relation": "same_topic",
+    "why": "Fixes battlefields placed outside targeted region."
+   }
+  ]
+ },
+ {
+  "id": "230202788",
+  "category": "generic",
+  "issues": [
+   "no new content"
+  ],
+  "matches": []
+ },
+ {
+  "id": "230114862",
+  "category": "generic",
+  "issues": [
+   "more bugs than at launch"
+  ],
+  "matches": []
+ },
+ {
+  "id": "221743945",
+  "category": "generic",
+  "issues": [
+   "slow content drops"
+  ],
+  "matches": []
+ },
+ {
+  "id": "221528689",
+  "category": "concrete",
+  "issues": [
+   "no tutorial",
+   "repetitive villager voice line",
+   "bandits"
+  ],
+  "matches": [
+   {
+    "key": "ML-379",
+    "relation": "addresses",
+    "why": "Added logistics tutorial and reworked early tutorials."
+   }
+  ]
+ },
+ {
+  "id": "221048483",
+  "category": "generic",
+  "issues": [
+   "price, unfinished"
+  ],
+  "matches": []
+ },
+ {
+  "id": "220621894",
+  "category": "concrete",
+  "issues": [
+   "villagers stand idle after update"
+  ],
+  "matches": [
+   {
+    "key": "ML-172",
+    "relation": "addresses",
+    "why": "Fixes workers standing still without a path back."
+   },
+   {
+    "key": "ML-474",
+    "relation": "addresses",
+    "why": "Fixes task queue clogging that left workers stuck."
+   }
+  ]
+ },
+ {
+  "id": "232902298",
+  "category": "generic",
+  "issues": [
+   "bugs, small team"
+  ],
+  "matches": []
+ },
+ {
+  "id": "221229010",
+  "category": "generic",
+  "issues": [
+   "slow development"
+  ],
+  "matches": []
+ },
+ {
+  "id": "221459370",
+  "category": "concrete",
+  "issues": [
+   "stuck at 5 families",
+   "small game not counted as food"
+  ],
+  "matches": []
+ },
+ {
+  "id": "233865178",
+  "category": "generic",
+  "issues": [
+   "hard to learn"
+  ],
+  "matches": []
+ },
+ {
+  "id": "230694511",
+  "category": "generic",
+  "issues": [
+   "unfinished"
+  ],
+  "matches": []
+ },
+ {
+  "id": "234182889",
+  "category": "concrete",
+  "issues": [
+   "map is tiny"
+  ],
+  "matches": []
+ },
+ {
+  "id": "220794789",
+  "category": "concrete",
+  "issues": [
+   "bandits steal without warning",
+   "seed prices unbalanced"
+  ],
+  "matches": [
+   {
+    "key": "ML-333",
+    "relation": "addresses",
+    "why": "Changes raider looting so they leave after taking part of loot."
+   },
+   {
+    "key": "ML-440",
+    "relation": "same_topic",
+    "why": "Fixes how raiders pick goods to loot."
+   }
+  ]
+ },
+ {
+  "id": "221050935",
+  "category": "concrete",
+  "issues": [
+   "new regions restart from scratch without support"
+  ],
+  "matches": [
+   {
+    "key": "ML-27",
+    "relation": "addresses",
+    "why": "Planned rework streamlines inter-regional trade."
+   }
+  ]
+ },
+ {
+  "id": "229629670",
+  "category": "generic",
+  "issues": [
+   "no updates, low replayability"
+  ],
+  "matches": []
+ },
+ {
+  "id": "233922583",
+  "category": "concrete",
+  "issues": [
+   "new UI too small and detailed",
+   "Twin Lakes has one fishing spot",
+   "fertile areas random"
+  ],
+  "matches": [
+   {
+    "key": "ML-625",
+    "relation": "caused",
+    "why": "Main HUD refactor introduced the new UI layout."
+   },
+   {
+    "key": "ML-743",
+    "relation": "same_topic",
+    "why": "UI scale limit made relative to resolution."
+   },
+   {
+    "key": "ML-167",
+    "relation": "same_topic",
+    "why": "Fixes Twin Lakes fishing spots placement."
+   }
+  ]
+ },
+ {
+  "id": "234274409",
+  "category": "generic",
+  "issues": [
+   "price vs content"
+  ],
+  "matches": []
+ },
+ {
+  "id": "230753374",
+  "category": "generic",
+  "issues": [
+   "no roadmap"
+  ],
+  "matches": []
+ },
+ {
+  "id": "233277260",
+  "category": "concrete",
+  "issues": [
+   "random fertility and resources",
+   "low tax income, trade prices",
+   "perk tree blocked"
+  ],
+  "matches": [
+   {
+    "key": "ML-619",
+    "relation": "addresses",
+    "why": "Plans release of new Development Perks."
+   },
+   {
+    "key": "ML-23",
+    "relation": "addresses",
+    "why": "Planned trade system rework."
+   }
+  ]
+ },
+ {
+  "id": "229124169",
+  "category": "concrete",
+  "issues": [
+   "pathfinding and peasant AI",
+   "crop rotation and plowing broken",
+   "trade prices"
+  ],
+  "matches": [
+   {
+    "key": "ML-308",
+    "relation": "addresses",
+    "why": "Major pathfinding system updates."
+   },
+   {
+    "key": "ML-56",
+    "relation": "addresses",
+    "why": "Update with pathfinding refactor and optimizations."
+   }
+  ]
+ },
+ {
+  "id": "229712519",
+  "category": "generic",
+  "issues": [
+   "coming soon placeholders"
+  ],
+  "matches": []
+ },
+ {
+  "id": "220470477",
+  "category": "concrete",
+  "issues": [
+   "villager tasks break at high population"
+  ],
+  "matches": [
+   {
+    "key": "ML-474",
+    "relation": "addresses",
+    "why": "Fixes task queue clogging leaving workers stuck."
+   },
+   {
+    "key": "ML-242",
+    "relation": "addresses",
+    "why": "Building caches cut worker task iteration times."
+   }
+  ]
+ },
+ {
+  "id": "230377928",
+  "category": "generic",
+  "issues": [
+   "nothing changed"
+  ],
+  "matches": []
+ },
+ {
+  "id": "229199086",
+  "category": "generic",
+  "issues": [
+   "not much to do"
+  ],
+  "matches": []
+ },
+ {
+  "id": "220837748",
+  "category": "concrete",
+  "issues": [
+   "no town walls",
+   "trade prices absurd",
+   "no interaction with other lords"
+  ],
+  "matches": [
+   {
+    "key": "ML-25",
+    "relation": "addresses",
+    "why": "Planned trade rework adds economic competition between Lords."
+   },
+   {
+    "key": "ML-316",
+    "relation": "same_topic",
+    "why": "Notes town walls are not ready yet."
+   }
+  ]
+ },
+ {
+  "id": "229263904",
+  "category": "concrete",
+  "issues": [
+   "maps lack food source for winter start"
+  ],
+  "matches": []
+ },
+ {
+  "id": "220989072",
+  "category": "concrete",
+  "issues": [
+   "unclear how to make army"
+  ],
+  "matches": []
+ },
+ {
+  "id": "221982578",
+  "category": "concrete",
+  "issues": [
+   "bugs at fast forward"
+  ],
+  "matches": [
+   {
+    "key": "ML-166",
+    "relation": "addresses",
+    "why": "Fixes ox guides running ahead at high game speeds."
+   },
+   {
+    "key": "ML-505",
+    "relation": "addresses",
+    "why": "Fixes ox and guide rotation at higher speeds."
+   },
+   {
+    "key": "ML-582",
+    "relation": "same_topic",
+    "why": "Limits max game speed to 8x."
+   }
+  ]
+ },
+ {
+  "id": "220391702",
+  "category": "generic",
+  "issues": [
+   "generic sim"
+  ],
+  "matches": []
+ },
+ {
+  "id": "221018897",
+  "category": "concrete",
+  "issues": [
+   "no multiplayer or co-op",
+   "no campaign"
+  ],
+  "matches": []
+ },
+ {
+  "id": "230453733",
+  "category": "concrete",
+  "issues": [
+   "crashes at startup"
+  ],
+  "matches": []
+ },
+ {
+  "id": "230112153",
+  "category": "concrete",
+  "issues": [
+   "army does not defend against attacks"
+  ],
+  "matches": []
+ },
+ {
+  "id": "231043890",
+  "category": "concrete",
+  "issues": [
+   "little control over burgage plot shapes"
+  ],
+  "matches": []
+ },
+ {
+  "id": "221548151",
+  "category": "concrete",
+  "issues": [
+   "construction halted by bug"
+  ],
+  "matches": []
+ },
+ {
+  "id": "233675385",
+  "category": "generic",
+  "issues": [
+   "empty promises"
+  ],
+  "matches": []
+ },
+ {
+  "id": "234519126",
+  "category": "generic",
+  "issues": [
+   "slow progress, little to do"
+  ],
+  "matches": []
+ },
+ {
+  "id": "233999277",
+  "category": "concrete",
+  "issues": [
+   "crashes after an hour",
+   "lost saves"
+  ],
+  "matches": [
+   {
+    "key": "ML-671",
+    "relation": "addresses",
+    "why": "Failed save overwrite no longer corrupts original save."
+   }
+  ]
+ },
+ {
+  "id": "230218788",
+  "category": "generic",
+  "issues": [
+   "hollow content"
+  ],
+  "matches": []
+ },
+ {
+  "id": "229509708",
+  "category": "generic",
+  "issues": [
+   "publisher conduct"
+  ],
+  "matches": []
+ },
+ {
+  "id": "229627050",
+  "category": "generic",
+  "issues": [
+   "better alternatives exist"
+  ],
+  "matches": []
+ },
+ {
+  "id": "233236258",
+  "category": "concrete",
+  "issues": [
+   "first battle enemy far outnumbers player"
+  ],
+  "matches": []
+ },
+ {
+  "id": "234179063",
+  "category": "concrete",
+  "issues": [
+   "villager AI stops doing jobs after hours"
+  ],
+  "matches": [
+   {
+    "key": "ML-474",
+    "relation": "addresses",
+    "why": "Fixes task queue clogging leaving workers stuck."
+   },
+   {
+    "key": "ML-172",
+    "relation": "addresses",
+    "why": "Fixes workers standing still without a path."
+   }
+  ]
+ },
+ {
+  "id": "221775322",
+  "category": "concrete",
+  "issues": [
+   "AI hires all mercenaries instantly"
+  ],
+  "matches": []
+ },
+ {
+  "id": "230249469",
+  "category": "generic",
+  "issues": [
+   "early access distrust"
+  ],
+  "matches": []
+ },
+ {
+  "id": "234894803",
+  "category": "concrete",
+  "issues": [
+   "orchard requires choosing fruit",
+   "micromanagement"
+  ],
+  "matches": [
+   {
+    "key": "ML-395",
+    "relation": "same_topic",
+    "why": "Orchard fruit tree planting fix."
+   }
+  ]
+ },
+ {
+  "id": "230026589",
+  "category": "generic",
+  "issues": [
+   "price"
+  ],
+  "matches": []
+ },
+ {
+  "id": "221395132",
+  "category": "generic",
+  "issues": [
+   "development hell"
+  ],
+  "matches": []
+ },
+ {
+  "id": "234045996",
+  "category": "concrete",
+  "issues": [
+   "shallow regional diplomacy and claims",
+   "shallow trade, bandits, tax",
+   "no narrative or progression"
+  ],
+  "matches": [
+   {
+    "key": "ML-25",
+    "relation": "addresses",
+    "why": "Planned trade rework adds economic competition between Lords."
+   },
+   {
+    "key": "ML-27",
+    "relation": "addresses",
+    "why": "Planned rework streamlines inter-regional trade."
+   },
+   {
+    "key": "ML-619",
+    "relation": "addresses",
+    "why": "Plans release of new Development Perks."
+   }
+  ]
+ },
+ {
+  "id": "233971286",
+  "category": "generic",
+  "issues": [
+   "bugs break progress"
+  ],
+  "matches": []
+ },
+ {
+  "id": "221960781",
+  "category": "generic",
+  "issues": [
+   "full of bugs"
+  ],
+  "matches": []
+ },
+ {
+  "id": "221036576",
+  "category": "concrete",
+  "issues": [
+   "combat is poor"
+  ],
+  "matches": []
+ },
+ {
+  "id": "220035447",
+  "category": "concrete",
+  "issues": [
+   "poor new player explanation",
+   "AI factions take over"
+  ],
+  "matches": [
+   {
+    "key": "ML-379",
+    "relation": "addresses",
+    "why": "Added logistics tutorial and reworked early tutorials."
+   }
+  ]
+ },
+ {
+  "id": "229006634",
+  "category": "concrete",
+  "issues": [
+   "placeholder perk system"
+  ],
+  "matches": [
+   {
+    "key": "ML-619",
+    "relation": "addresses",
+    "why": "Plans release of new Development Perks."
+   },
+   {
+    "key": "ML-22",
+    "relation": "same_topic",
+    "why": "Discusses the Development Perk system and next tier."
+   }
+  ]
+ },
+ {
+  "id": "234627408",
+  "category": "concrete",
+  "issues": [
+   "micromanagement, no region-wide production limits",
+   "combat AI spins around",
+   "bandits on fixed schedule"
+  ],
+  "matches": [
+   {
+    "key": "ML-446",
+    "relation": "addresses",
+    "why": "Fixes AI squads dancing in place instead of charging."
+   }
+  ]
+ },
+ {
+  "id": "233715704",
+  "category": "concrete",
+  "issues": [
+   "endgame too easy with mercenaries",
+   "weak AI opponents",
+   "no campaign"
+  ],
+  "matches": []
+ },
+ {
+  "id": "230948757",
+  "category": "generic",
+  "issues": [
+   "unfinished, buggy"
+  ],
+  "matches": []
+ },
+ {
+  "id": "234412482",
+  "category": "concrete",
+  "issues": [
+   "cows milked every month",
+   "crop yields too low for labour"
+  ],
+  "matches": [
+   {
+    "key": "ML-649",
+    "relation": "caused",
+    "why": "Introduced monthly cow milking."
+   },
+   {
+    "key": "ML-717",
+    "relation": "same_topic",
+    "why": "Rye yield balance change."
+   }
+  ]
+ },
+ {
+  "id": "221704302",
+  "category": "concrete",
+  "issues": [
+   "ale not available for level 3 homes despite taverns"
+  ],
+  "matches": [
+   {
+    "key": "ML-665",
+    "relation": "addresses",
+    "why": "Improved beverage drinking logic for families."
+   },
+   {
+    "key": "ML-329",
+    "relation": "same_topic",
+    "why": "Changes which families consume Ale."
+   }
+  ]
+ },
+ {
+  "id": "230834767",
+  "category": "concrete",
+  "issues": [
+   "no town walls"
+  ],
+  "matches": [
+   {
+    "key": "ML-316",
+    "relation": "same_topic",
+    "why": "Notes town walls are not ready yet."
+   }
+  ]
+ },
+ {
+  "id": "233664496",
+  "category": "concrete",
+  "issues": [
+   "families idle at burgage plots"
+  ],
+  "matches": [
+   {
+    "key": "ML-75",
+    "relation": "addresses",
+    "why": "Idle workers resting at workplace no longer go home."
+   },
+   {
+    "key": "ML-76",
+    "relation": "addresses",
+    "why": "Idle workers nearer workplace go inside it."
+   }
+  ]
+ },
+ {
+  "id": "231064803",
+  "category": "generic",
+  "issues": [
+   "unfinished"
+  ],
+  "matches": []
+ },
+ {
+  "id": "220621652",
+  "category": "concrete",
+  "issues": [
+   "combat balance"
+  ],
+  "matches": []
+ },
+ {
+  "id": "233210103",
+  "category": "generic",
+  "issues": [
+   "early access"
+  ],
+  "matches": []
+ },
+ {
+  "id": "233912888",
+  "category": "generic",
+  "issues": [
+   "small major updates"
+  ],
+  "matches": []
+ },
+ {
+  "id": "234493554",
+  "category": "concrete",
+  "issues": [
+   "oxen stuck loading logs in jams"
+  ],
+  "matches": [
+   {
+    "key": "ML-722",
+    "relation": "caused",
+    "why": "Introduced ox guide loading actions for ox carts."
+   },
+   {
+    "key": "ML-660",
+    "relation": "caused",
+    "why": "Introduced guide cart loading for forest log gathering."
+   },
+   {
+    "key": "ML-170",
+    "relation": "same_topic",
+    "why": "Fix for ox guides abandoning ox at last log."
+   }
+  ]
+ },
+ {
+  "id": "220472597",
+  "category": "concrete",
+  "issues": [
+   "construction stalls despite workers and material"
+  ],
+  "matches": [
+   {
+    "key": "ML-346",
+    "relation": "addresses",
+    "why": "Tuned construction worker behaviour."
+   }
+  ]
+ },
+ {
+  "id": "233833777",
+  "category": "concrete",
+  "issues": [
+   "new regions start from scratch",
+   "no resource sharing between owned regions",
+   "wants AI governors"
+  ],
+  "matches": [
+   {
+    "key": "ML-27",
+    "relation": "addresses",
+    "why": "Planned rework streamlines inter-regional trade."
+   }
+  ]
+ },
+ {
+  "id": "234386143",
+  "category": "generic",
+  "issues": [
+   "slow, buggy"
+  ],
+  "matches": []
+ },
+ {
+  "id": "221448234",
+  "category": "concrete",
+  "issues": [
+   "lifeless town, no decor",
+   "bandits unpredictable and steal"
+  ],
+  "matches": [
+   {
+    "key": "ML-333",
+    "relation": "addresses",
+    "why": "Raiders now leave after looting part of settlement."
+   }
+  ]
+ },
+ {
+  "id": "233469375",
+  "category": "concrete",
+  "issues": [
+   "weapons and armor disappear",
+   "storage buildings share gathering zone"
+  ],
+  "matches": [
+   {
+    "key": "ML-121",
+    "relation": "same_topic",
+    "why": "Work Area preview for buildings."
+   }
+  ]
+ },
+ {
+  "id": "230552308",
+  "category": "generic",
+  "issues": [
+   "not updated"
+  ],
+  "matches": []
+ },
+ {
+  "id": "233304908",
+  "category": "concrete",
+  "issues": [
+   "enemy archers overpowered in melee"
+  ],
+  "matches": []
+ },
+ {
+  "id": "221980779",
+  "category": "concrete",
+  "issues": [
+   "logs not delivered",
+   "construction stops randomly"
+  ],
+  "matches": [
+   {
+    "key": "ML-170",
+    "relation": "addresses",
+    "why": "Fixes ox guides abandoning ox at last log."
+   },
+   {
+    "key": "ML-346",
+    "relation": "addresses",
+    "why": "Tuned construction worker behaviour."
+   }
+  ]
+ },
+ {
+  "id": "230498633",
+  "category": "generic",
+  "issues": [
+   "price, broken promises"
+  ],
+  "matches": []
+ },
+ {
+  "id": "221326443",
+  "category": "concrete",
+  "issues": [
+   "crashes on save and load",
+   "farming sows and harvests at wrong times",
+   "growth blocked by animal produce"
+  ],
+  "matches": [
+   {
+    "key": "ML-805",
+    "relation": "addresses",
+    "why": "Fixes field status not switching between plowing, sowing, growing."
+   },
+   {
+    "key": "ML-801",
+    "relation": "addresses",
+    "why": "Fixes late-sown or large fields not allowing harvest."
+   },
+   {
+    "key": "ML-226",
+    "relation": "addresses",
+    "why": "Fixes crash on loading saves with invalid task target."
+   }
+  ]
+ },
+ {
+  "id": "232902603",
+  "category": "generic",
+  "issues": [
+   "slow stability progress"
+  ],
+  "matches": []
+ },
+ {
+  "id": "221884129",
+  "category": "concrete",
+  "issues": [
+   "villagers wander, wait, go home instead of working"
+  ],
+  "matches": [
+   {
+    "key": "ML-146",
+    "relation": "addresses",
+    "why": "Fixes idle workers going home too often."
+   },
+   {
+    "key": "ML-75",
+    "relation": "addresses",
+    "why": "Idle workers resting at workplace no longer go home."
+   }
+  ]
+ },
+ {
+  "id": "234824042",
+  "category": "concrete",
+  "issues": [
+   "only one perk per settlement"
+  ],
+  "matches": [
+   {
+    "key": "ML-619",
+    "relation": "addresses",
+    "why": "Plans release of new Development Perks."
+   },
+   {
+    "key": "ML-22",
+    "relation": "same_topic",
+    "why": "Discusses next tier of Development Perks."
+   }
+  ]
+ },
+ {
+  "id": "221521968",
+  "category": "generic",
+  "issues": [
+   "competitor better"
+  ],
+  "matches": []
+ },
+ {
+  "id": "231080694",
+  "category": "concrete",
+  "issues": [
+   "no combat tutorial",
+   "livestock not explained",
+   "upkeep warning disappears"
+  ],
+  "matches": [
+   {
+    "key": "ML-734",
+    "relation": "addresses",
+    "why": "Adds tutorial popup for Pasture Animals."
+   },
+   {
+    "key": "ML-378",
+    "relation": "same_topic",
+    "why": "Collapse chance tooltip updated."
+   }
+  ]
+ },
+ {
+  "id": "220687418",
+  "category": "concrete",
+  "issues": [
+   "serialization error, out of memory crash"
+  ],
+  "matches": []
+ },
+ {
+  "id": "222127213",
+  "category": "concrete",
+  "issues": [
+   "pastures bugged, cannot raise sheep"
+  ],
+  "matches": [
+   {
+    "key": "ML-559",
+    "relation": "addresses",
+    "why": "Fixes not enough pasture space warning never disappearing."
+   },
+   {
+    "key": "ML-336",
+    "relation": "addresses",
+    "why": "Pasture Space now based on area."
+   }
+  ]
+ },
+ {
+  "id": "221471067",
+  "category": "concrete",
+  "issues": [
+   "no Thai language"
+  ],
+  "matches": []
+ },
+ {
+  "id": "230875571",
+  "category": "concrete",
+  "issues": [
+   "no sandbox options",
+   "separate cities per region"
+  ],
+  "matches": []
+ },
+ {
+  "id": "233999128",
+  "category": "generic",
+  "issues": [
+   "bugs ruin saves"
+  ],
+  "matches": []
+ },
+ {
+  "id": "221843650",
+  "category": "concrete",
+  "issues": [
+   "cannot pre-plan housing areas"
+  ],
+  "matches": []
+ },
+ {
+  "id": "221975769",
+  "category": "concrete",
+  "issues": [
+   "manor construction progress resets on load",
+   "walls and towers vanish on load",
+   "families ignore construction sites"
+  ],
+  "matches": [
+   {
+    "key": "ML-190",
+    "relation": "addresses",
+    "why": "Fixes stone Outer Tower pieces disappearing during reconstruction."
+   },
+   {
+    "key": "ML-535",
+    "relation": "addresses",
+    "why": "Fixes Stone Wall pieces missing during Castle reconstruction."
+   },
+   {
+    "key": "ML-346",
+    "relation": "addresses",
+    "why": "Tuned construction worker behaviour."
+   }
+  ]
+ },
+ {
+  "id": "222122478",
+  "category": "generic",
+  "issues": [
+   "price vs content"
+  ],
+  "matches": []
+ },
+ {
+  "id": "230607312",
+  "category": "generic",
+  "issues": [
+   "little new content"
+  ],
+  "matches": []
+ },
+ {
+  "id": "233396699",
+  "category": "concrete",
+  "issues": [
+   "poor tooltips",
+   "leather progression loop",
+   "trade waiting"
+  ],
+  "matches": []
+ },
+ {
+  "id": "230881724",
+  "category": "concrete",
+  "issues": [
+   "AI conquers regions too fast",
+   "AI armies larger"
+  ],
+  "matches": [
+   {
+    "key": "ML-105",
+    "relation": "same_topic",
+    "why": "AI expansion behaviour limited for settling regions."
+   }
+  ]
+ },
+ {
+  "id": "221920551",
+  "category": "generic",
+  "issues": [
+   "unfinished release"
+  ],
+  "matches": []
+ },
+ {
+  "id": "234029191",
+  "category": "concrete",
+  "issues": [
+   "constant crashes"
+  ],
+  "matches": []
+ },
+ {
+  "id": "234555832",
+  "category": "generic",
+  "issues": [
+   "micromanagement not fun"
+  ],
+  "matches": []
+ },
+ {
+  "id": "234816919",
+  "category": "concrete",
+  "issues": [
+   "flour not baked into bread",
+   "aggressive enemy AI",
+   "slow walking vs fast days"
+  ],
+  "matches": []
+ },
+ {
+  "id": "234849271",
+  "category": "concrete",
+  "issues": [
+   "waiting for influence to wage war"
+  ],
+  "matches": [
+   {
+    "key": "ML-697",
+    "relation": "addresses",
+    "why": "Settlement milestones now grant Influence."
+   },
+   {
+    "key": "ML-698",
+    "relation": "addresses",
+    "why": "Wooden Church construction grants Influence."
+   }
+  ]
+ },
+ {
+  "id": "234296213",
+  "category": "generic",
+  "issues": [
+   "placeholders"
+  ],
+  "matches": []
+ },
+ {
+  "id": "222205287",
+  "category": "concrete",
+  "issues": [
+   "poor tutorials and explanations"
+  ],
+  "matches": [
+   {
+    "key": "ML-379",
+    "relation": "addresses",
+    "why": "Added logistics tutorial and reworked early tutorials."
+   }
+  ]
+ },
+ {
+  "id": "234075954",
+  "category": "generic",
+  "issues": [
+   "price"
+  ],
+  "matches": []
+ },
+ {
+  "id": "221941446",
+  "category": "concrete",
+  "issues": [
+   "tavern bug",
+   "production chains break",
+   "citizens do not bake bread"
+  ],
+  "matches": [
+   {
+    "key": "ML-484",
+    "relation": "addresses",
+    "why": "Fixes workers stuck drinking at the tavern."
+   }
+  ]
+ },
+ {
+  "id": "230425706",
+  "category": "generic",
+  "issues": [
+   "slow development"
+  ],
+  "matches": []
+ },
+ {
+  "id": "229095091",
+  "category": "generic",
+  "issues": [
+   "worse over time"
+  ],
+  "matches": []
+ },
+ {
+  "id": "233259028",
+  "category": "generic",
+  "issues": [
+   "bugs"
+  ],
+  "matches": []
+ },
+ {
+  "id": "234852301",
+  "category": "concrete",
+  "issues": [
+   "constant crashes"
+  ],
+  "matches": []
+ },
+ {
+  "id": "220077370",
+  "category": "concrete",
+  "issues": [
+   "villagers stuck on doors and each other",
+   "oxen refuse to move",
+   "handcart road use"
+  ],
+  "matches": [
+   {
+    "key": "ML-165",
+    "relation": "addresses",
+    "why": "Fixes workers clogging in narrow doorway."
+   },
+   {
+    "key": "ML-473",
+    "relation": "addresses",
+    "why": "Fixes characters stuck facing each other."
+   },
+   {
+    "key": "ML-170",
+    "relation": "addresses",
+    "why": "Fixes ox guides abandoning ox."
+   }
+  ]
+ },
+ {
+  "id": "222101299",
+  "category": "generic",
+  "issues": [
+   "little progression"
+  ],
+  "matches": []
+ },
+ {
+  "id": "230867215",
+  "category": "concrete",
+  "issues": [
+   "approval gates house upgrades",
+   "peasants avoid distant well"
+  ],
+  "matches": [
+   {
+    "key": "ML-82",
+    "relation": "addresses",
+    "why": "Families now pick well with shortest round trip."
+   },
+   {
+    "key": "ML-69",
+    "relation": "same_topic",
+    "why": "Approval tiers affect plot income."
+   }
+  ]
+ },
+ {
+  "id": "231079884",
+  "category": "concrete",
+  "issues": [
+   "dead region cannot be resettled",
+   "no income graph",
+   "harvest micromanagement"
+  ],
+  "matches": []
+ },
+ {
+  "id": "220010001",
+  "category": "generic",
+  "issues": [
+   "not expected genre"
+  ],
+  "matches": []
+ },
+ {
+  "id": "234155036",
+  "category": "concrete",
+  "issues": [
+   "unharvested crops vanish",
+   "farmers use farthest fields",
+   "plowing bottleneck"
+  ],
+  "matches": [
+   {
+    "key": "ML-801",
+    "relation": "same_topic",
+    "why": "Field harvest timing fix for late-sown or large fields."
+   }
+  ]
+ },
+ {
+  "id": "221340191",
+  "category": "generic",
+  "issues": [
+   "slow development"
+  ],
+  "matches": []
+ },
+ {
+  "id": "233780785",
+  "category": "generic",
+  "issues": [
+   "slow updates"
+  ],
+  "matches": []
+ },
+ {
+  "id": "230190320",
+  "category": "generic",
+  "issues": [
+   "little content"
+  ],
+  "matches": []
+ },
+ {
+  "id": "220659089",
+  "category": "concrete",
+  "issues": [
+   "crashes in combat"
+  ],
+  "matches": [
+   {
+    "key": "ML-578",
+    "relation": "same_topic",
+    "why": "Fixes stall when fighting near cliffs."
+   }
+  ]
+ }
+]

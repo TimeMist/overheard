@@ -1,0 +1,1352 @@
+[
+ {
+  "id": "234708002",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "slow development, cash grab"
+ },
+ {
+  "id": "230310990",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "slow development, little progress"
+ },
+ {
+  "id": "222185903",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "no visible progress"
+ },
+ {
+  "id": "233966719",
+  "attributed": true,
+  "patch_version": "Major Update #8",
+  "change": "Pasture Animals (Cows, Calves, Sheep, Lambs) become hungry during Winter and will consume Animal Feed each month (or die without).",
+  "review_quote": "Winter comes around and my entire live stock across the whole map dies in the first month.",
+  "confidence": 0.9,
+  "complaint_topic": "update broke livestock balance"
+ },
+ {
+  "id": "230494976",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "wants more content"
+ },
+ {
+  "id": "229444922",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "underdeveloped for price"
+ },
+ {
+  "id": "230636990",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "unchanged since launch"
+ },
+ {
+  "id": "229352592",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "bugs and balance"
+ },
+ {
+  "id": "230542637",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "game-breaking bugs"
+ },
+ {
+  "id": "220049213",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "incomplete after two years"
+ },
+ {
+  "id": "229300392",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "no gameplay changes"
+ },
+ {
+  "id": "229198605",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "same game after years"
+ },
+ {
+  "id": "231034554",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "harvest yield bug"
+ },
+ {
+  "id": "230893925",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "food and economy struggle"
+ },
+ {
+  "id": "222211778",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "incomplete early access"
+ },
+ {
+  "id": "232985894",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "clunky resource management"
+ },
+ {
+  "id": "233210458",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "frequent crashes"
+ },
+ {
+  "id": "230278445",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "lack of tutorial, micromanagement"
+ },
+ {
+  "id": "234571746",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "frequent crashes"
+ },
+ {
+  "id": "230687504",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "bugs and slow development"
+ },
+ {
+  "id": "234042445",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "lacks content"
+ },
+ {
+  "id": "234066523",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "underdeveloped military and regions"
+ },
+ {
+  "id": "231018129",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "no tutorial"
+ },
+ {
+  "id": "234759101",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "lacks late game content"
+ },
+ {
+  "id": "220360905",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "overpriced"
+ },
+ {
+  "id": "221614707",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "poor pacing and UI"
+ },
+ {
+  "id": "230043988",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "incomplete, needs more work"
+ },
+ {
+  "id": "234214081",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "bug blocks expansion"
+ },
+ {
+  "id": "230506911",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "shallow gameplay, crashes"
+ },
+ {
+  "id": "234788861",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "lacks content, boring battles"
+ },
+ {
+  "id": "234012268",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "bug prevents raising troops"
+ },
+ {
+  "id": "230392112",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "no meaningful content"
+ },
+ {
+  "id": "222138476",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "slow progress"
+ },
+ {
+  "id": "222114249",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "unfinished, little content"
+ },
+ {
+  "id": "220648265",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "multi-region and balance issues"
+ },
+ {
+  "id": "230269532",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "bugs, combat and hauling"
+ },
+ {
+  "id": "230202788",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "no new content"
+ },
+ {
+  "id": "230114862",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "more bugs than launch"
+ },
+ {
+  "id": "221743945",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "slow content timeline"
+ },
+ {
+  "id": "221528689",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "difficulty and no tutorial"
+ },
+ {
+  "id": "221048483",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "overpriced unfinished game"
+ },
+ {
+  "id": "220621894",
+  "attributed": true,
+  "patch_version": "Major Update #6",
+  "change": "Idle Workers that can sit down to rest at the Workplace no longer go home.",
+  "review_quote": "the last update made this game unplayable.  villagers stop doing anything.  Just stand around.",
+  "confidence": 0.55,
+  "complaint_topic": "villagers idle after update"
+ },
+ {
+  "id": "232902298",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "bugs and small team"
+ },
+ {
+  "id": "221229010",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "slow development"
+ },
+ {
+  "id": "221459370",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "unclear population growth"
+ },
+ {
+  "id": "233865178",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "not intuitive, too hard"
+ },
+ {
+  "id": "230694511",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "no sign of finishing"
+ },
+ {
+  "id": "234182889",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "tiny map"
+ },
+ {
+  "id": "220794789",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "bandits and bugs"
+ },
+ {
+  "id": "221050935",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "little evolution, regions"
+ },
+ {
+  "id": "229629670",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "slow updates, low replayability"
+ },
+ {
+  "id": "233922583",
+  "attributed": true,
+  "patch_version": "Major Update #8",
+  "change": "Main HUD has been refactored; a new layout, features and art.",
+  "review_quote": "The UI has became horrendous, it is too detailled and too small, making it difficult to read and quickly identify.",
+  "confidence": 0.85,
+  "complaint_topic": "new HUD hard to read"
+ },
+ {
+  "id": "234274409",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "overpriced for content"
+ },
+ {
+  "id": "230753374",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "no meaningful updates, no roadmap"
+ },
+ {
+  "id": "233277260",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "economy and RNG imbalance"
+ },
+ {
+  "id": "229124169",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "regression, pathfinding, farming"
+ },
+ {
+  "id": "229712519",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "coming soon placeholders"
+ },
+ {
+  "id": "220470477",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "AI breaks at high population"
+ },
+ {
+  "id": "230377928",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "nothing changed"
+ },
+ {
+  "id": "229199086",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "little to do"
+ },
+ {
+  "id": "220837748",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "lacks events and depth"
+ },
+ {
+  "id": "229263904",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "maps unplayable on challenging"
+ },
+ {
+  "id": "220989072",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "slow pace, unclear army"
+ },
+ {
+  "id": "221982578",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "fast-forward bugs"
+ },
+ {
+  "id": "220391702",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "generic gameplay"
+ },
+ {
+  "id": "221018897",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "lacks multiplayer"
+ },
+ {
+  "id": "230453733",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "crashes at startup"
+ },
+ {
+  "id": "230112153",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "army useless"
+ },
+ {
+  "id": "231043890",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "burgage plot shape control"
+ },
+ {
+  "id": "221548151",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "construction bug"
+ },
+ {
+  "id": "233675385",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "stuck in early access"
+ },
+ {
+  "id": "234519126",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "slow progress, little to do"
+ },
+ {
+  "id": "233999277",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "crashes lose saves"
+ },
+ {
+  "id": "230218788",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "hollow content"
+ },
+ {
+  "id": "229509708",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "publisher banning users"
+ },
+ {
+  "id": "229627050",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "better alternatives exist"
+ },
+ {
+  "id": "233236258",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "unfair opening battle"
+ },
+ {
+  "id": "234179063",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "villager AI breaks saves"
+ },
+ {
+  "id": "221775322",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "AI mercenary advantage"
+ },
+ {
+  "id": "230249469",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "early access distrust"
+ },
+ {
+  "id": "234894803",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "excessive micromanagement"
+ },
+ {
+  "id": "230026589",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "overpriced unfinished game"
+ },
+ {
+  "id": "221395132",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "constant reworks, dev hell"
+ },
+ {
+  "id": "234045996",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "focus on balance over features"
+ },
+ {
+  "id": "233971286",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "progress-breaking bugs"
+ },
+ {
+  "id": "221960781",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "full of bugs"
+ },
+ {
+  "id": "221036576",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "slow progress, weak combat"
+ },
+ {
+  "id": "220035447",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "poor onboarding, AI dominance"
+ },
+ {
+  "id": "229006634",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "less content, placeholder perks"
+ },
+ {
+  "id": "234627408",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "micromanagement, combat, AI"
+ },
+ {
+  "id": "233715704",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "lacking end game"
+ },
+ {
+  "id": "230948757",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "added complexity, still broken"
+ },
+ {
+  "id": "234412482",
+  "attributed": true,
+  "patch_version": "Major Update #8",
+  "change": "Sheep may only be sheared once per year during Summer. Cows are milked monthly, but not during Winter.",
+  "review_quote": "Cows somehow get milked every month, while large rye/crop fields can take an entire season to grow",
+  "confidence": 0.5,
+  "complaint_topic": "economy and farming imbalance"
+ },
+ {
+  "id": "221704302",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "ale requirement frustration"
+ },
+ {
+  "id": "230834767",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "no town walls"
+ },
+ {
+  "id": "233664496",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "idle families"
+ },
+ {
+  "id": "231064803",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "unfinished product"
+ },
+ {
+  "id": "220621652",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "little change, combat balance"
+ },
+ {
+  "id": "233210103",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "unfinished early access"
+ },
+ {
+  "id": "233912888",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "small major updates"
+ },
+ {
+  "id": "234493554",
+  "attributed": true,
+  "patch_version": "Major Update #8",
+  "change": "Implemented guide cart loading actions for forest log gathering.",
+  "review_quote": "all of your ox's and handlers are stuck in one big pile by some wood forever stuck loading",
+  "confidence": 0.6,
+  "complaint_topic": "ox logistics stuck"
+ },
+ {
+  "id": "220472597",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "construction not working"
+ },
+ {
+  "id": "233833777",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "regional expansion micromanagement"
+ },
+ {
+  "id": "234386143",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "slow development, bugs"
+ },
+ {
+  "id": "221448234",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "lifeless town, bandits"
+ },
+ {
+  "id": "233469375",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "disappearing goods, storage zones"
+ },
+ {
+  "id": "230552308",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "not updated"
+ },
+ {
+  "id": "233304908",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "overpowered enemy units"
+ },
+ {
+  "id": "221980779",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "logistics and construction bugs"
+ },
+ {
+  "id": "230498633",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "overpriced half-baked"
+ },
+ {
+  "id": "221326443",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "crashes and broken farming"
+ },
+ {
+  "id": "232902603",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "stability issues"
+ },
+ {
+  "id": "221884129",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "villager AI useless"
+ },
+ {
+  "id": "234824042",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "perks limited to one"
+ },
+ {
+  "id": "221521968",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "better alternatives exist"
+ },
+ {
+  "id": "231080694",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "weak tutorials"
+ },
+ {
+  "id": "220687418",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "save corruption error"
+ },
+ {
+  "id": "222127213",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "pastures bugged"
+ },
+ {
+  "id": "221471067",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "missing Thai language"
+ },
+ {
+  "id": "230875571",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "too slow and grindy"
+ },
+ {
+  "id": "233999128",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "save-ruining bugs"
+ },
+ {
+  "id": "221843650",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "no planned building areas"
+ },
+ {
+  "id": "221975769",
+  "attributed": true,
+  "patch_version": "Major Update #6",
+  "change": "Burgage Plot Upgrade: “Expansion” now gives +1 Living Space to the Plot regardless of Level.",
+  "review_quote": "Upgrading Burgage Plot Tier is broken (with supply chain to market vendors being random) and quickly leads to overpopulation (+1 family space at T3 and T4).",
+  "confidence": 0.5,
+  "complaint_topic": "manor and burgage bugs"
+ },
+ {
+  "id": "222122478",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "too little content"
+ },
+ {
+  "id": "230607312",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "no new content"
+ },
+ {
+  "id": "233396699",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "progression and tooltips"
+ },
+ {
+  "id": "230881724",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "aggressive AI conquest"
+ },
+ {
+  "id": "221920551",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "unfinished and buggy"
+ },
+ {
+  "id": "234029191",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "constant crashes"
+ },
+ {
+  "id": "234555832",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "tedious micromanagement"
+ },
+ {
+  "id": "234816919",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "food chain AI failure"
+ },
+ {
+  "id": "234849271",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "war and influence waiting"
+ },
+ {
+  "id": "234296213",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "only placeholders"
+ },
+ {
+  "id": "222205287",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "poorly explained"
+ },
+ {
+  "id": "234075954",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "overpriced"
+ },
+ {
+  "id": "221941446",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "production chain bugs"
+ },
+ {
+  "id": "230425706",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "content dries up quickly"
+ },
+ {
+  "id": "229095091",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "game got worse"
+ },
+ {
+  "id": "233259028",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "full of bugs"
+ },
+ {
+  "id": "234852301",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "constant crashes"
+ },
+ {
+  "id": "220077370",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "pathing and stuck villagers"
+ },
+ {
+  "id": "222101299",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "lacks progression and depth"
+ },
+ {
+  "id": "230867215",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "approval-gated upgrades"
+ },
+ {
+  "id": "231079884",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "regions and combat issues"
+ },
+ {
+  "id": "220010001",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "not expected genre"
+ },
+ {
+  "id": "234155036",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "slow development"
+ },
+ {
+  "id": "221340191",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "tedious farming mechanics"
+ },
+ {
+  "id": "233780785",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "slow updates"
+ },
+ {
+  "id": "230190320",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "little content, abandoned"
+ },
+ {
+  "id": "220659089",
+  "attributed": false,
+  "patch_version": null,
+  "change": null,
+  "review_quote": null,
+  "confidence": 0.85,
+  "complaint_topic": "crashes in combat"
+ }
+]

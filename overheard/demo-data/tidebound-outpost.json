@@ -1,0 +1,55 @@
+{
+  "game": {
+    "name": "Tidebound Outpost",
+    "genre": "Colony builder",
+    "pitch": "Build a fishing village on an island that drifts between seasons.",
+    "projectKey": "TIDE"
+  },
+  "versions": [
+    { "name": "1.0", "released": true, "releasedDaysAgo": 75 },
+    { "name": "1.1", "released": true, "releasedDaysAgo": 40 },
+    { "name": "1.2", "released": true, "releasedDaysAgo": 6 },
+    { "name": "1.3-beta", "released": true, "releasedDaysAgo": 3 },
+    { "name": "1.3", "released": false }
+  ],
+  "tickets": [
+    { "key": "TIDE-101", "type": "Bug", "summary": "Save file corrupted after winter drift event", "done": true, "fixVersions": ["1.2"] },
+    { "key": "TIDE-114", "type": "Bug", "summary": "Crash when demolishing a dock with boats moored", "done": true, "fixVersions": ["1.3-beta"] },
+    { "key": "TIDE-120", "type": "Story", "summary": "Rebalance late-game fish market prices", "done": false, "fixVersions": ["1.3"] },
+    { "key": "TIDE-087", "type": "Bug", "summary": "Autosave causes frame stutter on large maps", "done": false, "fixVersions": [] },
+    { "key": "TIDE-072", "type": "Bug", "summary": "Villagers path into the sea when the shoreline shifts", "done": true, "fixVersions": ["1.1"] },
+    { "key": "TIDE-090", "type": "Story", "summary": "Add lighthouse building to extend night fishing", "done": true, "fixVersions": ["1.1"] },
+    { "key": "TIDE-095", "type": "Bug", "summary": "Tooltip text overflows in German localisation", "done": false, "fixVersions": ["1.3"] },
+    { "key": "TIDE-099", "type": "Task", "summary": "Steam achievements for first winter survived", "done": true, "fixVersions": ["1.2"] },
+    { "key": "TIDE-108", "type": "Bug", "summary": "Smokehouse output not counted in weekly report", "done": false, "fixVersions": [] },
+    { "key": "TIDE-118", "type": "Story", "summary": "Seasonal festival event for spring drift", "done": false, "fixVersions": ["1.3"] }
+  ],
+  "reviews": [
+    { "id": "tide-r01", "votedUp": false, "daysAgo": 12, "playtimeMin": 1840, "text": "Thirty hours in and my save is gone. The island drifted into winter, the game froze, and now the file won't load. Not touching it again until this is fixed.", "expect": { "ticket": "TIDE-101", "status": "fixed" } },
+    { "id": "tide-r02", "votedUp": false, "daysAgo": 18, "playtimeMin": 960, "text": "Lost two villages to the winter drift save bug. Back up your saves manually before every season change.", "expect": { "ticket": "TIDE-101", "status": "fixed" } },
+    { "id": "tide-r03", "votedUp": true, "daysAgo": 9, "playtimeMin": 2400, "text": "Love the drifting island idea. Only complaint: one of my saves corrupted going into winter, so I can't fully recommend it yet. Close though.", "expect": { "ticket": "TIDE-101", "status": "fixed" } },
+
+    { "id": "tide-r04", "votedUp": false, "daysAgo": 4, "playtimeMin": 610, "text": "Game crashes every time I demolish a dock. Turns out it only happens if boats are still tied up. Annoying when you're rebuilding the harbour.", "expect": { "ticket": "TIDE-114", "status": "in_beta" } },
+    { "id": "tide-r05", "votedUp": false, "daysAgo": 8, "playtimeMin": 300, "text": "Crash to desktop when removing a pier. Happened three times in a row.", "expect": { "ticket": "TIDE-114", "status": "in_beta" } },
+    { "id": "tide-r06", "votedUp": true, "daysAgo": 2, "playtimeMin": 1500, "text": "Great builder, but tip for others: move your boats away before tearing down a dock or it will crash.", "expect": { "ticket": "TIDE-114", "status": "in_beta" } },
+
+    { "id": "tide-r07", "votedUp": false, "daysAgo": 5, "playtimeMin": 3100, "text": "Late game economy is broken. Fish sell for almost nothing once you have three harbours, so there's no reason to expand.", "expect": { "ticket": "TIDE-120", "status": "planned" } },
+    { "id": "tide-r08", "votedUp": false, "daysAgo": 11, "playtimeMin": 2700, "text": "Fish prices crash in the late game and never recover. Feels like the market was never tested past year five.", "expect": { "ticket": "TIDE-120", "status": "planned" } },
+    { "id": "tide-r09", "votedUp": true, "daysAgo": 14, "playtimeMin": 2200, "text": "Recommended, but the fish market needs balancing. Everything is worthless after a while.", "expect": { "ticket": "TIDE-120", "status": "planned" } },
+
+    { "id": "tide-r10", "votedUp": false, "daysAgo": 3, "playtimeMin": 1300, "text": "Big maps stutter every few minutes. I think it's the autosave, the game freezes for a second each time.", "expect": { "ticket": "TIDE-087", "status": "known" } },
+    { "id": "tide-r11", "votedUp": true, "daysAgo": 16, "playtimeMin": 900, "text": "Relaxing game. Performance dips on big islands though, every autosave hitches.", "expect": { "ticket": "TIDE-087", "status": "known" } },
+    { "id": "tide-r12", "votedUp": false, "daysAgo": 22, "playtimeMin": 450, "text": "Unplayable lag spikes once the village gets big.", "expect": { "ticket": "TIDE-087", "status": "known" } },
+
+    { "id": "tide-r13", "votedUp": false, "daysAgo": 5, "playtimeMin": 1700, "text": "Villagers are walking into the sea again. I thought this was fixed in 1.1? Lost half my fishermen yesterday.", "expect": { "ticket": "TIDE-072", "status": "regression?" } },
+    { "id": "tide-r14", "votedUp": false, "daysAgo": 10, "playtimeMin": 820, "text": "When the coast moves my workers just keep walking straight into the water and drown.", "expect": { "ticket": "TIDE-072", "status": "regression?" } },
+    { "id": "tide-r15", "votedUp": false, "daysAgo": 2, "playtimeMin": 2600, "text": "The drowning villagers bug is back after the last patch.", "expect": { "ticket": "TIDE-072", "status": "regression?" } },
+
+    { "id": "tide-r16", "votedUp": false, "daysAgo": 3, "playtimeMin": 700, "text": "Since the update my workers get stuck on bridges and just stand there. The whole supply chain stops.", "expect": { "ticket": null, "status": "new" } },
+    { "id": "tide-r17", "votedUp": false, "daysAgo": 2, "playtimeMin": 1100, "text": "Workers freeze in the middle of bridges after 1.2. Have to demolish and rebuild the bridge to unstick them.", "expect": { "ticket": null, "status": "new" } },
+    { "id": "tide-r18", "votedUp": true, "daysAgo": 1, "playtimeMin": 1900, "text": "Still a great game but villagers getting stuck on bridges since the latest patch is driving me mad.", "expect": { "ticket": null, "status": "new" } },
+
+    { "id": "tide-r19", "votedUp": true, "daysAgo": 7, "playtimeMin": 3500, "text": "One of the most relaxing builders I've played. The seasons make every year feel different.", "expect": null },
+    { "id": "tide-r20", "votedUp": false, "daysAgo": 13, "playtimeMin": 120, "text": "Not for me. Too slow.", "expect": null }
+  ]
+}

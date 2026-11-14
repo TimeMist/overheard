@@ -115,6 +115,19 @@ resolver.define('setAppId', async ({ payload }) => {
 });
 
 resolver.define('ingestNow', async () => runIngest());
+// Issue panel: the player groups linked to the ticket being viewed. The key comes from Jira's context, not the browser.
+resolver.define('getTicketImpact', async ({ context }) => {
+  const key = context?.extension?.issue?.key;
+  const { game, groups } = await agentGroups();
+  const linked = groups.filter((g) => key && g.ticket?.key === key);
+  return {
+    game,
+    reviews: linked.reduce((n, g) => n + g.reviews, 0),
+    groups: linked.map((g) => ({ id: String(g.id), title: g.title, reviews: g.reviews, negative: g.negative,
+      status: g.status, quotes: g.quotes.slice(0, 2), reply: g.reply })),
+  };
+});
+
 resolver.define('extractNow', async () => ({ extraction: await startExtraction() }));
 resolver.define('getProjects', async () => listProjects());
 

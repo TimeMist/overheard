@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import ForgeReconciler, { Button, DynamicTable, Inline, Label, Link, Lozenge, SectionMessage, Select, Stack, Text, Textfield } from '@forge/react';
 import { invoke } from '@forge/bridge';
+import { STATUS } from './status-lozenges';
 
 const head = { cells: [
   { key: 'vote', content: 'Rating' },
@@ -20,18 +21,6 @@ const clusterHead = { cells: [
   { key: 'latest', content: 'Latest' },
 ] };
 
-// How each code-computed status is shown. "Possible" and "New" never claim anything to players.
-const STATUS = {
-  fixed: ['success', 'Fixed'],
-  in_beta: ['inprogress', 'In beta'],
-  planned: ['new', 'Planned'],
-  known: ['default', 'Known'],
-  'regression?': ['removed', 'Regression?'],
-  caused: ['moved', 'Caused by a change'],
-  possible: ['default', 'Possible match, check it'],
-  new: ['moved', 'New'],
-  checking: ['default', 'Checking…'],
-};
 
 const dateOf = (sec) => new Date(Number(sec) * 1000).toISOString().slice(0, 10);
 

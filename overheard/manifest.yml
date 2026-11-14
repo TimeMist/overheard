@@ -6,6 +6,14 @@ modules:
         function: resolver
       render: native
       title: Overheard
+  jira:issuePanel:
+    - key: overheard-issue-panel
+      resource: panel
+      resolver:
+        function: resolver
+      render: native
+      title: Player reports
+      icon: https://developer.atlassian.com/platform/forge/images/issue-panel-icon.svg
   scheduledTrigger:
     - key: ingest-reviews-hourly
       function: ingest
@@ -93,6 +101,8 @@ modules:
 resources:
   - key: main
     path: src/frontend/index.jsx
+  - key: panel
+    path: src/frontend/panel.jsx
 permissions:
   scopes:
     - read:jira-work

@@ -156,6 +156,7 @@ const App = () => {
       )}
       {clusterRows.length > 0 && <DynamicTable caption="Top issues" head={clusterHead} rows={clusterRows} isLoading={busy} />}
       <DynamicTable caption="Latest reviews" head={head} rows={rows} isLoading={!state || busy} emptyView="No reviews yet. Set a Steam app ID and fetch, or try a demo game." />
+      <Text>Overheard isn't endorsed by or affiliated with Valve or Steam. Steam review data is provided as is.</Text>
     </Stack>
   );
 };

@@ -10,3 +10,6 @@ export const STATUS = {
   new: ['moved', 'New'],
   checking: ['default', 'Checking…'],
 };
+
+// Forge prefixes resolver errors with its own sentence; show only ours.
+export const errorText = (e) => String(e?.message ?? e).replace(/^There was an error invoking the function - /, '');

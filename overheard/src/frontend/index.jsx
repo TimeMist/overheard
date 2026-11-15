@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
-import ForgeReconciler, { Button, DynamicTable, Inline, Label, Link, Lozenge, SectionMessage, Select, Stack, Text, Textfield } from '@forge/react';
+import ForgeReconciler, { Button, DynamicTable, Heading, Inline, Label, Link, Lozenge, Modal, ModalBody, ModalFooter, ModalHeader, ModalTitle, ModalTransition, SectionMessage, Select, Spinner, Stack, Strong, Text, Textfield } from '@forge/react';
 import { invoke } from '@forge/bridge';
-import { STATUS } from './status-lozenges';
+import { STATUS, errorText } from './status-lozenges';
 
 const head = { cells: [
   { key: 'vote', content: 'Rating' },
@@ -10,19 +10,18 @@ const head = { cells: [
   { key: 'date', content: 'Updated' },
 ] };
 
+// Widths are percentages; five columns keep the table readable at normal Jira widths.
 const clusterHead = { cells: [
-  { key: 'title', content: 'Issue' },
-  { key: 'reviews', content: 'Reviews' },
-  { key: 'negative', content: 'Negative' },
-  { key: 'quote', content: 'What players say' },
-  { key: 'ticket', content: 'Jira ticket' },
-  { key: 'status', content: 'Status' },
-  { key: 'reply', content: 'Suggested reply' },
-  { key: 'latest', content: 'Latest' },
+  { key: 'title', content: 'Problem', width: 20 },
+  { key: 'quote', content: 'What players say', width: 20 },
+  { key: 'ticket', content: 'Jira ticket', width: 20 },
+  { key: 'status', content: 'Status', width: 16 },
+  { key: 'reply', content: 'Suggested reply', width: 24 },
 ] };
 
 
-const dateOf = (sec) => new Date(Number(sec) * 1000).toISOString().slice(0, 10);
+const dateOf = (sec) => new Date(Number(sec) * 1000).toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
+const capitalise = (s) => String(s ?? '').replace(/^./, (c) => c.toUpperCase());
 
 const isDemo = (id) => String(id ?? '').startsWith('demo:');
 
@@ -38,6 +37,7 @@ const App = () => {
   const [message, setMessage] = useState(null);
   const [busy, setBusy] = useState(false);
   const [projects, setProjects] = useState([]);
+  const [confirmRegroup, setConfirmRegroup] = useState(false);
 
   const load = async () => {
     const s = await invoke('getState');
@@ -45,14 +45,20 @@ const App = () => {
     setAppId(isDemo(s.appId) ? '' : s.appId ?? '');
   };
   useEffect(() => {
-    load().catch((e) => setMessage({ appearance: 'error', text: e.message }));
-    invoke('getProjects').then(setProjects).catch((e) => setMessage({ appearance: 'error', text: e.message }));
+    load().catch((e) => setMessage({ appearance: 'error', text: errorText(e) }));
+    invoke('getProjects').then(setProjects).catch((e) => setMessage({ appearance: 'error', text: errorText(e) }));
   }, []);
+  // Refresh by itself while processing runs, so nobody has to keep pressing Refresh.
+  useEffect(() => {
+    if (!state?.extracting) return undefined;
+    const t = setTimeout(() => load().catch(() => {}), 8000);
+    return () => clearTimeout(t);
+  }, [state]);
 
   const run = async (fn) => {
     setBusy(true);
     setMessage(null);
-    try { await fn(); await load(); } catch (e) { setMessage({ appearance: 'error', text: e.message }); }
+    try { await fn(); await load(); } catch (e) { setMessage({ appearance: 'error', text: errorText(e) }); }
     setBusy(false);
   };
 
@@ -88,9 +94,13 @@ const App = () => {
   const clusterRows = (state?.clusters ?? []).map((c) => ({
     key: String(c.id),
     cells: [
-      { key: 'title', content: <Stack space="space.050"><Text>{c.title}</Text><Lozenge>{c.category}</Lozenge></Stack> },
-      { key: 'reviews', content: String(c.reviews) },
-      { key: 'negative', content: String(c.negative) },
+      { key: 'title', content: (
+        <Stack space="space.050">
+          <Text><Strong>{c.title}</Strong></Text>
+          <Inline><Lozenge>{capitalise(c.category)}</Lozenge></Inline>
+          <Text>{`${c.reviews} review${c.reviews === 1 ? '' : 's'}, ${c.negative} negative. Latest: ${dateOf(c.latest)}`}</Text>
+        </Stack>
+      ) },
       { key: 'quote', content: <Stack space="space.050">{c.quotes.slice(0, 2).map((q, n) => <Text key={n}>{`“${q}”`}</Text>)}</Stack> },
       { key: 'ticket', content: (
         <Stack space="space.050">
@@ -106,7 +116,6 @@ const App = () => {
       ) },
       { key: 'status', content: STATUS[c.status] ? <Lozenge appearance={STATUS[c.status][0]}>{STATUS[c.status][1]}</Lozenge> : <Text>Pick a Jira space</Text> },
       { key: 'reply', content: <Text>{c.reply ?? (c.status === 'possible' || c.status === 'caused' ? 'Check the match before replying.' : '—')}</Text> },
-      { key: 'latest', content: dateOf(c.latest) },
     ],
   }));
   const pending = p.done < p.total || (state?.unclustered ?? 0) > 0 || (state?.unmatched ?? 0) > 0;
@@ -124,38 +133,61 @@ const App = () => {
   return (
     <Stack space="space.200">
       {message && <SectionMessage appearance={message.appearance}><Text>{message.text}</Text></SectionMessage>}
+      <Text>Overheard reads a game's Steam reviews, groups the problems players describe, and matches each one to a ticket in your Jira space.</Text>
+      <Heading as="h3">1. Choose a game</Heading>
+      <Inline space="space.100" alignBlock="center" shouldWrap>
+        <Text>Try a demo game:</Text>
+        {(state?.demoGames ?? []).map((g) => (
+          <Button key={g.slug} appearance={demo?.slug === g.slug ? 'primary' : 'default'} onClick={() => loadDemo(g.slug)} isDisabled={busy}>{g.name}</Button>
+        ))}
+      </Inline>
       <Stack space="space.050">
-        <Label labelFor="appId">Steam app ID</Label>
+        <Label labelFor="appId">Or a real game's Steam app ID</Label>
         <Inline space="space.100" alignBlock="center" shouldWrap>
           <Textfield id="appId" width={160} value={appId} onChange={(e) => setAppId(e.target.value)} placeholder="e.g. 2868840" />
           <Button onClick={save} isDisabled={busy}>Save</Button>
           <Button appearance="primary" onClick={fetchNow} isDisabled={busy || !state?.appId}>Fetch reviews now</Button>
         </Inline>
       </Stack>
+      <Heading as="h3">2. Choose the Jira space with the game's backlog</Heading>
       <Stack space="space.050">
-        <Label labelFor="project">Jira space with the game's backlog</Label>
+        <Label labelFor="project">Jira space</Label>
         <Inline space="space.100" alignBlock="center" shouldWrap>
           <Select inputId="project" options={projectOptions} value={projectOptions.find((o) => o.value === state?.project) ?? null}
             onChange={(o) => o && setProject(o.value)} isDisabled={busy} placeholder="Pick a space" />
           {demo && state?.project && <Button onClick={loadBacklog} isDisabled={busy}>{`Load ${demo.name} backlog into ${state.project}`}</Button>}
         </Inline>
+        {demo && state?.project && !(state.clusters ?? []).some((c) => c.ticket) && <Text>{`A demo game needs its backlog: loading it creates 10 tickets in ${state.project}.`}</Text>}
+        {projects.length === 0 && state && <Text>No Jira spaces found. Create a Software space, then reload this page.</Text>}
       </Stack>
-      <Inline space="space.100" alignBlock="center" shouldWrap>
-        <Text>Or try a demo game:</Text>
-        {(state?.demoGames ?? []).map((g) => (
-          <Button key={g.slug} appearance="subtle" onClick={() => loadDemo(g.slug)} isDisabled={busy}>{g.name}</Button>
-        ))}
-      </Inline>
       {state?.appId && (
+        <Stack space="space.050">
         <Inline space="space.100" alignBlock="center" shouldWrap>
-          <Text>{`${demo ? `Demo game: ${demo.name}. ` : ''}Issues extracted for ${p.done} of ${p.total} reviews${state.unclustered ? `, ${state.unclustered} waiting to be grouped` : ''}${state.extracting ? ' (running…)' : ''}. AI usage today: ${state.tokensToday.toLocaleString()} of ${state.tokenCap.toLocaleString()} tokens.`}</Text>
+          {state.extracting && <Spinner size="small" label="Processing reviews" />}
+          <Text>{`${demo ? `Demo game: ${demo.name}. ` : ''}${state.extracting ? 'Processing: issues' : 'Issues'} extracted for ${p.done} of ${p.total} reviews${state.unclustered ? `, ${state.unclustered} waiting to be grouped` : ''}.`}</Text>
+        </Inline>
+        <Text>{`AI usage today: ${state.tokensToday.toLocaleString()} of ${state.tokenCap.toLocaleString()} tokens.`}</Text>
+        <Inline space="space.100" alignBlock="center" shouldWrap>
           <Button onClick={extractNow} isDisabled={busy || state.extracting || !pending}>Process now</Button>
-          <Button appearance="subtle" onClick={regroup} isDisabled={busy || state.extracting || !(state.clusters ?? []).length}>Regroup</Button>
+          <Button appearance="subtle" onClick={() => setConfirmRegroup(true)} isDisabled={busy || state.extracting || !(state.clusters ?? []).length}>Regroup</Button>
           <Button appearance="subtle" onClick={() => run(async () => {})} isDisabled={busy}>Refresh</Button>
         </Inline>
+        </Stack>
       )}
-      {clusterRows.length > 0 && <DynamicTable caption="Top issues" head={clusterHead} rows={clusterRows} isLoading={busy} />}
-      <DynamicTable caption="Latest reviews" head={head} rows={rows} isLoading={!state || busy} emptyView="No reviews yet. Set a Steam app ID and fetch, or try a demo game." />
+      {clusterRows.length > 0 && <DynamicTable caption="Top problems players report" head={clusterHead} rows={clusterRows} isLoading={busy} isFixedSize />}
+      <DynamicTable caption="Latest reviews" head={head} rows={rows} rowsPerPage={10} isLoading={!state || busy} emptyView="No reviews yet. Choose a demo game, or enter a Steam app ID and fetch its reviews." />
+      <ModalTransition>
+        {confirmRegroup && (
+          <Modal onClose={() => setConfirmRegroup(false)}>
+            <ModalHeader><ModalTitle>Regroup all reviews?</ModalTitle></ModalHeader>
+            <ModalBody><Text>Overheard will group the problems again from scratch and match them to Jira again. Links you made by hand will be cleared.</Text></ModalBody>
+            <ModalFooter>
+              <Button appearance="subtle" onClick={() => setConfirmRegroup(false)}>Cancel</Button>
+              <Button appearance="warning" onClick={() => { setConfirmRegroup(false); regroup(); }}>Regroup</Button>
+            </ModalFooter>
+          </Modal>
+        )}
+      </ModalTransition>
       <Text>Overheard isn't endorsed by or affiliated with Valve or Steam. Steam review data is provided as is.</Text>
     </Stack>
   );

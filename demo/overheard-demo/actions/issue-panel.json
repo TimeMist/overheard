@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "id": "issue-panel",
+  "target": "web",
+  "url": "https://one-atlas-twto.atlassian.net/browse/HOLC-5",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "setup": [
+    {
+      "type": "wait",
+      "selector": "role=button[name=\"Expand sidebar\"]",
+      "label": "sidebar collapsed"
+    },
+    {
+      "type": "wait",
+      "selector": "text=\"3 player reviews mention this\"",
+      "label": "panel loaded"
+    }
+  ],
+  "steps": [
+    {
+      "type": "dwell",
+      "ms": 1500
+    },
+    {
+      "type": "hover",
+      "selectors": [
+        "text=\"Steps to reproduce\""
+      ],
+      "label": "ticket description"
+    },
+    {
+      "type": "scroll",
+      "dy": 520,
+      "ms": 1500,
+      "label": "down to the panel"
+    },
+    {
+      "type": "highlight",
+      "selectors": [
+        "text=\"3 player reviews mention this\""
+      ],
+      "label": "review count",
+      "ms": 2200
+    },
+    {
+      "type": "hover",
+      "selectors": [
+        "text=\"“The falling parcel bug is back.”\""
+      ],
+      "label": "player quote"
+    },
+    {
+      "type": "highlight",
+      "selectors": [
+        "text=\"Suggested reply to players\""
+      ],
+      "label": "reply",
+      "ms": 2500
+    },
+    {
+      "type": "dwell",
+      "ms": 1000
+    }
+  ]
+}

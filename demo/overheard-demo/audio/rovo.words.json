@@ -1,0 +1,238 @@
+{
+  "text": "And anyone can just ask. The Overheard agent in Rovo answers from the same data. [curious] Is the train crash known? [pause] Yes. It's in beta. Here's the ticket, and here's the reply. Ask about something players never mentioned... and it says so. [firmly] It doesn't invent an answer.",
+  "voice": "eRP4lt8urq24DVJq1sTT",
+  "model": "eleven_v4",
+  "provider": "elevenlabs",
+  "timestamps": [
+    {
+      "text": "And",
+      "startSec": 0,
+      "endSec": 0.24
+    },
+    {
+      "text": "anyone",
+      "startSec": 0.32,
+      "endSec": 0.72
+    },
+    {
+      "text": "can",
+      "startSec": 0.8,
+      "endSec": 0.96
+    },
+    {
+      "text": "just",
+      "startSec": 1.04,
+      "endSec": 1.12
+    },
+    {
+      "text": "ask.",
+      "startSec": 1.28,
+      "endSec": 1.88
+    },
+    {
+      "text": "The",
+      "startSec": 2.08,
+      "endSec": 2.16
+    },
+    {
+      "text": "Overheard",
+      "startSec": 2.24,
+      "endSec": 2.72
+    },
+    {
+      "text": "agent",
+      "startSec": 2.8,
+      "endSec": 3.04
+    },
+    {
+      "text": "in",
+      "startSec": 3.12,
+      "endSec": 3.2
+    },
+    {
+      "text": "Rovo",
+      "startSec": 3.28,
+      "endSec": 3.76
+    },
+    {
+      "text": "answers",
+      "startSec": 3.84,
+      "endSec": 4.24
+    },
+    {
+      "text": "from",
+      "startSec": 4.32,
+      "endSec": 4.4
+    },
+    {
+      "text": "the",
+      "startSec": 4.44,
+      "endSec": 4.48
+    },
+    {
+      "text": "same",
+      "startSec": 4.64,
+      "endSec": 4.88
+    },
+    {
+      "text": "data.",
+      "startSec": 4.96,
+      "endSec": 5.36
+    },
+    {
+      "text": "Is",
+      "startSec": 5.888,
+      "endSec": 5.92
+    },
+    {
+      "text": "the",
+      "startSec": 5.96,
+      "endSec": 6
+    },
+    {
+      "text": "train",
+      "startSec": 6.08,
+      "endSec": 6.32
+    },
+    {
+      "text": "crash",
+      "startSec": 6.4,
+      "endSec": 6.64
+    },
+    {
+      "text": "known?",
+      "startSec": 6.72,
+      "endSec": 7.08
+    },
+    {
+      "text": "Yes.",
+      "startSec": 7.92,
+      "endSec": 8.44
+    },
+    {
+      "text": "It's",
+      "startSec": 8.56,
+      "endSec": 8.72
+    },
+    {
+      "text": "in",
+      "startSec": 8.76,
+      "endSec": 8.8
+    },
+    {
+      "text": "beta.",
+      "startSec": 8.88,
+      "endSec": 9.44
+    },
+    {
+      "text": "Here's",
+      "startSec": 9.68,
+      "endSec": 9.92
+    },
+    {
+      "text": "the",
+      "startSec": 9.96,
+      "endSec": 10
+    },
+    {
+      "text": "ticket,",
+      "startSec": 10.08,
+      "endSec": 10.64
+    },
+    {
+      "text": "and",
+      "startSec": 10.72,
+      "endSec": 10.96
+    },
+    {
+      "text": "here's",
+      "startSec": 11.04,
+      "endSec": 11.28
+    },
+    {
+      "text": "the",
+      "startSec": 11.32,
+      "endSec": 11.36
+    },
+    {
+      "text": "reply.",
+      "startSec": 11.64,
+      "endSec": 12.16
+    },
+    {
+      "text": "Ask",
+      "startSec": 12.4,
+      "endSec": 12.64
+    },
+    {
+      "text": "about",
+      "startSec": 12.76,
+      "endSec": 12.88
+    },
+    {
+      "text": "something",
+      "startSec": 12.96,
+      "endSec": 13.28
+    },
+    {
+      "text": "players",
+      "startSec": 13.36,
+      "endSec": 13.76
+    },
+    {
+      "text": "never",
+      "startSec": 13.92,
+      "endSec": 14.16
+    },
+    {
+      "text": "mentioned...",
+      "startSec": 14.24,
+      "endSec": 15.04
+    },
+    {
+      "text": "and",
+      "startSec": 15.2,
+      "endSec": 15.28
+    },
+    {
+      "text": "it",
+      "startSec": 15.36,
+      "endSec": 15.44
+    },
+    {
+      "text": "says",
+      "startSec": 15.56,
+      "endSec": 15.68
+    },
+    {
+      "text": "so.",
+      "startSec": 15.76,
+      "endSec": 16.16
+    },
+    {
+      "text": "It",
+      "startSec": 16.52,
+      "endSec": 16.56
+    },
+    {
+      "text": "doesn't",
+      "startSec": 16.68,
+      "endSec": 16.96
+    },
+    {
+      "text": "invent",
+      "startSec": 17.04,
+      "endSec": 17.6
+    },
+    {
+      "text": "an",
+      "startSec": 17.68,
+      "endSec": 17.84
+    },
+    {
+      "text": "answer.",
+      "startSec": 17.92,
+      "endSec": 18.56
+    }
+  ]
+}

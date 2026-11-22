@@ -1,0 +1,218 @@
+{
+  "text": "We tested it on three made-up games, each with a backlog full of decoy tickets. [pause] It read fifty-nine of sixty reviews correctly. It grouped fifty-two of fifty-three problems correctly. [proudly] And it matched all eighteen groups to the right ticket... or to none.",
+  "voice": "eRP4lt8urq24DVJq1sTT",
+  "model": "eleven_v4",
+  "provider": "elevenlabs",
+  "timestamps": [
+    {
+      "text": "We",
+      "startSec": 0,
+      "endSec": 0.16
+    },
+    {
+      "text": "tested",
+      "startSec": 0.36,
+      "endSec": 0.56
+    },
+    {
+      "text": "it",
+      "startSec": 0.64,
+      "endSec": 0.72
+    },
+    {
+      "text": "on",
+      "startSec": 0.84,
+      "endSec": 0.96
+    },
+    {
+      "text": "three",
+      "startSec": 1.04,
+      "endSec": 1.28
+    },
+    {
+      "text": "made-up",
+      "startSec": 1.36,
+      "endSec": 1.68
+    },
+    {
+      "text": "games,",
+      "startSec": 1.76,
+      "endSec": 2.4
+    },
+    {
+      "text": "each",
+      "startSec": 2.48,
+      "endSec": 2.72
+    },
+    {
+      "text": "with",
+      "startSec": 2.8,
+      "endSec": 2.88
+    },
+    {
+      "text": "a",
+      "startSec": 2.92,
+      "endSec": 2.96
+    },
+    {
+      "text": "backlog",
+      "startSec": 3.04,
+      "endSec": 3.6
+    },
+    {
+      "text": "full",
+      "startSec": 3.68,
+      "endSec": 3.92
+    },
+    {
+      "text": "of",
+      "startSec": 4,
+      "endSec": 4.08
+    },
+    {
+      "text": "decoy",
+      "startSec": 4.16,
+      "endSec": 4.48
+    },
+    {
+      "text": "tickets.",
+      "startSec": 4.56,
+      "endSec": 5.067
+    },
+    {
+      "text": "It",
+      "startSec": 6.16,
+      "endSec": 6.24
+    },
+    {
+      "text": "read",
+      "startSec": 6.36,
+      "endSec": 6.48
+    },
+    {
+      "text": "fifty-nine",
+      "startSec": 6.64,
+      "endSec": 7.2
+    },
+    {
+      "text": "of",
+      "startSec": 7.28,
+      "endSec": 7.52
+    },
+    {
+      "text": "sixty",
+      "startSec": 7.64,
+      "endSec": 7.84
+    },
+    {
+      "text": "reviews",
+      "startSec": 7.92,
+      "endSec": 8.4
+    },
+    {
+      "text": "correctly.",
+      "startSec": 8.48,
+      "endSec": 9.44
+    },
+    {
+      "text": "It",
+      "startSec": 9.52,
+      "endSec": 9.6
+    },
+    {
+      "text": "grouped",
+      "startSec": 9.72,
+      "endSec": 10
+    },
+    {
+      "text": "fifty-two",
+      "startSec": 10.107,
+      "endSec": 10.64
+    },
+    {
+      "text": "of",
+      "startSec": 10.72,
+      "endSec": 10.88
+    },
+    {
+      "text": "fifty-three",
+      "startSec": 10.92,
+      "endSec": 11.52
+    },
+    {
+      "text": "problems",
+      "startSec": 11.6,
+      "endSec": 12
+    },
+    {
+      "text": "correctly.",
+      "startSec": 12.08,
+      "endSec": 12.96
+    },
+    {
+      "text": "And",
+      "startSec": 13.234,
+      "endSec": 13.28
+    },
+    {
+      "text": "it",
+      "startSec": 13.36,
+      "endSec": 13.52
+    },
+    {
+      "text": "matched",
+      "startSec": 13.6,
+      "endSec": 14
+    },
+    {
+      "text": "all",
+      "startSec": 14.08,
+      "endSec": 14.32
+    },
+    {
+      "text": "eighteen",
+      "startSec": 14.44,
+      "endSec": 14.64
+    },
+    {
+      "text": "groups",
+      "startSec": 14.8,
+      "endSec": 15.04
+    },
+    {
+      "text": "to",
+      "startSec": 15.12,
+      "endSec": 15.2
+    },
+    {
+      "text": "the",
+      "startSec": 15.28,
+      "endSec": 15.36
+    },
+    {
+      "text": "right",
+      "startSec": 15.44,
+      "endSec": 15.68
+    },
+    {
+      "text": "ticket...",
+      "startSec": 15.76,
+      "endSec": 16.48
+    },
+    {
+      "text": "or",
+      "startSec": 16.6,
+      "endSec": 16.72
+    },
+    {
+      "text": "to",
+      "startSec": 16.88,
+      "endSec": 16.96
+    },
+    {
+      "text": "none.",
+      "startSec": 17.04,
+      "endSec": 17.68
+    }
+  ]
+}

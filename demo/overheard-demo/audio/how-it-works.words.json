@@ -1,0 +1,518 @@
+{
+  "text": "Under the hood, it runs entirely on Atlassian Forge. Every hour, it reads new and updated reviews from Steam's public review feed. No key, no login, and no player IDs are stored. [pause] That connector is the only part that knows about Steam... so other review sites, like app stores, could plug in the same way. [pause] Forge LLMs pull out each problem, group similar ones, and match them to tickets. [pause] Then plain code decides the status, and writes the reply, from the ticket's status, versions and release dates. When a match is unsure, Overheard says: possible match, check it. And it drafts nothing.",
+  "voice": "eRP4lt8urq24DVJq1sTT",
+  "model": "eleven_v4",
+  "provider": "elevenlabs",
+  "timestamps": [
+    {
+      "text": "Under",
+      "startSec": 0,
+      "endSec": 0.24
+    },
+    {
+      "text": "the",
+      "startSec": 0.32,
+      "endSec": 0.4
+    },
+    {
+      "text": "hood,",
+      "startSec": 0.48,
+      "endSec": 0.96
+    },
+    {
+      "text": "it",
+      "startSec": 1.04,
+      "endSec": 1.12
+    },
+    {
+      "text": "runs",
+      "startSec": 1.28,
+      "endSec": 1.44
+    },
+    {
+      "text": "entirely",
+      "startSec": 1.6,
+      "endSec": 2.24
+    },
+    {
+      "text": "on",
+      "startSec": 2.32,
+      "endSec": 2.4
+    },
+    {
+      "text": "Atlassian",
+      "startSec": 2.48,
+      "endSec": 2.96
+    },
+    {
+      "text": "Forge.",
+      "startSec": 3.04,
+      "endSec": 3.8
+    },
+    {
+      "text": "Every",
+      "startSec": 4.08,
+      "endSec": 4.32
+    },
+    {
+      "text": "hour,",
+      "startSec": 4.4,
+      "endSec": 4.8
+    },
+    {
+      "text": "it",
+      "startSec": 4.88,
+      "endSec": 4.96
+    },
+    {
+      "text": "reads",
+      "startSec": 5.04,
+      "endSec": 5.28
+    },
+    {
+      "text": "new",
+      "startSec": 5.36,
+      "endSec": 5.6
+    },
+    {
+      "text": "and",
+      "startSec": 5.68,
+      "endSec": 5.84
+    },
+    {
+      "text": "updated",
+      "startSec": 5.92,
+      "endSec": 6.32
+    },
+    {
+      "text": "reviews",
+      "startSec": 6.4,
+      "endSec": 6.8
+    },
+    {
+      "text": "from",
+      "startSec": 6.88,
+      "endSec": 7.04
+    },
+    {
+      "text": "Steam's",
+      "startSec": 7.2,
+      "endSec": 7.52
+    },
+    {
+      "text": "public",
+      "startSec": 7.68,
+      "endSec": 7.84
+    },
+    {
+      "text": "review",
+      "startSec": 7.92,
+      "endSec": 8.16
+    },
+    {
+      "text": "feed.",
+      "startSec": 8.24,
+      "endSec": 8.64
+    },
+    {
+      "text": "No",
+      "startSec": 9.04,
+      "endSec": 9.2
+    },
+    {
+      "text": "key,",
+      "startSec": 9.36,
+      "endSec": 9.92
+    },
+    {
+      "text": "no",
+      "startSec": 10,
+      "endSec": 10.08
+    },
+    {
+      "text": "login,",
+      "startSec": 10.16,
+      "endSec": 10.72
+    },
+    {
+      "text": "and",
+      "startSec": 10.8,
+      "endSec": 10.88
+    },
+    {
+      "text": "no",
+      "startSec": 10.96,
+      "endSec": 11.12
+    },
+    {
+      "text": "player",
+      "startSec": 11.2,
+      "endSec": 11.52
+    },
+    {
+      "text": "IDs",
+      "startSec": 11.6,
+      "endSec": 12
+    },
+    {
+      "text": "are",
+      "startSec": 12.08,
+      "endSec": 12.16
+    },
+    {
+      "text": "stored.",
+      "startSec": 12.24,
+      "endSec": 12.72
+    },
+    {
+      "text": "That",
+      "startSec": 14,
+      "endSec": 14.16
+    },
+    {
+      "text": "connector",
+      "startSec": 14.44,
+      "endSec": 14.72
+    },
+    {
+      "text": "is",
+      "startSec": 14.8,
+      "endSec": 14.88
+    },
+    {
+      "text": "the",
+      "startSec": 14.96,
+      "endSec": 15.12
+    },
+    {
+      "text": "only",
+      "startSec": 15.2,
+      "endSec": 15.44
+    },
+    {
+      "text": "part",
+      "startSec": 15.6,
+      "endSec": 15.76
+    },
+    {
+      "text": "that",
+      "startSec": 15.84,
+      "endSec": 15.92
+    },
+    {
+      "text": "knows",
+      "startSec": 16,
+      "endSec": 16.24
+    },
+    {
+      "text": "about",
+      "startSec": 16.36,
+      "endSec": 16.48
+    },
+    {
+      "text": "Steam...",
+      "startSec": 16.56,
+      "endSec": 17.44
+    },
+    {
+      "text": "so",
+      "startSec": 17.56,
+      "endSec": 17.68
+    },
+    {
+      "text": "other",
+      "startSec": 17.92,
+      "endSec": 18.08
+    },
+    {
+      "text": "review",
+      "startSec": 18.24,
+      "endSec": 18.4
+    },
+    {
+      "text": "sites,",
+      "startSec": 18.48,
+      "endSec": 18.88
+    },
+    {
+      "text": "like",
+      "startSec": 18.96,
+      "endSec": 19.12
+    },
+    {
+      "text": "app",
+      "startSec": 19.2,
+      "endSec": 19.36
+    },
+    {
+      "text": "stores,",
+      "startSec": 19.44,
+      "endSec": 19.92
+    },
+    {
+      "text": "could",
+      "startSec": 20,
+      "endSec": 20.08
+    },
+    {
+      "text": "plug",
+      "startSec": 20.16,
+      "endSec": 20.32
+    },
+    {
+      "text": "in",
+      "startSec": 20.36,
+      "endSec": 20.4
+    },
+    {
+      "text": "the",
+      "startSec": 20.48,
+      "endSec": 20.56
+    },
+    {
+      "text": "same",
+      "startSec": 20.68,
+      "endSec": 20.8
+    },
+    {
+      "text": "way.",
+      "startSec": 20.92,
+      "endSec": 21.12
+    },
+    {
+      "text": "Forge",
+      "startSec": 22.16,
+      "endSec": 22.48
+    },
+    {
+      "text": "LLMs",
+      "startSec": 22.56,
+      "endSec": 23.04
+    },
+    {
+      "text": "pull",
+      "startSec": 23.2,
+      "endSec": 23.28
+    },
+    {
+      "text": "out",
+      "startSec": 23.36,
+      "endSec": 23.6
+    },
+    {
+      "text": "each",
+      "startSec": 23.68,
+      "endSec": 23.84
+    },
+    {
+      "text": "problem,",
+      "startSec": 23.92,
+      "endSec": 24.64
+    },
+    {
+      "text": "group",
+      "startSec": 24.76,
+      "endSec": 24.88
+    },
+    {
+      "text": "similar",
+      "startSec": 24.96,
+      "endSec": 25.28
+    },
+    {
+      "text": "ones,",
+      "startSec": 25.36,
+      "endSec": 25.84
+    },
+    {
+      "text": "and",
+      "startSec": 25.92,
+      "endSec": 26
+    },
+    {
+      "text": "match",
+      "startSec": 26.12,
+      "endSec": 26.24
+    },
+    {
+      "text": "them",
+      "startSec": 26.32,
+      "endSec": 26.48
+    },
+    {
+      "text": "to",
+      "startSec": 26.56,
+      "endSec": 26.64
+    },
+    {
+      "text": "tickets.",
+      "startSec": 26.88,
+      "endSec": 27.147
+    },
+    {
+      "text": "Then",
+      "startSec": 28.24,
+      "endSec": 28.4
+    },
+    {
+      "text": "plain",
+      "startSec": 28.72,
+      "endSec": 28.96
+    },
+    {
+      "text": "code",
+      "startSec": 29.04,
+      "endSec": 29.28
+    },
+    {
+      "text": "decides",
+      "startSec": 29.36,
+      "endSec": 29.76
+    },
+    {
+      "text": "the",
+      "startSec": 29.84,
+      "endSec": 29.92
+    },
+    {
+      "text": "status,",
+      "startSec": 30.2,
+      "endSec": 30.533
+    },
+    {
+      "text": "and",
+      "startSec": 30.587,
+      "endSec": 30.64
+    },
+    {
+      "text": "writes",
+      "startSec": 30.76,
+      "endSec": 30.88
+    },
+    {
+      "text": "the",
+      "startSec": 30.96,
+      "endSec": 31
+    },
+    {
+      "text": "reply,",
+      "startSec": 31.04,
+      "endSec": 31.68
+    },
+    {
+      "text": "from",
+      "startSec": 31.76,
+      "endSec": 31.84
+    },
+    {
+      "text": "the",
+      "startSec": 31.88,
+      "endSec": 31.92
+    },
+    {
+      "text": "ticket's",
+      "startSec": 32,
+      "endSec": 32.32
+    },
+    {
+      "text": "status,",
+      "startSec": 32.4,
+      "endSec": 33.04
+    },
+    {
+      "text": "versions",
+      "startSec": 33.12,
+      "endSec": 33.6
+    },
+    {
+      "text": "and",
+      "startSec": 33.68,
+      "endSec": 33.76
+    },
+    {
+      "text": "release",
+      "startSec": 33.92,
+      "endSec": 34.08
+    },
+    {
+      "text": "dates.",
+      "startSec": 34.16,
+      "endSec": 35.12
+    },
+    {
+      "text": "When",
+      "startSec": 35.2,
+      "endSec": 35.28
+    },
+    {
+      "text": "a",
+      "startSec": 35.32,
+      "endSec": 35.36
+    },
+    {
+      "text": "match",
+      "startSec": 35.48,
+      "endSec": 35.6
+    },
+    {
+      "text": "is",
+      "startSec": 35.64,
+      "endSec": 35.68
+    },
+    {
+      "text": "unsure,",
+      "startSec": 35.76,
+      "endSec": 36.56
+    },
+    {
+      "text": "Overheard",
+      "startSec": 36.72,
+      "endSec": 37.12
+    },
+    {
+      "text": "says:",
+      "startSec": 37.28,
+      "endSec": 37.64
+    },
+    {
+      "text": "possible",
+      "startSec": 37.84,
+      "endSec": 38.16
+    },
+    {
+      "text": "match,",
+      "startSec": 38.24,
+      "endSec": 38.8
+    },
+    {
+      "text": "check",
+      "startSec": 38.88,
+      "endSec": 39.04
+    },
+    {
+      "text": "it.",
+      "startSec": 39.12,
+      "endSec": 39.6
+    },
+    {
+      "text": "And",
+      "startSec": 39.68,
+      "endSec": 39.76
+    },
+    {
+      "text": "it",
+      "startSec": 39.84,
+      "endSec": 39.92
+    },
+    {
+      "text": "drafts",
+      "startSec": 40.08,
+      "endSec": 40.4
+    },
+    {
+      "text": "nothing.",
+      "startSec": 40.48,
+      "endSec": 41.12
+    }
+  ]
+}

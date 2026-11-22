@@ -1,0 +1,198 @@
+{
+  "text": "[warmly] Overheard is a Jira app. It reads a game's Steam reviews, groups the problems players describe, and matches each one to a ticket in your Jira space. [pause] This is Hollow Courier... a made-up co-op game, with twenty reviews.",
+  "voice": "eRP4lt8urq24DVJq1sTT",
+  "model": "eleven_v4",
+  "provider": "elevenlabs",
+  "timestamps": [
+    {
+      "text": "Overheard",
+      "startSec": 0.08,
+      "endSec": 0.72
+    },
+    {
+      "text": "is",
+      "startSec": 0.8,
+      "endSec": 0.88
+    },
+    {
+      "text": "a",
+      "startSec": 0.96,
+      "endSec": 1.04
+    },
+    {
+      "text": "Jira",
+      "startSec": 1.12,
+      "endSec": 1.44
+    },
+    {
+      "text": "app.",
+      "startSec": 1.52,
+      "endSec": 1.96
+    },
+    {
+      "text": "It",
+      "startSec": 2.16,
+      "endSec": 2.32
+    },
+    {
+      "text": "reads",
+      "startSec": 2.44,
+      "endSec": 2.56
+    },
+    {
+      "text": "a",
+      "startSec": 2.6,
+      "endSec": 2.64
+    },
+    {
+      "text": "game's",
+      "startSec": 2.72,
+      "endSec": 3.04
+    },
+    {
+      "text": "Steam",
+      "startSec": 3.16,
+      "endSec": 3.28
+    },
+    {
+      "text": "reviews,",
+      "startSec": 3.36,
+      "endSec": 4
+    },
+    {
+      "text": "groups",
+      "startSec": 4.08,
+      "endSec": 4.4
+    },
+    {
+      "text": "the",
+      "startSec": 4.44,
+      "endSec": 4.48
+    },
+    {
+      "text": "problems",
+      "startSec": 4.56,
+      "endSec": 4.96
+    },
+    {
+      "text": "players",
+      "startSec": 5.04,
+      "endSec": 5.28
+    },
+    {
+      "text": "describe,",
+      "startSec": 5.36,
+      "endSec": 6.16
+    },
+    {
+      "text": "and",
+      "startSec": 6.28,
+      "endSec": 6.4
+    },
+    {
+      "text": "matches",
+      "startSec": 6.6,
+      "endSec": 6.8
+    },
+    {
+      "text": "each",
+      "startSec": 6.88,
+      "endSec": 7.12
+    },
+    {
+      "text": "one",
+      "startSec": 7.2,
+      "endSec": 7.44
+    },
+    {
+      "text": "to",
+      "startSec": 7.48,
+      "endSec": 7.52
+    },
+    {
+      "text": "a",
+      "startSec": 7.6,
+      "endSec": 7.68
+    },
+    {
+      "text": "ticket",
+      "startSec": 7.84,
+      "endSec": 8
+    },
+    {
+      "text": "in",
+      "startSec": 8.08,
+      "endSec": 8.16
+    },
+    {
+      "text": "your",
+      "startSec": 8.2,
+      "endSec": 8.24
+    },
+    {
+      "text": "Jira",
+      "startSec": 8.4,
+      "endSec": 8.64
+    },
+    {
+      "text": "space.",
+      "startSec": 8.88,
+      "endSec": 9.147
+    },
+    {
+      "text": "This",
+      "startSec": 10.4,
+      "endSec": 10.56
+    },
+    {
+      "text": "is",
+      "startSec": 10.72,
+      "endSec": 10.88
+    },
+    {
+      "text": "Hollow",
+      "startSec": 10.96,
+      "endSec": 11.2
+    },
+    {
+      "text": "Courier...",
+      "startSec": 11.36,
+      "endSec": 12.24
+    },
+    {
+      "text": "a",
+      "startSec": 12.28,
+      "endSec": 12.32
+    },
+    {
+      "text": "made-up",
+      "startSec": 12.4,
+      "endSec": 12.72
+    },
+    {
+      "text": "co-op",
+      "startSec": 12.8,
+      "endSec": 13.12
+    },
+    {
+      "text": "game,",
+      "startSec": 13.28,
+      "endSec": 13.6
+    },
+    {
+      "text": "with",
+      "startSec": 13.72,
+      "endSec": 13.84
+    },
+    {
+      "text": "twenty",
+      "startSec": 13.92,
+      "endSec": 14.24
+    },
+    {
+      "text": "reviews.",
+      "startSec": 14.32,
+      "endSec": 15.12
+    }
+  ]
+}

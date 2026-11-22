@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "clip": "in-beta.mp4",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "durationSec": 23.7,
+  "events": [
+    {
+      "type": "hover",
+      "atMs": 374,
+      "x": 665,
+      "y": 487,
+      "label": "crash quotes"
+    },
+    {
+      "type": "highlight",
+      "atMs": 4980,
+      "x": 1093,
+      "y": 485,
+      "width": 394,
+      "height": 20,
+      "label": "ticket HOLC-2"
+    },
+    {
+      "type": "highlight",
+      "atMs": 10109,
+      "x": 1332,
+      "y": 476,
+      "width": 41,
+      "height": 16,
+      "label": "In beta status"
+    },
+    {
+      "type": "highlight",
+      "atMs": 17531,
+      "x": 1593,
+      "y": 534,
+      "width": 574,
+      "height": 60,
+      "label": "suggested reply"
+    }
+  ]
+}

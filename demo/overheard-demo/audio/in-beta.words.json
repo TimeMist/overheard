@@ -1,0 +1,328 @@
+{
+  "text": "Three players say the game crashes when a parcel lands on a train. Overheard found the ticket. It's done, and its fix version is a beta. So the status is: In beta. [pause] And here's a reply you can post. It names the beta, and its release date. [confident] Those come from Jira, not from the AI. So the reply can't promise something Jira doesn't say.",
+  "voice": "eRP4lt8urq24DVJq1sTT",
+  "model": "eleven_v4",
+  "provider": "elevenlabs",
+  "timestamps": [
+    {
+      "text": "Three",
+      "startSec": 0,
+      "endSec": 0.24
+    },
+    {
+      "text": "players",
+      "startSec": 0.32,
+      "endSec": 0.64
+    },
+    {
+      "text": "say",
+      "startSec": 0.76,
+      "endSec": 0.88
+    },
+    {
+      "text": "the",
+      "startSec": 0.96,
+      "endSec": 1.04
+    },
+    {
+      "text": "game",
+      "startSec": 1.12,
+      "endSec": 1.36
+    },
+    {
+      "text": "crashes",
+      "startSec": 1.44,
+      "endSec": 2
+    },
+    {
+      "text": "when",
+      "startSec": 2.08,
+      "endSec": 2.16
+    },
+    {
+      "text": "a",
+      "startSec": 2.24,
+      "endSec": 2.32
+    },
+    {
+      "text": "parcel",
+      "startSec": 2.4,
+      "endSec": 2.8
+    },
+    {
+      "text": "lands",
+      "startSec": 2.88,
+      "endSec": 3.12
+    },
+    {
+      "text": "on",
+      "startSec": 3.16,
+      "endSec": 3.2
+    },
+    {
+      "text": "a",
+      "startSec": 3.24,
+      "endSec": 3.28
+    },
+    {
+      "text": "train.",
+      "startSec": 3.36,
+      "endSec": 3.84
+    },
+    {
+      "text": "Overheard",
+      "startSec": 4.32,
+      "endSec": 4.8
+    },
+    {
+      "text": "found",
+      "startSec": 4.88,
+      "endSec": 5.12
+    },
+    {
+      "text": "the",
+      "startSec": 5.16,
+      "endSec": 5.2
+    },
+    {
+      "text": "ticket.",
+      "startSec": 5.28,
+      "endSec": 5.84
+    },
+    {
+      "text": "It's",
+      "startSec": 6,
+      "endSec": 6.24
+    },
+    {
+      "text": "done,",
+      "startSec": 6.4,
+      "endSec": 6.8
+    },
+    {
+      "text": "and",
+      "startSec": 6.88,
+      "endSec": 6.96
+    },
+    {
+      "text": "its",
+      "startSec": 7.04,
+      "endSec": 7.12
+    },
+    {
+      "text": "fix",
+      "startSec": 7.2,
+      "endSec": 7.44
+    },
+    {
+      "text": "version",
+      "startSec": 7.64,
+      "endSec": 7.84
+    },
+    {
+      "text": "is",
+      "startSec": 7.92,
+      "endSec": 8
+    },
+    {
+      "text": "a",
+      "startSec": 8.04,
+      "endSec": 8.08
+    },
+    {
+      "text": "beta.",
+      "startSec": 8.16,
+      "endSec": 8.64
+    },
+    {
+      "text": "So",
+      "startSec": 9.04,
+      "endSec": 9.12
+    },
+    {
+      "text": "the",
+      "startSec": 9.2,
+      "endSec": 9.28
+    },
+    {
+      "text": "status",
+      "startSec": 9.36,
+      "endSec": 9.84
+    },
+    {
+      "text": "is:",
+      "startSec": 9.92,
+      "endSec": 10.24
+    },
+    {
+      "text": "In",
+      "startSec": 10.64,
+      "endSec": 10.8
+    },
+    {
+      "text": "beta.",
+      "startSec": 10.88,
+      "endSec": 11.36
+    },
+    {
+      "text": "And",
+      "startSec": 12.64,
+      "endSec": 12.72
+    },
+    {
+      "text": "here's",
+      "startSec": 12.8,
+      "endSec": 12.96
+    },
+    {
+      "text": "a",
+      "startSec": 13,
+      "endSec": 13.04
+    },
+    {
+      "text": "reply",
+      "startSec": 13.24,
+      "endSec": 13.44
+    },
+    {
+      "text": "you",
+      "startSec": 13.52,
+      "endSec": 13.6
+    },
+    {
+      "text": "can",
+      "startSec": 13.68,
+      "endSec": 13.76
+    },
+    {
+      "text": "post.",
+      "startSec": 13.96,
+      "endSec": 14.32
+    },
+    {
+      "text": "It",
+      "startSec": 14.48,
+      "endSec": 14.64
+    },
+    {
+      "text": "names",
+      "startSec": 14.8,
+      "endSec": 14.96
+    },
+    {
+      "text": "the",
+      "startSec": 15,
+      "endSec": 15.04
+    },
+    {
+      "text": "beta,",
+      "startSec": 15.28,
+      "endSec": 15.68
+    },
+    {
+      "text": "and",
+      "startSec": 15.8,
+      "endSec": 15.92
+    },
+    {
+      "text": "its",
+      "startSec": 16,
+      "endSec": 16.08
+    },
+    {
+      "text": "release",
+      "startSec": 16.24,
+      "endSec": 16.4
+    },
+    {
+      "text": "date.",
+      "startSec": 16.48,
+      "endSec": 16.8
+    },
+    {
+      "text": "Those",
+      "startSec": 17.467,
+      "endSec": 17.52
+    },
+    {
+      "text": "come",
+      "startSec": 17.6,
+      "endSec": 17.68
+    },
+    {
+      "text": "from",
+      "startSec": 17.76,
+      "endSec": 17.92
+    },
+    {
+      "text": "Jira,",
+      "startSec": 18.08,
+      "endSec": 18.72
+    },
+    {
+      "text": "not",
+      "startSec": 18.8,
+      "endSec": 19.04
+    },
+    {
+      "text": "from",
+      "startSec": 19.12,
+      "endSec": 19.2
+    },
+    {
+      "text": "the",
+      "startSec": 19.28,
+      "endSec": 19.36
+    },
+    {
+      "text": "AI.",
+      "startSec": 19.44,
+      "endSec": 20.24
+    },
+    {
+      "text": "So",
+      "startSec": 20.28,
+      "endSec": 20.32
+    },
+    {
+      "text": "the",
+      "startSec": 20.4,
+      "endSec": 20.44
+    },
+    {
+      "text": "reply",
+      "startSec": 20.48,
+      "endSec": 20.88
+    },
+    {
+      "text": "can't",
+      "startSec": 20.96,
+      "endSec": 21.28
+    },
+    {
+      "text": "promise",
+      "startSec": 21.44,
+      "endSec": 21.6
+    },
+    {
+      "text": "something",
+      "startSec": 21.8,
+      "endSec": 22
+    },
+    {
+      "text": "Jira",
+      "startSec": 22.16,
+      "endSec": 22.48
+    },
+    {
+      "text": "doesn't",
+      "startSec": 22.6,
+      "endSec": 22.8
+    },
+    {
+      "text": "say.",
+      "startSec": 22.88,
+      "endSec": 23.52
+    }
+  ]
+}

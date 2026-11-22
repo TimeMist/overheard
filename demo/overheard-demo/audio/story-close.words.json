@@ -1,0 +1,118 @@
+{
+  "text": "[warmly] Overheard. What players say, matched to what your team knows. [pause] So every reply is true... and every ticket knows who it hurts.",
+  "voice": "eRP4lt8urq24DVJq1sTT",
+  "model": "eleven_v4",
+  "provider": "elevenlabs",
+  "timestamps": [
+    {
+      "text": "Overheard.",
+      "startSec": 0.4,
+      "endSec": 1.2
+    },
+    {
+      "text": "What",
+      "startSec": 1.44,
+      "endSec": 1.6
+    },
+    {
+      "text": "players",
+      "startSec": 1.68,
+      "endSec": 2.08
+    },
+    {
+      "text": "say,",
+      "startSec": 2.24,
+      "endSec": 2.56
+    },
+    {
+      "text": "matched",
+      "startSec": 2.72,
+      "endSec": 3.04
+    },
+    {
+      "text": "to",
+      "startSec": 3.12,
+      "endSec": 3.2
+    },
+    {
+      "text": "what",
+      "startSec": 3.28,
+      "endSec": 3.36
+    },
+    {
+      "text": "your",
+      "startSec": 3.44,
+      "endSec": 3.52
+    },
+    {
+      "text": "team",
+      "startSec": 3.6,
+      "endSec": 3.84
+    },
+    {
+      "text": "knows.",
+      "startSec": 3.96,
+      "endSec": 4.48
+    },
+    {
+      "text": "So",
+      "startSec": 5.28,
+      "endSec": 5.44
+    },
+    {
+      "text": "every",
+      "startSec": 5.52,
+      "endSec": 5.76
+    },
+    {
+      "text": "reply",
+      "startSec": 6,
+      "endSec": 6.24
+    },
+    {
+      "text": "is",
+      "startSec": 6.36,
+      "endSec": 6.48
+    },
+    {
+      "text": "true...",
+      "startSec": 6.56,
+      "endSec": 7.36
+    },
+    {
+      "text": "and",
+      "startSec": 7.44,
+      "endSec": 7.68
+    },
+    {
+      "text": "every",
+      "startSec": 7.76,
+      "endSec": 8
+    },
+    {
+      "text": "ticket",
+      "startSec": 8.08,
+      "endSec": 8.4
+    },
+    {
+      "text": "knows",
+      "startSec": 8.48,
+      "endSec": 8.8
+    },
+    {
+      "text": "who",
+      "startSec": 8.88,
+      "endSec": 8.96
+    },
+    {
+      "text": "it",
+      "startSec": 9.04,
+      "endSec": 9.12
+    },
+    {
+      "text": "hurts.",
+      "startSec": 9.16,
+      "endSec": 9.84
+    }
+  ]
+}

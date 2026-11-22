@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "clip": "issue-panel.mp4",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "durationSec": 17.4,
+  "events": [
+    {
+      "type": "hover",
+      "atMs": 3182,
+      "x": 615,
+      "y": 314,
+      "label": "ticket description"
+    },
+    {
+      "type": "scroll",
+      "atMs": 5365,
+      "dy": 520,
+      "label": "down to the panel"
+    },
+    {
+      "type": "highlight",
+      "atMs": 8602,
+      "x": 618,
+      "y": 584,
+      "width": 1164,
+      "height": 24,
+      "label": "review count"
+    },
+    {
+      "type": "hover",
+      "atMs": 10348,
+      "x": 618,
+      "y": 722,
+      "label": "player quote"
+    },
+    {
+      "type": "highlight",
+      "atMs": 14028,
+      "x": 638,
+      "y": 806,
+      "width": 1092,
+      "height": 20,
+      "label": "reply"
+    }
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "text": "Voice chat drops for controller players. [curious] Nobody has filed it. [pause] One click files it as a bug, with the player quotes already in it. The status changes from New, to Known. And the reply changes with it. [confident] Every status here comes from Jira. So when Jira changes, the answers do too.",
+  "voice": "eRP4lt8urq24DVJq1sTT",
+  "model": "eleven_v4",
+  "provider": "elevenlabs",
+  "timestamps": [
+    {
+      "text": "Voice",
+      "startSec": 0,
+      "endSec": 0.32
+    },
+    {
+      "text": "chat",
+      "startSec": 0.4,
+      "endSec": 0.64
+    },
+    {
+      "text": "drops",
+      "startSec": 0.72,
+      "endSec": 1.12
+    },
+    {
+      "text": "for",
+      "startSec": 1.16,
+      "endSec": 1.2
+    },
+    {
+      "text": "controller",
+      "startSec": 1.28,
+      "endSec": 1.76
+    },
+    {
+      "text": "players.",
+      "startSec": 2,
+      "endSec": 2.32
+    },
+    {
+      "text": "Nobody",
+      "startSec": 2.88,
+      "endSec": 3.28
+    },
+    {
+      "text": "has",
+      "startSec": 3.4,
+      "endSec": 3.52
+    },
+    {
+      "text": "filed",
+      "startSec": 3.6,
+      "endSec": 3.92
+    },
+    {
+      "text": "it.",
+      "startSec": 4,
+      "endSec": 4.24
+    },
+    {
+      "text": "One",
+      "startSec": 5.36,
+      "endSec": 5.52
+    },
+    {
+      "text": "click",
+      "startSec": 5.6,
+      "endSec": 5.84
+    },
+    {
+      "text": "files",
+      "startSec": 6,
+      "endSec": 6.24
+    },
+    {
+      "text": "it",
+      "startSec": 6.28,
+      "endSec": 6.32
+    },
+    {
+      "text": "as",
+      "startSec": 6.4,
+      "endSec": 6.48
+    },
+    {
+      "text": "a",
+      "startSec": 6.52,
+      "endSec": 6.56
+    },
+    {
+      "text": "bug,",
+      "startSec": 6.64,
+      "endSec": 7.12
+    },
+    {
+      "text": "with",
+      "startSec": 7.16,
+      "endSec": 7.2
+    },
+    {
+      "text": "the",
+      "startSec": 7.28,
+      "endSec": 7.36
+    },
+    {
+      "text": "player",
+      "startSec": 7.44,
+      "endSec": 7.68
+    },
+    {
+      "text": "quotes",
+      "startSec": 7.76,
+      "endSec": 8
+    },
+    {
+      "text": "already",
+      "startSec": 8.16,
+      "endSec": 8.56
+    },
+    {
+      "text": "in",
+      "startSec": 8.64,
+      "endSec": 8.72
+    },
+    {
+      "text": "it.",
+      "startSec": 8.84,
+      "endSec": 9.2
+    },
+    {
+      "text": "The",
+      "startSec": 9.44,
+      "endSec": 9.52
+    },
+    {
+      "text": "status",
+      "startSec": 9.72,
+      "endSec": 9.92
+    },
+    {
+      "text": "changes",
+      "startSec": 10,
+      "endSec": 10.4
+    },
+    {
+      "text": "from",
+      "startSec": 10.48,
+      "endSec": 10.56
+    },
+    {
+      "text": "New,",
+      "startSec": 10.72,
+      "endSec": 11.16
+    },
+    {
+      "text": "to",
+      "startSec": 11.28,
+      "endSec": 11.36
+    },
+    {
+      "text": "Known.",
+      "startSec": 11.44,
+      "endSec": 11.84
+    },
+    {
+      "text": "And",
+      "startSec": 12.16,
+      "endSec": 12.24
+    },
+    {
+      "text": "the",
+      "startSec": 12.28,
+      "endSec": 12.32
+    },
+    {
+      "text": "reply",
+      "startSec": 12.56,
+      "endSec": 12.8
+    },
+    {
+      "text": "changes",
+      "startSec": 12.88,
+      "endSec": 13.2
+    },
+    {
+      "text": "with",
+      "startSec": 13.28,
+      "endSec": 13.44
+    },
+    {
+      "text": "it.",
+      "startSec": 13.52,
+      "endSec": 13.68
+    },
+    {
+      "text": "Every",
+      "startSec": 14.08,
+      "endSec": 14.32
+    },
+    {
+      "text": "status",
+      "startSec": 14.4,
+      "endSec": 14.8
+    },
+    {
+      "text": "here",
+      "startSec": 14.92,
+      "endSec": 15.04
+    },
+    {
+      "text": "comes",
+      "startSec": 15.12,
+      "endSec": 15.36
+    },
+    {
+      "text": "from",
+      "startSec": 15.44,
+      "endSec": 15.52
+    },
+    {
+      "text": "Jira.",
+      "startSec": 15.6,
+      "endSec": 16.08
+    },
+    {
+      "text": "So",
+      "startSec": 16.32,
+      "endSec": 16.4
+    },
+    {
+      "text": "when",
+      "startSec": 16.48,
+      "endSec": 16.56
+    },
+    {
+      "text": "Jira",
+      "startSec": 16.64,
+      "endSec": 16.88
+    },
+    {
+      "text": "changes,",
+      "startSec": 16.96,
+      "endSec": 17.68
+    },
+    {
+      "text": "the",
+      "startSec": 17.72,
+      "endSec": 17.76
+    },
+    {
+      "text": "answers",
+      "startSec": 17.84,
+      "endSec": 18.16
+    },
+    {
+      "text": "do",
+      "startSec": 18.24,
+      "endSec": 18.32
+    },
+    {
+      "text": "too.",
+      "startSec": 18.4,
+      "endSec": 18.96
+    }
+  ]
+}

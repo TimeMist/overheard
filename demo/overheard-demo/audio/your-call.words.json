@@ -1,0 +1,128 @@
+{
+  "text": "You stay in charge. Link a group to a different ticket, or clear it. [reassuring] Overheard keeps your choice, and never posts anything for you.",
+  "voice": "eRP4lt8urq24DVJq1sTT",
+  "model": "eleven_v4",
+  "provider": "elevenlabs",
+  "timestamps": [
+    {
+      "text": "You",
+      "startSec": 0,
+      "endSec": 0.24
+    },
+    {
+      "text": "stay",
+      "startSec": 0.32,
+      "endSec": 0.56
+    },
+    {
+      "text": "in",
+      "startSec": 0.6,
+      "endSec": 0.64
+    },
+    {
+      "text": "charge.",
+      "startSec": 0.8,
+      "endSec": 1.52
+    },
+    {
+      "text": "Link",
+      "startSec": 1.76,
+      "endSec": 1.92
+    },
+    {
+      "text": "a",
+      "startSec": 1.96,
+      "endSec": 2
+    },
+    {
+      "text": "group",
+      "startSec": 2.08,
+      "endSec": 2.32
+    },
+    {
+      "text": "to",
+      "startSec": 2.36,
+      "endSec": 2.4
+    },
+    {
+      "text": "a",
+      "startSec": 2.48,
+      "endSec": 2.56
+    },
+    {
+      "text": "different",
+      "startSec": 2.64,
+      "endSec": 2.96
+    },
+    {
+      "text": "ticket,",
+      "startSec": 3.16,
+      "endSec": 3.6
+    },
+    {
+      "text": "or",
+      "startSec": 3.68,
+      "endSec": 3.76
+    },
+    {
+      "text": "clear",
+      "startSec": 3.92,
+      "endSec": 4.16
+    },
+    {
+      "text": "it.",
+      "startSec": 4.24,
+      "endSec": 4.4
+    },
+    {
+      "text": "Overheard",
+      "startSec": 4.88,
+      "endSec": 5.36
+    },
+    {
+      "text": "keeps",
+      "startSec": 5.44,
+      "endSec": 5.76
+    },
+    {
+      "text": "your",
+      "startSec": 5.84,
+      "endSec": 5.92
+    },
+    {
+      "text": "choice,",
+      "startSec": 6,
+      "endSec": 6.56
+    },
+    {
+      "text": "and",
+      "startSec": 6.68,
+      "endSec": 6.8
+    },
+    {
+      "text": "never",
+      "startSec": 6.88,
+      "endSec": 7.12
+    },
+    {
+      "text": "posts",
+      "startSec": 7.2,
+      "endSec": 7.6
+    },
+    {
+      "text": "anything",
+      "startSec": 7.76,
+      "endSec": 8.16
+    },
+    {
+      "text": "for",
+      "startSec": 8.32,
+      "endSec": 8.48
+    },
+    {
+      "text": "you.",
+      "startSec": 8.56,
+      "endSec": 8.96
+    }
+  ]
+}

@@ -1,0 +1,268 @@
+{
+  "text": "Now, that first review. [pause] Jira says the parcel bug was fixed in one point one. Players say it's back. [concerned] So Overheard flags a possible regression. The reply admits it was meant to be fixed, and says you're looking into it. [pause] That's a message for the team... before it's a message for players.",
+  "voice": "eRP4lt8urq24DVJq1sTT",
+  "model": "eleven_v4",
+  "provider": "elevenlabs",
+  "timestamps": [
+    {
+      "text": "Now,",
+      "startSec": 0,
+      "endSec": 0.64
+    },
+    {
+      "text": "that",
+      "startSec": 0.72,
+      "endSec": 0.88
+    },
+    {
+      "text": "first",
+      "startSec": 1.04,
+      "endSec": 1.28
+    },
+    {
+      "text": "review.",
+      "startSec": 1.52,
+      "endSec": 1.84
+    },
+    {
+      "text": "Jira",
+      "startSec": 3.04,
+      "endSec": 3.36
+    },
+    {
+      "text": "says",
+      "startSec": 3.48,
+      "endSec": 3.6
+    },
+    {
+      "text": "the",
+      "startSec": 3.68,
+      "endSec": 3.76
+    },
+    {
+      "text": "parcel",
+      "startSec": 3.84,
+      "endSec": 4.16
+    },
+    {
+      "text": "bug",
+      "startSec": 4.24,
+      "endSec": 4.48
+    },
+    {
+      "text": "was",
+      "startSec": 4.56,
+      "endSec": 4.64
+    },
+    {
+      "text": "fixed",
+      "startSec": 4.72,
+      "endSec": 4.96
+    },
+    {
+      "text": "in",
+      "startSec": 5.04,
+      "endSec": 5.12
+    },
+    {
+      "text": "one",
+      "startSec": 5.16,
+      "endSec": 5.2
+    },
+    {
+      "text": "point",
+      "startSec": 5.36,
+      "endSec": 5.6
+    },
+    {
+      "text": "one.",
+      "startSec": 5.68,
+      "endSec": 6.4
+    },
+    {
+      "text": "Players",
+      "startSec": 6.48,
+      "endSec": 6.88
+    },
+    {
+      "text": "say",
+      "startSec": 6.96,
+      "endSec": 7.04
+    },
+    {
+      "text": "it's",
+      "startSec": 7.12,
+      "endSec": 7.28
+    },
+    {
+      "text": "back.",
+      "startSec": 7.52,
+      "endSec": 8
+    },
+    {
+      "text": "So",
+      "startSec": 8.32,
+      "endSec": 8.48
+    },
+    {
+      "text": "Overheard",
+      "startSec": 8.64,
+      "endSec": 9.12
+    },
+    {
+      "text": "flags",
+      "startSec": 9.2,
+      "endSec": 9.52
+    },
+    {
+      "text": "a",
+      "startSec": 9.6,
+      "endSec": 9.68
+    },
+    {
+      "text": "possible",
+      "startSec": 9.88,
+      "endSec": 10.08
+    },
+    {
+      "text": "regression.",
+      "startSec": 10.16,
+      "endSec": 11.36
+    },
+    {
+      "text": "The",
+      "startSec": 11.4,
+      "endSec": 11.44
+    },
+    {
+      "text": "reply",
+      "startSec": 11.68,
+      "endSec": 11.92
+    },
+    {
+      "text": "admits",
+      "startSec": 12,
+      "endSec": 12.32
+    },
+    {
+      "text": "it",
+      "startSec": 12.36,
+      "endSec": 12.4
+    },
+    {
+      "text": "was",
+      "startSec": 12.48,
+      "endSec": 12.56
+    },
+    {
+      "text": "meant",
+      "startSec": 12.64,
+      "endSec": 12.8
+    },
+    {
+      "text": "to",
+      "startSec": 12.88,
+      "endSec": 12.96
+    },
+    {
+      "text": "be",
+      "startSec": 13.04,
+      "endSec": 13.12
+    },
+    {
+      "text": "fixed,",
+      "startSec": 13.28,
+      "endSec": 13.76
+    },
+    {
+      "text": "and",
+      "startSec": 13.84,
+      "endSec": 13.92
+    },
+    {
+      "text": "says",
+      "startSec": 14,
+      "endSec": 14.08
+    },
+    {
+      "text": "you're",
+      "startSec": 14.12,
+      "endSec": 14.24
+    },
+    {
+      "text": "looking",
+      "startSec": 14.36,
+      "endSec": 14.48
+    },
+    {
+      "text": "into",
+      "startSec": 14.56,
+      "endSec": 14.8
+    },
+    {
+      "text": "it.",
+      "startSec": 14.92,
+      "endSec": 15.067
+    },
+    {
+      "text": "That's",
+      "startSec": 15.84,
+      "endSec": 16
+    },
+    {
+      "text": "a",
+      "startSec": 16.04,
+      "endSec": 16.08
+    },
+    {
+      "text": "message",
+      "startSec": 16.24,
+      "endSec": 16.4
+    },
+    {
+      "text": "for",
+      "startSec": 16.48,
+      "endSec": 16.56
+    },
+    {
+      "text": "the",
+      "startSec": 16.64,
+      "endSec": 16.72
+    },
+    {
+      "text": "team...",
+      "startSec": 16.96,
+      "endSec": 17.6
+    },
+    {
+      "text": "before",
+      "startSec": 17.84,
+      "endSec": 18.08
+    },
+    {
+      "text": "it's",
+      "startSec": 18.16,
+      "endSec": 18.32
+    },
+    {
+      "text": "a",
+      "startSec": 18.36,
+      "endSec": 18.4
+    },
+    {
+      "text": "message",
+      "startSec": 18.56,
+      "endSec": 18.72
+    },
+    {
+      "text": "for",
+      "startSec": 18.76,
+      "endSec": 18.8
+    },
+    {
+      "text": "players.",
+      "startSec": 18.96,
+      "endSec": 19.76
+    }
+  ]
+}

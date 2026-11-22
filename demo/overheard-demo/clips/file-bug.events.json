@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "clip": "file-bug.mp4",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "durationSec": 19.066667,
+  "events": [
+    {
+      "type": "hover",
+      "atMs": 395,
+      "x": 665,
+      "y": 400,
+      "label": "voice chat quotes"
+    },
+    {
+      "type": "highlight",
+      "atMs": 3578,
+      "x": 1324,
+      "y": 389,
+      "width": 26,
+      "height": 16,
+      "label": "New status"
+    },
+    {
+      "type": "click",
+      "atMs": 5606,
+      "x": 1093,
+      "y": 400,
+      "label": "File as bug",
+      "selector": "role=button[name=\"File as bug\"]"
+    },
+    {
+      "type": "highlight",
+      "atMs": 10710,
+      "x": 980,
+      "y": 150,
+      "width": 1768,
+      "height": 20,
+      "label": "filed ticket"
+    },
+    {
+      "type": "highlight",
+      "atMs": 15768,
+      "x": 1593,
+      "y": 505,
+      "width": 574,
+      "height": 40,
+      "label": "new reply"
+    }
+  ]
+}

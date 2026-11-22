@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "id": "file-bug",
+  "target": "web",
+  "url": "https://one-atlas-twto.atlassian.net/jira/apps/203d734a-f2ca-48a7-b22f-f7b9d6e12be4/0ae4e132-f0a2-4937-bd08-fed4ebdb53ee",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "setup": [
+    {
+      "type": "wait",
+      "selector": "role=button[name=\"Expand sidebar\"]",
+      "label": "sidebar collapsed"
+    },
+    {
+      "type": "wait",
+      "selector": "text=\"Status and suggested reply\"",
+      "label": "page loaded"
+    },
+    {
+      "type": "wait",
+      "ms": 3500,
+      "label": "settle"
+    }
+  ],
+  "steps": [
+    {
+      "type": "hover",
+      "selectors": [
+        "text=/voice chat dropping for controller players is a pain/"
+      ],
+      "label": "voice chat quotes"
+    },
+    {
+      "type": "highlight",
+      "selectors": [
+        "text=\"New\""
+      ],
+      "label": "New status",
+      "ms": 1600
+    },
+    {
+      "type": "click",
+      "selectors": [
+        "role=button[name=\"File as bug\"]"
+      ],
+      "label": "File as bug",
+      "dwellMs": 1500
+    },
+    {
+      "type": "wait",
+      "selector": "text=/^Filed HOLC-/",
+      "label": "bug filed"
+    },
+    {
+      "type": "highlight",
+      "selectors": [
+        "text=/^Filed HOLC-/"
+      ],
+      "label": "filed ticket",
+      "ms": 2000
+    },
+    {
+      "type": "highlight",
+      "selectors": [
+        "text=/We know about it and it.s on our list/ >> nth=0"
+      ],
+      "label": "new reply",
+      "ms": 3500
+    },
+    {
+      "type": "dwell",
+      "ms": 1000
+    }
+  ]
+}

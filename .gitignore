@@ -2,3 +2,10 @@ node_modules/
 graphify-out/
 .DS_Store
 install-link.txt
+demo/*/.auth/
+demo/*/remotion/node_modules/
+demo/*/out/
+demo/*/qa/
+demo/*/clips/.rawvideo/
+demo/*/audio/voice-tests/
+demo/*/audio/full-narration-preview.mp3

@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "clip": "regression.mp4",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "durationSec": 19.833333,
+  "events": [
+    {
+      "type": "highlight",
+      "atMs": 1644,
+      "x": 665,
+      "y": 584,
+      "width": 430,
+      "height": 20,
+      "label": "the review"
+    },
+    {
+      "type": "highlight",
+      "atMs": 5186,
+      "x": 1093,
+      "y": 582,
+      "width": 394,
+      "height": 20,
+      "label": "ticket HOLC-5"
+    },
+    {
+      "type": "highlight",
+      "atMs": 9313,
+      "x": 1346,
+      "y": 583,
+      "width": 69,
+      "height": 16,
+      "label": "possible regression"
+    },
+    {
+      "type": "highlight",
+      "atMs": 15774,
+      "x": 1593,
+      "y": 631,
+      "width": 574,
+      "height": 40,
+      "label": "suggested reply"
+    }
+  ]
+}

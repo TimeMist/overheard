@@ -1,0 +1,3285 @@
+{
+  "slug": "overheard-demo",
+  "format": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30
+  },
+  "brand": {
+    "colors": {
+      "primary": "#5B8DEF",
+      "bg": "#0B0D12",
+      "text": "#FFFFFF"
+    },
+    "logo": null,
+    "font": "Inter"
+  },
+  "style": "explainer",
+  "presenter": {
+    "mode": "none",
+    "description": "",
+    "characterImage": null,
+    "engine": "fal-ai/kling-video/ai-avatar/v2/standard"
+  },
+  "music": {
+    "enabled": false,
+    "bed": null,
+    "duckDb": -14
+  },
+  "captions": {
+    "enabled": true,
+    "style": "clean"
+  },
+  "cover": null,
+  "sfx": null,
+  "sfxTrack": [],
+  "transitions": [],
+  "timeline": [
+    {
+      "id": "hook",
+      "narration": "[reading aloud, a little fed up] \"The falling parcel bug is back.\" [pause] [thoughtful] You run the community. Is it back? Was it ever fixed? [pause] The answer is in Jira. [wryly] But you can't search Jira for a review.",
+      "note": "Hook (0:00–0:15). Screen: a single negative review, large: \"The falling parcel bug is back.\"",
+      "kind": "card",
+      "title": "“The falling parcel bug is back.”",
+      "subtitle": "A player review of Hollow Courier, a made-up game",
+      "audio": "audio/hook.mp3",
+      "words": "audio/hook.words.json",
+      "narrationSec": 11.28,
+      "durationSec": 11.73,
+      "wordTimings": [
+        {
+          "text": "\"The",
+          "startSec": 0.227,
+          "endSec": 0.24
+        },
+        {
+          "text": "falling",
+          "startSec": 0.32,
+          "endSec": 0.64
+        },
+        {
+          "text": "parcel",
+          "startSec": 0.8,
+          "endSec": 1.2
+        },
+        {
+          "text": "bug",
+          "startSec": 1.28,
+          "endSec": 1.44
+        },
+        {
+          "text": "is",
+          "startSec": 1.52,
+          "endSec": 1.76
+        },
+        {
+          "text": "back.\"",
+          "startSec": 1.96,
+          "endSec": 2.28
+        },
+        {
+          "text": "You",
+          "startSec": 3.2,
+          "endSec": 3.36
+        },
+        {
+          "text": "run",
+          "startSec": 3.44,
+          "endSec": 3.52
+        },
+        {
+          "text": "the",
+          "startSec": 3.6,
+          "endSec": 3.68
+        },
+        {
+          "text": "community.",
+          "startSec": 4.16,
+          "endSec": 4.68
+        },
+        {
+          "text": "Is",
+          "startSec": 4.72,
+          "endSec": 4.8
+        },
+        {
+          "text": "it",
+          "startSec": 4.88,
+          "endSec": 4.96
+        },
+        {
+          "text": "back?",
+          "startSec": 5.04,
+          "endSec": 5.56
+        },
+        {
+          "text": "Was",
+          "startSec": 5.76,
+          "endSec": 5.84
+        },
+        {
+          "text": "it",
+          "startSec": 5.92,
+          "endSec": 5.96
+        },
+        {
+          "text": "ever",
+          "startSec": 6,
+          "endSec": 6.24
+        },
+        {
+          "text": "fixed?",
+          "startSec": 6.32,
+          "endSec": 6.96
+        },
+        {
+          "text": "The",
+          "startSec": 7.408,
+          "endSec": 7.44
+        },
+        {
+          "text": "answer",
+          "startSec": 7.52,
+          "endSec": 7.76
+        },
+        {
+          "text": "is",
+          "startSec": 7.84,
+          "endSec": 7.92
+        },
+        {
+          "text": "in",
+          "startSec": 8,
+          "endSec": 8.08
+        },
+        {
+          "text": "Jira.",
+          "startSec": 8.16,
+          "endSec": 8.88
+        },
+        {
+          "text": "But",
+          "startSec": 8.96,
+          "endSec": 9.12
+        },
+        {
+          "text": "you",
+          "startSec": 9.2,
+          "endSec": 9.28
+        },
+        {
+          "text": "can't",
+          "startSec": 9.36,
+          "endSec": 9.6
+        },
+        {
+          "text": "search",
+          "startSec": 9.76,
+          "endSec": 9.92
+        },
+        {
+          "text": "Jira",
+          "startSec": 10,
+          "endSec": 10.32
+        },
+        {
+          "text": "for",
+          "startSec": 10.4,
+          "endSec": 10.48
+        },
+        {
+          "text": "a",
+          "startSec": 10.56,
+          "endSec": 10.64
+        },
+        {
+          "text": "review.",
+          "startSec": 10.72,
+          "endSec": 11.36
+        }
+      ]
+    },
+    {
+      "id": "what-it-does",
+      "narration": "[warmly] Overheard is a Jira app. It reads a game's Steam reviews, groups the problems players describe, and matches each one to a ticket in your Jira space. [pause] This is Hollow Courier... a made-up co-op game, with twenty reviews.",
+      "note": "What Overheard does (0:15–0:35). Screen: the Overheard page, scroll slowly from \"1. Choose a game\" down to the problems table.",
+      "kind": "demo",
+      "target": "web",
+      "audio": "audio/what-it-does.mp3",
+      "words": "audio/what-it-does.words.json",
+      "narrationSec": 15.04,
+      "durationSec": 15.49,
+      "actions": "actions/what-it-does.json",
+      "video": "clips/what-it-does.mp4",
+      "events": [
+        {
+          "type": "hover",
+          "atMs": 2978,
+          "x": 665,
+          "y": 361,
+          "label": "what players say"
+        },
+        {
+          "type": "hover",
+          "atMs": 4694,
+          "x": 241,
+          "y": 361,
+          "label": "grouped problems"
+        },
+        {
+          "type": "hover",
+          "atMs": 6562,
+          "x": 1093,
+          "y": 361,
+          "label": "matched tickets"
+        },
+        {
+          "type": "highlight",
+          "atMs": 10355,
+          "x": 304,
+          "y": 172,
+          "width": 528,
+          "height": 17,
+          "label": "the demo game"
+        },
+        {
+          "type": "hover",
+          "atMs": 12212,
+          "x": 135,
+          "y": 258,
+          "label": "summary tiles"
+        }
+      ],
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "wordTimings": [
+        {
+          "text": "Overheard",
+          "startSec": 0.08,
+          "endSec": 0.72
+        },
+        {
+          "text": "is",
+          "startSec": 0.8,
+          "endSec": 0.88
+        },
+        {
+          "text": "a",
+          "startSec": 0.96,
+          "endSec": 1.04
+        },
+        {
+          "text": "Jira",
+          "startSec": 1.12,
+          "endSec": 1.44
+        },
+        {
+          "text": "app.",
+          "startSec": 1.52,
+          "endSec": 1.96
+        },
+        {
+          "text": "It",
+          "startSec": 2.16,
+          "endSec": 2.32
+        },
+        {
+          "text": "reads",
+          "startSec": 2.44,
+          "endSec": 2.56
+        },
+        {
+          "text": "a",
+          "startSec": 2.6,
+          "endSec": 2.64
+        },
+        {
+          "text": "game's",
+          "startSec": 2.72,
+          "endSec": 3.04
+        },
+        {
+          "text": "Steam",
+          "startSec": 3.16,
+          "endSec": 3.28
+        },
+        {
+          "text": "reviews,",
+          "startSec": 3.36,
+          "endSec": 4
+        },
+        {
+          "text": "groups",
+          "startSec": 4.08,
+          "endSec": 4.4
+        },
+        {
+          "text": "the",
+          "startSec": 4.44,
+          "endSec": 4.48
+        },
+        {
+          "text": "problems",
+          "startSec": 4.56,
+          "endSec": 4.96
+        },
+        {
+          "text": "players",
+          "startSec": 5.04,
+          "endSec": 5.28
+        },
+        {
+          "text": "describe,",
+          "startSec": 5.36,
+          "endSec": 6.16
+        },
+        {
+          "text": "and",
+          "startSec": 6.28,
+          "endSec": 6.4
+        },
+        {
+          "text": "matches",
+          "startSec": 6.6,
+          "endSec": 6.8
+        },
+        {
+          "text": "each",
+          "startSec": 6.88,
+          "endSec": 7.12
+        },
+        {
+          "text": "one",
+          "startSec": 7.2,
+          "endSec": 7.44
+        },
+        {
+          "text": "to",
+          "startSec": 7.48,
+          "endSec": 7.52
+        },
+        {
+          "text": "a",
+          "startSec": 7.6,
+          "endSec": 7.68
+        },
+        {
+          "text": "ticket",
+          "startSec": 7.84,
+          "endSec": 8
+        },
+        {
+          "text": "in",
+          "startSec": 8.08,
+          "endSec": 8.16
+        },
+        {
+          "text": "your",
+          "startSec": 8.2,
+          "endSec": 8.24
+        },
+        {
+          "text": "Jira",
+          "startSec": 8.4,
+          "endSec": 8.64
+        },
+        {
+          "text": "space.",
+          "startSec": 8.88,
+          "endSec": 9.147
+        },
+        {
+          "text": "This",
+          "startSec": 10.4,
+          "endSec": 10.56
+        },
+        {
+          "text": "is",
+          "startSec": 10.72,
+          "endSec": 10.88
+        },
+        {
+          "text": "Hollow",
+          "startSec": 10.96,
+          "endSec": 11.2
+        },
+        {
+          "text": "Courier...",
+          "startSec": 11.36,
+          "endSec": 12.24
+        },
+        {
+          "text": "a",
+          "startSec": 12.28,
+          "endSec": 12.32
+        },
+        {
+          "text": "made-up",
+          "startSec": 12.4,
+          "endSec": 12.72
+        },
+        {
+          "text": "co-op",
+          "startSec": 12.8,
+          "endSec": 13.12
+        },
+        {
+          "text": "game,",
+          "startSec": 13.28,
+          "endSec": 13.6
+        },
+        {
+          "text": "with",
+          "startSec": 13.72,
+          "endSec": 13.84
+        },
+        {
+          "text": "twenty",
+          "startSec": 13.92,
+          "endSec": 14.24
+        },
+        {
+          "text": "reviews.",
+          "startSec": 14.32,
+          "endSec": 15.12
+        }
+      ]
+    },
+    {
+      "id": "in-beta",
+      "narration": "Three players say the game crashes when a parcel lands on a train. Overheard found the ticket. It's done, and its fix version is a beta. So the status is: In beta. [pause] And here's a reply you can post. It names the beta, and its release date. [confident] Those come from Jira, not from the AI. So the reply can't promise something Jira doesn't say.",
+      "note": "A fix players can get today (0:35–1:05). Screen: zoom on the train crash row: quotes, HOLC-2, the **In beta** status, the suggested reply.",
+      "kind": "demo",
+      "target": "web",
+      "audio": "audio/in-beta.mp3",
+      "words": "audio/in-beta.words.json",
+      "narrationSec": 23.44,
+      "durationSec": 23.89,
+      "actions": "actions/in-beta.json",
+      "video": "clips/in-beta.mp4",
+      "events": [
+        {
+          "type": "hover",
+          "atMs": 374,
+          "x": 665,
+          "y": 487,
+          "label": "crash quotes"
+        },
+        {
+          "type": "highlight",
+          "atMs": 4980,
+          "x": 1093,
+          "y": 485,
+          "width": 394,
+          "height": 20,
+          "label": "ticket HOLC-2"
+        },
+        {
+          "type": "highlight",
+          "atMs": 10109,
+          "x": 1332,
+          "y": 476,
+          "width": 41,
+          "height": 16,
+          "label": "In beta status"
+        },
+        {
+          "type": "highlight",
+          "atMs": 17531,
+          "x": 1593,
+          "y": 534,
+          "width": 574,
+          "height": 60,
+          "label": "suggested reply"
+        }
+      ],
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "wordTimings": [
+        {
+          "text": "Three",
+          "startSec": 0,
+          "endSec": 0.24
+        },
+        {
+          "text": "players",
+          "startSec": 0.32,
+          "endSec": 0.64
+        },
+        {
+          "text": "say",
+          "startSec": 0.76,
+          "endSec": 0.88
+        },
+        {
+          "text": "the",
+          "startSec": 0.96,
+          "endSec": 1.04
+        },
+        {
+          "text": "game",
+          "startSec": 1.12,
+          "endSec": 1.36
+        },
+        {
+          "text": "crashes",
+          "startSec": 1.44,
+          "endSec": 2
+        },
+        {
+          "text": "when",
+          "startSec": 2.08,
+          "endSec": 2.16
+        },
+        {
+          "text": "a",
+          "startSec": 2.24,
+          "endSec": 2.32
+        },
+        {
+          "text": "parcel",
+          "startSec": 2.4,
+          "endSec": 2.8
+        },
+        {
+          "text": "lands",
+          "startSec": 2.88,
+          "endSec": 3.12
+        },
+        {
+          "text": "on",
+          "startSec": 3.16,
+          "endSec": 3.2
+        },
+        {
+          "text": "a",
+          "startSec": 3.24,
+          "endSec": 3.28
+        },
+        {
+          "text": "train.",
+          "startSec": 3.36,
+          "endSec": 3.84
+        },
+        {
+          "text": "Overheard",
+          "startSec": 4.32,
+          "endSec": 4.8
+        },
+        {
+          "text": "found",
+          "startSec": 4.88,
+          "endSec": 5.12
+        },
+        {
+          "text": "the",
+          "startSec": 5.16,
+          "endSec": 5.2
+        },
+        {
+          "text": "ticket.",
+          "startSec": 5.28,
+          "endSec": 5.84
+        },
+        {
+          "text": "It's",
+          "startSec": 6,
+          "endSec": 6.24
+        },
+        {
+          "text": "done,",
+          "startSec": 6.4,
+          "endSec": 6.8
+        },
+        {
+          "text": "and",
+          "startSec": 6.88,
+          "endSec": 6.96
+        },
+        {
+          "text": "its",
+          "startSec": 7.04,
+          "endSec": 7.12
+        },
+        {
+          "text": "fix",
+          "startSec": 7.2,
+          "endSec": 7.44
+        },
+        {
+          "text": "version",
+          "startSec": 7.64,
+          "endSec": 7.84
+        },
+        {
+          "text": "is",
+          "startSec": 7.92,
+          "endSec": 8
+        },
+        {
+          "text": "a",
+          "startSec": 8.04,
+          "endSec": 8.08
+        },
+        {
+          "text": "beta.",
+          "startSec": 8.16,
+          "endSec": 8.64
+        },
+        {
+          "text": "So",
+          "startSec": 9.04,
+          "endSec": 9.12
+        },
+        {
+          "text": "the",
+          "startSec": 9.2,
+          "endSec": 9.28
+        },
+        {
+          "text": "status",
+          "startSec": 9.36,
+          "endSec": 9.84
+        },
+        {
+          "text": "is:",
+          "startSec": 9.92,
+          "endSec": 10.24
+        },
+        {
+          "text": "In",
+          "startSec": 10.64,
+          "endSec": 10.8
+        },
+        {
+          "text": "beta.",
+          "startSec": 10.88,
+          "endSec": 11.36
+        },
+        {
+          "text": "And",
+          "startSec": 12.64,
+          "endSec": 12.72
+        },
+        {
+          "text": "here's",
+          "startSec": 12.8,
+          "endSec": 12.96
+        },
+        {
+          "text": "a",
+          "startSec": 13,
+          "endSec": 13.04
+        },
+        {
+          "text": "reply",
+          "startSec": 13.24,
+          "endSec": 13.44
+        },
+        {
+          "text": "you",
+          "startSec": 13.52,
+          "endSec": 13.6
+        },
+        {
+          "text": "can",
+          "startSec": 13.68,
+          "endSec": 13.76
+        },
+        {
+          "text": "post.",
+          "startSec": 13.96,
+          "endSec": 14.32
+        },
+        {
+          "text": "It",
+          "startSec": 14.48,
+          "endSec": 14.64
+        },
+        {
+          "text": "names",
+          "startSec": 14.8,
+          "endSec": 14.96
+        },
+        {
+          "text": "the",
+          "startSec": 15,
+          "endSec": 15.04
+        },
+        {
+          "text": "beta,",
+          "startSec": 15.28,
+          "endSec": 15.68
+        },
+        {
+          "text": "and",
+          "startSec": 15.8,
+          "endSec": 15.92
+        },
+        {
+          "text": "its",
+          "startSec": 16,
+          "endSec": 16.08
+        },
+        {
+          "text": "release",
+          "startSec": 16.24,
+          "endSec": 16.4
+        },
+        {
+          "text": "date.",
+          "startSec": 16.48,
+          "endSec": 16.8
+        },
+        {
+          "text": "Those",
+          "startSec": 17.467,
+          "endSec": 17.52
+        },
+        {
+          "text": "come",
+          "startSec": 17.6,
+          "endSec": 17.68
+        },
+        {
+          "text": "from",
+          "startSec": 17.76,
+          "endSec": 17.92
+        },
+        {
+          "text": "Jira,",
+          "startSec": 18.08,
+          "endSec": 18.72
+        },
+        {
+          "text": "not",
+          "startSec": 18.8,
+          "endSec": 19.04
+        },
+        {
+          "text": "from",
+          "startSec": 19.12,
+          "endSec": 19.2
+        },
+        {
+          "text": "the",
+          "startSec": 19.28,
+          "endSec": 19.36
+        },
+        {
+          "text": "AI.",
+          "startSec": 19.44,
+          "endSec": 20.24
+        },
+        {
+          "text": "So",
+          "startSec": 20.28,
+          "endSec": 20.32
+        },
+        {
+          "text": "the",
+          "startSec": 20.4,
+          "endSec": 20.44
+        },
+        {
+          "text": "reply",
+          "startSec": 20.48,
+          "endSec": 20.88
+        },
+        {
+          "text": "can't",
+          "startSec": 20.96,
+          "endSec": 21.28
+        },
+        {
+          "text": "promise",
+          "startSec": 21.44,
+          "endSec": 21.6
+        },
+        {
+          "text": "something",
+          "startSec": 21.8,
+          "endSec": 22
+        },
+        {
+          "text": "Jira",
+          "startSec": 22.16,
+          "endSec": 22.48
+        },
+        {
+          "text": "doesn't",
+          "startSec": 22.6,
+          "endSec": 22.8
+        },
+        {
+          "text": "say.",
+          "startSec": 22.88,
+          "endSec": 23.52
+        }
+      ]
+    },
+    {
+      "id": "regression",
+      "narration": "Now, that first review. [pause] Jira says the parcel bug was fixed in one point one. Players say it's back. [concerned] So Overheard flags a possible regression. The reply admits it was meant to be fixed, and says you're looking into it. [pause] That's a message for the team... before it's a message for players.",
+      "note": "The regression (1:05–1:30). Screen: the parcel row: **Regression?** in red, then the reply.",
+      "kind": "demo",
+      "target": "web",
+      "audio": "audio/regression.mp3",
+      "words": "audio/regression.words.json",
+      "narrationSec": 19.68,
+      "durationSec": 20.13,
+      "actions": "actions/regression.json",
+      "video": "clips/regression.mp4",
+      "events": [
+        {
+          "type": "highlight",
+          "atMs": 1644,
+          "x": 665,
+          "y": 584,
+          "width": 430,
+          "height": 20,
+          "label": "the review"
+        },
+        {
+          "type": "highlight",
+          "atMs": 5186,
+          "x": 1093,
+          "y": 582,
+          "width": 394,
+          "height": 20,
+          "label": "ticket HOLC-5"
+        },
+        {
+          "type": "highlight",
+          "atMs": 9313,
+          "x": 1346,
+          "y": 583,
+          "width": 69,
+          "height": 16,
+          "label": "possible regression"
+        },
+        {
+          "type": "highlight",
+          "atMs": 15774,
+          "x": 1593,
+          "y": 631,
+          "width": 574,
+          "height": 40,
+          "label": "suggested reply"
+        }
+      ],
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "wordTimings": [
+        {
+          "text": "Now,",
+          "startSec": 0,
+          "endSec": 0.64
+        },
+        {
+          "text": "that",
+          "startSec": 0.72,
+          "endSec": 0.88
+        },
+        {
+          "text": "first",
+          "startSec": 1.04,
+          "endSec": 1.28
+        },
+        {
+          "text": "review.",
+          "startSec": 1.52,
+          "endSec": 1.84
+        },
+        {
+          "text": "Jira",
+          "startSec": 3.04,
+          "endSec": 3.36
+        },
+        {
+          "text": "says",
+          "startSec": 3.48,
+          "endSec": 3.6
+        },
+        {
+          "text": "the",
+          "startSec": 3.68,
+          "endSec": 3.76
+        },
+        {
+          "text": "parcel",
+          "startSec": 3.84,
+          "endSec": 4.16
+        },
+        {
+          "text": "bug",
+          "startSec": 4.24,
+          "endSec": 4.48
+        },
+        {
+          "text": "was",
+          "startSec": 4.56,
+          "endSec": 4.64
+        },
+        {
+          "text": "fixed",
+          "startSec": 4.72,
+          "endSec": 4.96
+        },
+        {
+          "text": "in",
+          "startSec": 5.04,
+          "endSec": 5.12
+        },
+        {
+          "text": "one",
+          "startSec": 5.16,
+          "endSec": 5.2
+        },
+        {
+          "text": "point",
+          "startSec": 5.36,
+          "endSec": 5.6
+        },
+        {
+          "text": "one.",
+          "startSec": 5.68,
+          "endSec": 6.4
+        },
+        {
+          "text": "Players",
+          "startSec": 6.48,
+          "endSec": 6.88
+        },
+        {
+          "text": "say",
+          "startSec": 6.96,
+          "endSec": 7.04
+        },
+        {
+          "text": "it's",
+          "startSec": 7.12,
+          "endSec": 7.28
+        },
+        {
+          "text": "back.",
+          "startSec": 7.52,
+          "endSec": 8
+        },
+        {
+          "text": "So",
+          "startSec": 8.32,
+          "endSec": 8.48
+        },
+        {
+          "text": "Overheard",
+          "startSec": 8.64,
+          "endSec": 9.12
+        },
+        {
+          "text": "flags",
+          "startSec": 9.2,
+          "endSec": 9.52
+        },
+        {
+          "text": "a",
+          "startSec": 9.6,
+          "endSec": 9.68
+        },
+        {
+          "text": "possible",
+          "startSec": 9.88,
+          "endSec": 10.08
+        },
+        {
+          "text": "regression.",
+          "startSec": 10.16,
+          "endSec": 11.36
+        },
+        {
+          "text": "The",
+          "startSec": 11.4,
+          "endSec": 11.44
+        },
+        {
+          "text": "reply",
+          "startSec": 11.68,
+          "endSec": 11.92
+        },
+        {
+          "text": "admits",
+          "startSec": 12,
+          "endSec": 12.32
+        },
+        {
+          "text": "it",
+          "startSec": 12.36,
+          "endSec": 12.4
+        },
+        {
+          "text": "was",
+          "startSec": 12.48,
+          "endSec": 12.56
+        },
+        {
+          "text": "meant",
+          "startSec": 12.64,
+          "endSec": 12.8
+        },
+        {
+          "text": "to",
+          "startSec": 12.88,
+          "endSec": 12.96
+        },
+        {
+          "text": "be",
+          "startSec": 13.04,
+          "endSec": 13.12
+        },
+        {
+          "text": "fixed,",
+          "startSec": 13.28,
+          "endSec": 13.76
+        },
+        {
+          "text": "and",
+          "startSec": 13.84,
+          "endSec": 13.92
+        },
+        {
+          "text": "says",
+          "startSec": 14,
+          "endSec": 14.08
+        },
+        {
+          "text": "you're",
+          "startSec": 14.12,
+          "endSec": 14.24
+        },
+        {
+          "text": "looking",
+          "startSec": 14.36,
+          "endSec": 14.48
+        },
+        {
+          "text": "into",
+          "startSec": 14.56,
+          "endSec": 14.8
+        },
+        {
+          "text": "it.",
+          "startSec": 14.92,
+          "endSec": 15.067
+        },
+        {
+          "text": "That's",
+          "startSec": 15.84,
+          "endSec": 16
+        },
+        {
+          "text": "a",
+          "startSec": 16.04,
+          "endSec": 16.08
+        },
+        {
+          "text": "message",
+          "startSec": 16.24,
+          "endSec": 16.4
+        },
+        {
+          "text": "for",
+          "startSec": 16.48,
+          "endSec": 16.56
+        },
+        {
+          "text": "the",
+          "startSec": 16.64,
+          "endSec": 16.72
+        },
+        {
+          "text": "team...",
+          "startSec": 16.96,
+          "endSec": 17.6
+        },
+        {
+          "text": "before",
+          "startSec": 17.84,
+          "endSec": 18.08
+        },
+        {
+          "text": "it's",
+          "startSec": 18.16,
+          "endSec": 18.32
+        },
+        {
+          "text": "a",
+          "startSec": 18.36,
+          "endSec": 18.4
+        },
+        {
+          "text": "message",
+          "startSec": 18.56,
+          "endSec": 18.72
+        },
+        {
+          "text": "for",
+          "startSec": 18.76,
+          "endSec": 18.8
+        },
+        {
+          "text": "players.",
+          "startSec": 18.96,
+          "endSec": 19.76
+        }
+      ]
+    },
+    {
+      "id": "file-bug",
+      "narration": "Voice chat drops for controller players. [curious] Nobody has filed it. [pause] One click files it as a bug, with the player quotes already in it. The status changes from New, to Known. And the reply changes with it. [confident] Every status here comes from Jira. So when Jira changes, the answers do too.",
+      "note": "Something nobody filed (1:30–2:00). Screen: the voice chat row, status **New**, select **File as bug**. Then open the new ticket and show the description: review count and quotes.",
+      "kind": "demo",
+      "target": "web",
+      "audio": "audio/file-bug.mp3",
+      "words": "audio/file-bug.words.json",
+      "narrationSec": 18.88,
+      "durationSec": 19.33,
+      "actions": "actions/file-bug.json",
+      "video": "clips/file-bug.mp4",
+      "events": [
+        {
+          "type": "hover",
+          "atMs": 395,
+          "x": 665,
+          "y": 400,
+          "label": "voice chat quotes"
+        },
+        {
+          "type": "highlight",
+          "atMs": 3578,
+          "x": 1324,
+          "y": 389,
+          "width": 26,
+          "height": 16,
+          "label": "New status"
+        },
+        {
+          "type": "click",
+          "atMs": 5606,
+          "x": 1093,
+          "y": 400,
+          "label": "File as bug",
+          "selector": "role=button[name=\"File as bug\"]"
+        },
+        {
+          "type": "highlight",
+          "atMs": 10710,
+          "x": 980,
+          "y": 150,
+          "width": 1768,
+          "height": 20,
+          "label": "filed ticket"
+        },
+        {
+          "type": "highlight",
+          "atMs": 15768,
+          "x": 1593,
+          "y": 505,
+          "width": 574,
+          "height": 40,
+          "label": "new reply"
+        }
+      ],
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "wordTimings": [
+        {
+          "text": "Voice",
+          "startSec": 0,
+          "endSec": 0.32
+        },
+        {
+          "text": "chat",
+          "startSec": 0.4,
+          "endSec": 0.64
+        },
+        {
+          "text": "drops",
+          "startSec": 0.72,
+          "endSec": 1.12
+        },
+        {
+          "text": "for",
+          "startSec": 1.16,
+          "endSec": 1.2
+        },
+        {
+          "text": "controller",
+          "startSec": 1.28,
+          "endSec": 1.76
+        },
+        {
+          "text": "players.",
+          "startSec": 2,
+          "endSec": 2.32
+        },
+        {
+          "text": "Nobody",
+          "startSec": 2.88,
+          "endSec": 3.28
+        },
+        {
+          "text": "has",
+          "startSec": 3.4,
+          "endSec": 3.52
+        },
+        {
+          "text": "filed",
+          "startSec": 3.6,
+          "endSec": 3.92
+        },
+        {
+          "text": "it.",
+          "startSec": 4,
+          "endSec": 4.24
+        },
+        {
+          "text": "One",
+          "startSec": 5.36,
+          "endSec": 5.52
+        },
+        {
+          "text": "click",
+          "startSec": 5.6,
+          "endSec": 5.84
+        },
+        {
+          "text": "files",
+          "startSec": 6,
+          "endSec": 6.24
+        },
+        {
+          "text": "it",
+          "startSec": 6.28,
+          "endSec": 6.32
+        },
+        {
+          "text": "as",
+          "startSec": 6.4,
+          "endSec": 6.48
+        },
+        {
+          "text": "a",
+          "startSec": 6.52,
+          "endSec": 6.56
+        },
+        {
+          "text": "bug,",
+          "startSec": 6.64,
+          "endSec": 7.12
+        },
+        {
+          "text": "with",
+          "startSec": 7.16,
+          "endSec": 7.2
+        },
+        {
+          "text": "the",
+          "startSec": 7.28,
+          "endSec": 7.36
+        },
+        {
+          "text": "player",
+          "startSec": 7.44,
+          "endSec": 7.68
+        },
+        {
+          "text": "quotes",
+          "startSec": 7.76,
+          "endSec": 8
+        },
+        {
+          "text": "already",
+          "startSec": 8.16,
+          "endSec": 8.56
+        },
+        {
+          "text": "in",
+          "startSec": 8.64,
+          "endSec": 8.72
+        },
+        {
+          "text": "it.",
+          "startSec": 8.84,
+          "endSec": 9.2
+        },
+        {
+          "text": "The",
+          "startSec": 9.44,
+          "endSec": 9.52
+        },
+        {
+          "text": "status",
+          "startSec": 9.72,
+          "endSec": 9.92
+        },
+        {
+          "text": "changes",
+          "startSec": 10,
+          "endSec": 10.4
+        },
+        {
+          "text": "from",
+          "startSec": 10.48,
+          "endSec": 10.56
+        },
+        {
+          "text": "New,",
+          "startSec": 10.72,
+          "endSec": 11.16
+        },
+        {
+          "text": "to",
+          "startSec": 11.28,
+          "endSec": 11.36
+        },
+        {
+          "text": "Known.",
+          "startSec": 11.44,
+          "endSec": 11.84
+        },
+        {
+          "text": "And",
+          "startSec": 12.16,
+          "endSec": 12.24
+        },
+        {
+          "text": "the",
+          "startSec": 12.28,
+          "endSec": 12.32
+        },
+        {
+          "text": "reply",
+          "startSec": 12.56,
+          "endSec": 12.8
+        },
+        {
+          "text": "changes",
+          "startSec": 12.88,
+          "endSec": 13.2
+        },
+        {
+          "text": "with",
+          "startSec": 13.28,
+          "endSec": 13.44
+        },
+        {
+          "text": "it.",
+          "startSec": 13.52,
+          "endSec": 13.68
+        },
+        {
+          "text": "Every",
+          "startSec": 14.08,
+          "endSec": 14.32
+        },
+        {
+          "text": "status",
+          "startSec": 14.4,
+          "endSec": 14.8
+        },
+        {
+          "text": "here",
+          "startSec": 14.92,
+          "endSec": 15.04
+        },
+        {
+          "text": "comes",
+          "startSec": 15.12,
+          "endSec": 15.36
+        },
+        {
+          "text": "from",
+          "startSec": 15.44,
+          "endSec": 15.52
+        },
+        {
+          "text": "Jira.",
+          "startSec": 15.6,
+          "endSec": 16.08
+        },
+        {
+          "text": "So",
+          "startSec": 16.32,
+          "endSec": 16.4
+        },
+        {
+          "text": "when",
+          "startSec": 16.48,
+          "endSec": 16.56
+        },
+        {
+          "text": "Jira",
+          "startSec": 16.64,
+          "endSec": 16.88
+        },
+        {
+          "text": "changes,",
+          "startSec": 16.96,
+          "endSec": 17.68
+        },
+        {
+          "text": "the",
+          "startSec": 17.72,
+          "endSec": 17.76
+        },
+        {
+          "text": "answers",
+          "startSec": 17.84,
+          "endSec": 18.16
+        },
+        {
+          "text": "do",
+          "startSec": 18.24,
+          "endSec": 18.32
+        },
+        {
+          "text": "too.",
+          "startSec": 18.4,
+          "endSec": 18.96
+        }
+      ]
+    },
+    {
+      "id": "issue-panel",
+      "narration": "[warmly] Developers get the other side. On any ticket, the Player reports panel shows how many players hit this problem... and what they said. Three reviews. All negative. On a ticket marked done. [pause] That's the context a developer needs to reopen it.",
+      "note": "Inside the ticket (2:00–2:25). Screen: open HOLC-5, scroll to the **Player reports** panel.",
+      "kind": "demo",
+      "target": "web",
+      "audio": "audio/issue-panel.mp3",
+      "words": "audio/issue-panel.words.json",
+      "narrationSec": 16.56,
+      "durationSec": 17.01,
+      "actions": "actions/issue-panel.json",
+      "video": "clips/issue-panel.mp4",
+      "events": [
+        {
+          "type": "hover",
+          "atMs": 3182,
+          "x": 615,
+          "y": 314,
+          "label": "ticket description"
+        },
+        {
+          "type": "scroll",
+          "atMs": 5365,
+          "dy": 520,
+          "label": "down to the panel"
+        },
+        {
+          "type": "highlight",
+          "atMs": 8602,
+          "x": 618,
+          "y": 584,
+          "width": 1164,
+          "height": 24,
+          "label": "review count"
+        },
+        {
+          "type": "hover",
+          "atMs": 10348,
+          "x": 618,
+          "y": 722,
+          "label": "player quote"
+        },
+        {
+          "type": "highlight",
+          "atMs": 14028,
+          "x": 638,
+          "y": 806,
+          "width": 1092,
+          "height": 20,
+          "label": "reply"
+        }
+      ],
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "wordTimings": [
+        {
+          "text": "Developers",
+          "startSec": 0.08,
+          "endSec": 0.72
+        },
+        {
+          "text": "get",
+          "startSec": 0.88,
+          "endSec": 1.04
+        },
+        {
+          "text": "the",
+          "startSec": 1.12,
+          "endSec": 1.2
+        },
+        {
+          "text": "other",
+          "startSec": 1.28,
+          "endSec": 1.44
+        },
+        {
+          "text": "side.",
+          "startSec": 1.52,
+          "endSec": 2.16
+        },
+        {
+          "text": "On",
+          "startSec": 2.4,
+          "endSec": 2.56
+        },
+        {
+          "text": "any",
+          "startSec": 2.64,
+          "endSec": 2.8
+        },
+        {
+          "text": "ticket,",
+          "startSec": 2.88,
+          "endSec": 3.4
+        },
+        {
+          "text": "the",
+          "startSec": 3.52,
+          "endSec": 3.6
+        },
+        {
+          "text": "Player",
+          "startSec": 3.68,
+          "endSec": 3.92
+        },
+        {
+          "text": "reports",
+          "startSec": 4,
+          "endSec": 4.4
+        },
+        {
+          "text": "panel",
+          "startSec": 4.48,
+          "endSec": 4.8
+        },
+        {
+          "text": "shows",
+          "startSec": 4.88,
+          "endSec": 5.12
+        },
+        {
+          "text": "how",
+          "startSec": 5.2,
+          "endSec": 5.36
+        },
+        {
+          "text": "many",
+          "startSec": 5.44,
+          "endSec": 5.6
+        },
+        {
+          "text": "players",
+          "startSec": 5.68,
+          "endSec": 6
+        },
+        {
+          "text": "hit",
+          "startSec": 6.08,
+          "endSec": 6.24
+        },
+        {
+          "text": "this",
+          "startSec": 6.36,
+          "endSec": 6.48
+        },
+        {
+          "text": "problem...",
+          "startSec": 6.88,
+          "endSec": 7.32
+        },
+        {
+          "text": "and",
+          "startSec": 7.36,
+          "endSec": 7.6
+        },
+        {
+          "text": "what",
+          "startSec": 7.68,
+          "endSec": 7.76
+        },
+        {
+          "text": "they",
+          "startSec": 7.84,
+          "endSec": 7.92
+        },
+        {
+          "text": "said.",
+          "startSec": 8,
+          "endSec": 8.72
+        },
+        {
+          "text": "Three",
+          "startSec": 8.84,
+          "endSec": 8.96
+        },
+        {
+          "text": "reviews.",
+          "startSec": 9.04,
+          "endSec": 10
+        },
+        {
+          "text": "All",
+          "startSec": 10.12,
+          "endSec": 10.24
+        },
+        {
+          "text": "negative.",
+          "startSec": 10.32,
+          "endSec": 11.2
+        },
+        {
+          "text": "On",
+          "startSec": 11.24,
+          "endSec": 11.28
+        },
+        {
+          "text": "a",
+          "startSec": 11.36,
+          "endSec": 11.4
+        },
+        {
+          "text": "ticket",
+          "startSec": 11.44,
+          "endSec": 11.76
+        },
+        {
+          "text": "marked",
+          "startSec": 11.84,
+          "endSec": 12.16
+        },
+        {
+          "text": "done.",
+          "startSec": 12.4,
+          "endSec": 13.28
+        },
+        {
+          "text": "That's",
+          "startSec": 13.72,
+          "endSec": 13.92
+        },
+        {
+          "text": "the",
+          "startSec": 14,
+          "endSec": 14.08
+        },
+        {
+          "text": "context",
+          "startSec": 14.32,
+          "endSec": 14.56
+        },
+        {
+          "text": "a",
+          "startSec": 14.6,
+          "endSec": 14.64
+        },
+        {
+          "text": "developer",
+          "startSec": 14.88,
+          "endSec": 15.12
+        },
+        {
+          "text": "needs",
+          "startSec": 15.28,
+          "endSec": 15.6
+        },
+        {
+          "text": "to",
+          "startSec": 15.64,
+          "endSec": 15.68
+        },
+        {
+          "text": "reopen",
+          "startSec": 15.76,
+          "endSec": 16.16
+        },
+        {
+          "text": "it.",
+          "startSec": 16.24,
+          "endSec": 16.64
+        }
+      ]
+    },
+    {
+      "id": "rovo",
+      "narration": "And anyone can just ask. The Overheard agent in Rovo answers from the same data. [curious] Is the train crash known? [pause] Yes. It's in beta. Here's the ticket, and here's the reply. Ask about something players never mentioned... and it says so. [firmly] It doesn't invent an answer.",
+      "note": "Ask in plain words (2:25–2:50). Screen: **Ask Rovo**, pick the Overheard agent, type \"Is the train crash known?\" Show the answer.",
+      "kind": "demo",
+      "target": "web",
+      "audio": "audio/rovo.mp3",
+      "words": "audio/rovo.words.json",
+      "narrationSec": 18.48,
+      "durationSec": 18.93,
+      "actions": "actions/rovo.json",
+      "video": "clips/rovo.mp4",
+      "events": [
+        {
+          "type": "click",
+          "atMs": 3226,
+          "x": 1701,
+          "y": 986,
+          "label": "chat box",
+          "selector": "[data-testid=\"chat-input-wrapper\"]"
+        },
+        {
+          "type": "type",
+          "atMs": 5617,
+          "text": "Is the train crash known?",
+          "label": "question"
+        },
+        {
+          "type": "key",
+          "atMs": 5664,
+          "key": "Enter",
+          "label": "send"
+        }
+      ],
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "wordTimings": [
+        {
+          "text": "And",
+          "startSec": 0,
+          "endSec": 0.24
+        },
+        {
+          "text": "anyone",
+          "startSec": 0.32,
+          "endSec": 0.72
+        },
+        {
+          "text": "can",
+          "startSec": 0.8,
+          "endSec": 0.96
+        },
+        {
+          "text": "just",
+          "startSec": 1.04,
+          "endSec": 1.12
+        },
+        {
+          "text": "ask.",
+          "startSec": 1.28,
+          "endSec": 1.88
+        },
+        {
+          "text": "The",
+          "startSec": 2.08,
+          "endSec": 2.16
+        },
+        {
+          "text": "Overheard",
+          "startSec": 2.24,
+          "endSec": 2.72
+        },
+        {
+          "text": "agent",
+          "startSec": 2.8,
+          "endSec": 3.04
+        },
+        {
+          "text": "in",
+          "startSec": 3.12,
+          "endSec": 3.2
+        },
+        {
+          "text": "Rovo",
+          "startSec": 3.28,
+          "endSec": 3.76
+        },
+        {
+          "text": "answers",
+          "startSec": 3.84,
+          "endSec": 4.24
+        },
+        {
+          "text": "from",
+          "startSec": 4.32,
+          "endSec": 4.4
+        },
+        {
+          "text": "the",
+          "startSec": 4.44,
+          "endSec": 4.48
+        },
+        {
+          "text": "same",
+          "startSec": 4.64,
+          "endSec": 4.88
+        },
+        {
+          "text": "data.",
+          "startSec": 4.96,
+          "endSec": 5.36
+        },
+        {
+          "text": "Is",
+          "startSec": 5.888,
+          "endSec": 5.92
+        },
+        {
+          "text": "the",
+          "startSec": 5.96,
+          "endSec": 6
+        },
+        {
+          "text": "train",
+          "startSec": 6.08,
+          "endSec": 6.32
+        },
+        {
+          "text": "crash",
+          "startSec": 6.4,
+          "endSec": 6.64
+        },
+        {
+          "text": "known?",
+          "startSec": 6.72,
+          "endSec": 7.08
+        },
+        {
+          "text": "Yes.",
+          "startSec": 7.92,
+          "endSec": 8.44
+        },
+        {
+          "text": "It's",
+          "startSec": 8.56,
+          "endSec": 8.72
+        },
+        {
+          "text": "in",
+          "startSec": 8.76,
+          "endSec": 8.8
+        },
+        {
+          "text": "beta.",
+          "startSec": 8.88,
+          "endSec": 9.44
+        },
+        {
+          "text": "Here's",
+          "startSec": 9.68,
+          "endSec": 9.92
+        },
+        {
+          "text": "the",
+          "startSec": 9.96,
+          "endSec": 10
+        },
+        {
+          "text": "ticket,",
+          "startSec": 10.08,
+          "endSec": 10.64
+        },
+        {
+          "text": "and",
+          "startSec": 10.72,
+          "endSec": 10.96
+        },
+        {
+          "text": "here's",
+          "startSec": 11.04,
+          "endSec": 11.28
+        },
+        {
+          "text": "the",
+          "startSec": 11.32,
+          "endSec": 11.36
+        },
+        {
+          "text": "reply.",
+          "startSec": 11.64,
+          "endSec": 12.16
+        },
+        {
+          "text": "Ask",
+          "startSec": 12.4,
+          "endSec": 12.64
+        },
+        {
+          "text": "about",
+          "startSec": 12.76,
+          "endSec": 12.88
+        },
+        {
+          "text": "something",
+          "startSec": 12.96,
+          "endSec": 13.28
+        },
+        {
+          "text": "players",
+          "startSec": 13.36,
+          "endSec": 13.76
+        },
+        {
+          "text": "never",
+          "startSec": 13.92,
+          "endSec": 14.16
+        },
+        {
+          "text": "mentioned...",
+          "startSec": 14.24,
+          "endSec": 15.04
+        },
+        {
+          "text": "and",
+          "startSec": 15.2,
+          "endSec": 15.28
+        },
+        {
+          "text": "it",
+          "startSec": 15.36,
+          "endSec": 15.44
+        },
+        {
+          "text": "says",
+          "startSec": 15.56,
+          "endSec": 15.68
+        },
+        {
+          "text": "so.",
+          "startSec": 15.76,
+          "endSec": 16.16
+        },
+        {
+          "text": "It",
+          "startSec": 16.52,
+          "endSec": 16.56
+        },
+        {
+          "text": "doesn't",
+          "startSec": 16.68,
+          "endSec": 16.96
+        },
+        {
+          "text": "invent",
+          "startSec": 17.04,
+          "endSec": 17.6
+        },
+        {
+          "text": "an",
+          "startSec": 17.68,
+          "endSec": 17.84
+        },
+        {
+          "text": "answer.",
+          "startSec": 17.92,
+          "endSec": 18.56
+        }
+      ]
+    },
+    {
+      "id": "story-close",
+      "narration": "[warmly] Overheard. What players say, matched to what your team knows. [pause] So every reply is true... and every ticket knows who it hurts.",
+      "note": "Close of the story (2:50–3:00). Screen: back to the problems table.",
+      "kind": "card",
+      "title": "Overheard",
+      "subtitle": "What players say, matched to what your team knows",
+      "audio": "audio/story-close.mp3",
+      "words": "audio/story-close.words.json",
+      "narrationSec": 9.76,
+      "durationSec": 10.21,
+      "wordTimings": [
+        {
+          "text": "Overheard.",
+          "startSec": 0.4,
+          "endSec": 1.2
+        },
+        {
+          "text": "What",
+          "startSec": 1.44,
+          "endSec": 1.6
+        },
+        {
+          "text": "players",
+          "startSec": 1.68,
+          "endSec": 2.08
+        },
+        {
+          "text": "say,",
+          "startSec": 2.24,
+          "endSec": 2.56
+        },
+        {
+          "text": "matched",
+          "startSec": 2.72,
+          "endSec": 3.04
+        },
+        {
+          "text": "to",
+          "startSec": 3.12,
+          "endSec": 3.2
+        },
+        {
+          "text": "what",
+          "startSec": 3.28,
+          "endSec": 3.36
+        },
+        {
+          "text": "your",
+          "startSec": 3.44,
+          "endSec": 3.52
+        },
+        {
+          "text": "team",
+          "startSec": 3.6,
+          "endSec": 3.84
+        },
+        {
+          "text": "knows.",
+          "startSec": 3.96,
+          "endSec": 4.48
+        },
+        {
+          "text": "So",
+          "startSec": 5.28,
+          "endSec": 5.44
+        },
+        {
+          "text": "every",
+          "startSec": 5.52,
+          "endSec": 5.76
+        },
+        {
+          "text": "reply",
+          "startSec": 6,
+          "endSec": 6.24
+        },
+        {
+          "text": "is",
+          "startSec": 6.36,
+          "endSec": 6.48
+        },
+        {
+          "text": "true...",
+          "startSec": 6.56,
+          "endSec": 7.36
+        },
+        {
+          "text": "and",
+          "startSec": 7.44,
+          "endSec": 7.68
+        },
+        {
+          "text": "every",
+          "startSec": 7.76,
+          "endSec": 8
+        },
+        {
+          "text": "ticket",
+          "startSec": 8.08,
+          "endSec": 8.4
+        },
+        {
+          "text": "knows",
+          "startSec": 8.48,
+          "endSec": 8.8
+        },
+        {
+          "text": "who",
+          "startSec": 8.88,
+          "endSec": 8.96
+        },
+        {
+          "text": "it",
+          "startSec": 9.04,
+          "endSec": 9.12
+        },
+        {
+          "text": "hurts.",
+          "startSec": 9.16,
+          "endSec": 9.84
+        }
+      ]
+    },
+    {
+      "id": "how-it-works",
+      "narration": "Under the hood, it runs entirely on Atlassian Forge. Every hour, it reads new and updated reviews from Steam's public review feed. No key, no login, and no player IDs are stored. [pause] That connector is the only part that knows about Steam... so other review sites, like app stores, could plug in the same way. [pause] Forge LLMs pull out each problem, group similar ones, and match them to tickets. [pause] Then plain code decides the status, and writes the reply, from the ticket's status, versions and release dates. When a match is unsure, Overheard says: possible match, check it. And it drafts nothing.",
+      "note": "How it works (3:00–3:30). Screen: a simple diagram: Steam reviews → Forge LLMs (extract, group, match) → statuses and replies in code → page, panel, Rovo agent.",
+      "kind": "card",
+      "title": "How it works",
+      "subtitle": "Review connector → Forge LLMs: extract, group, match → status and reply in code → page, panel, Rovo",
+      "audio": "audio/how-it-works.mp3",
+      "words": "audio/how-it-works.words.json",
+      "narrationSec": 41.04,
+      "durationSec": 41.49,
+      "animation": "how-it-works",
+      "wordTimings": [
+        {
+          "text": "Under",
+          "startSec": 0,
+          "endSec": 0.24
+        },
+        {
+          "text": "the",
+          "startSec": 0.32,
+          "endSec": 0.4
+        },
+        {
+          "text": "hood,",
+          "startSec": 0.48,
+          "endSec": 0.96
+        },
+        {
+          "text": "it",
+          "startSec": 1.04,
+          "endSec": 1.12
+        },
+        {
+          "text": "runs",
+          "startSec": 1.28,
+          "endSec": 1.44
+        },
+        {
+          "text": "entirely",
+          "startSec": 1.6,
+          "endSec": 2.24
+        },
+        {
+          "text": "on",
+          "startSec": 2.32,
+          "endSec": 2.4
+        },
+        {
+          "text": "Atlassian",
+          "startSec": 2.48,
+          "endSec": 2.96
+        },
+        {
+          "text": "Forge.",
+          "startSec": 3.04,
+          "endSec": 3.8
+        },
+        {
+          "text": "Every",
+          "startSec": 4.08,
+          "endSec": 4.32
+        },
+        {
+          "text": "hour,",
+          "startSec": 4.4,
+          "endSec": 4.8
+        },
+        {
+          "text": "it",
+          "startSec": 4.88,
+          "endSec": 4.96
+        },
+        {
+          "text": "reads",
+          "startSec": 5.04,
+          "endSec": 5.28
+        },
+        {
+          "text": "new",
+          "startSec": 5.36,
+          "endSec": 5.6
+        },
+        {
+          "text": "and",
+          "startSec": 5.68,
+          "endSec": 5.84
+        },
+        {
+          "text": "updated",
+          "startSec": 5.92,
+          "endSec": 6.32
+        },
+        {
+          "text": "reviews",
+          "startSec": 6.4,
+          "endSec": 6.8
+        },
+        {
+          "text": "from",
+          "startSec": 6.88,
+          "endSec": 7.04
+        },
+        {
+          "text": "Steam's",
+          "startSec": 7.2,
+          "endSec": 7.52
+        },
+        {
+          "text": "public",
+          "startSec": 7.68,
+          "endSec": 7.84
+        },
+        {
+          "text": "review",
+          "startSec": 7.92,
+          "endSec": 8.16
+        },
+        {
+          "text": "feed.",
+          "startSec": 8.24,
+          "endSec": 8.64
+        },
+        {
+          "text": "No",
+          "startSec": 9.04,
+          "endSec": 9.2
+        },
+        {
+          "text": "key,",
+          "startSec": 9.36,
+          "endSec": 9.92
+        },
+        {
+          "text": "no",
+          "startSec": 10,
+          "endSec": 10.08
+        },
+        {
+          "text": "login,",
+          "startSec": 10.16,
+          "endSec": 10.72
+        },
+        {
+          "text": "and",
+          "startSec": 10.8,
+          "endSec": 10.88
+        },
+        {
+          "text": "no",
+          "startSec": 10.96,
+          "endSec": 11.12
+        },
+        {
+          "text": "player",
+          "startSec": 11.2,
+          "endSec": 11.52
+        },
+        {
+          "text": "IDs",
+          "startSec": 11.6,
+          "endSec": 12
+        },
+        {
+          "text": "are",
+          "startSec": 12.08,
+          "endSec": 12.16
+        },
+        {
+          "text": "stored.",
+          "startSec": 12.24,
+          "endSec": 12.72
+        },
+        {
+          "text": "That",
+          "startSec": 14,
+          "endSec": 14.16
+        },
+        {
+          "text": "connector",
+          "startSec": 14.44,
+          "endSec": 14.72
+        },
+        {
+          "text": "is",
+          "startSec": 14.8,
+          "endSec": 14.88
+        },
+        {
+          "text": "the",
+          "startSec": 14.96,
+          "endSec": 15.12
+        },
+        {
+          "text": "only",
+          "startSec": 15.2,
+          "endSec": 15.44
+        },
+        {
+          "text": "part",
+          "startSec": 15.6,
+          "endSec": 15.76
+        },
+        {
+          "text": "that",
+          "startSec": 15.84,
+          "endSec": 15.92
+        },
+        {
+          "text": "knows",
+          "startSec": 16,
+          "endSec": 16.24
+        },
+        {
+          "text": "about",
+          "startSec": 16.36,
+          "endSec": 16.48
+        },
+        {
+          "text": "Steam...",
+          "startSec": 16.56,
+          "endSec": 17.44
+        },
+        {
+          "text": "so",
+          "startSec": 17.56,
+          "endSec": 17.68
+        },
+        {
+          "text": "other",
+          "startSec": 17.92,
+          "endSec": 18.08
+        },
+        {
+          "text": "review",
+          "startSec": 18.24,
+          "endSec": 18.4
+        },
+        {
+          "text": "sites,",
+          "startSec": 18.48,
+          "endSec": 18.88
+        },
+        {
+          "text": "like",
+          "startSec": 18.96,
+          "endSec": 19.12
+        },
+        {
+          "text": "app",
+          "startSec": 19.2,
+          "endSec": 19.36
+        },
+        {
+          "text": "stores,",
+          "startSec": 19.44,
+          "endSec": 19.92
+        },
+        {
+          "text": "could",
+          "startSec": 20,
+          "endSec": 20.08
+        },
+        {
+          "text": "plug",
+          "startSec": 20.16,
+          "endSec": 20.32
+        },
+        {
+          "text": "in",
+          "startSec": 20.36,
+          "endSec": 20.4
+        },
+        {
+          "text": "the",
+          "startSec": 20.48,
+          "endSec": 20.56
+        },
+        {
+          "text": "same",
+          "startSec": 20.68,
+          "endSec": 20.8
+        },
+        {
+          "text": "way.",
+          "startSec": 20.92,
+          "endSec": 21.12
+        },
+        {
+          "text": "Forge",
+          "startSec": 22.16,
+          "endSec": 22.48
+        },
+        {
+          "text": "LLMs",
+          "startSec": 22.56,
+          "endSec": 23.04
+        },
+        {
+          "text": "pull",
+          "startSec": 23.2,
+          "endSec": 23.28
+        },
+        {
+          "text": "out",
+          "startSec": 23.36,
+          "endSec": 23.6
+        },
+        {
+          "text": "each",
+          "startSec": 23.68,
+          "endSec": 23.84
+        },
+        {
+          "text": "problem,",
+          "startSec": 23.92,
+          "endSec": 24.64
+        },
+        {
+          "text": "group",
+          "startSec": 24.76,
+          "endSec": 24.88
+        },
+        {
+          "text": "similar",
+          "startSec": 24.96,
+          "endSec": 25.28
+        },
+        {
+          "text": "ones,",
+          "startSec": 25.36,
+          "endSec": 25.84
+        },
+        {
+          "text": "and",
+          "startSec": 25.92,
+          "endSec": 26
+        },
+        {
+          "text": "match",
+          "startSec": 26.12,
+          "endSec": 26.24
+        },
+        {
+          "text": "them",
+          "startSec": 26.32,
+          "endSec": 26.48
+        },
+        {
+          "text": "to",
+          "startSec": 26.56,
+          "endSec": 26.64
+        },
+        {
+          "text": "tickets.",
+          "startSec": 26.88,
+          "endSec": 27.147
+        },
+        {
+          "text": "Then",
+          "startSec": 28.24,
+          "endSec": 28.4
+        },
+        {
+          "text": "plain",
+          "startSec": 28.72,
+          "endSec": 28.96
+        },
+        {
+          "text": "code",
+          "startSec": 29.04,
+          "endSec": 29.28
+        },
+        {
+          "text": "decides",
+          "startSec": 29.36,
+          "endSec": 29.76
+        },
+        {
+          "text": "the",
+          "startSec": 29.84,
+          "endSec": 29.92
+        },
+        {
+          "text": "status,",
+          "startSec": 30.2,
+          "endSec": 30.533
+        },
+        {
+          "text": "and",
+          "startSec": 30.587,
+          "endSec": 30.64
+        },
+        {
+          "text": "writes",
+          "startSec": 30.76,
+          "endSec": 30.88
+        },
+        {
+          "text": "the",
+          "startSec": 30.96,
+          "endSec": 31
+        },
+        {
+          "text": "reply,",
+          "startSec": 31.04,
+          "endSec": 31.68
+        },
+        {
+          "text": "from",
+          "startSec": 31.76,
+          "endSec": 31.84
+        },
+        {
+          "text": "the",
+          "startSec": 31.88,
+          "endSec": 31.92
+        },
+        {
+          "text": "ticket's",
+          "startSec": 32,
+          "endSec": 32.32
+        },
+        {
+          "text": "status,",
+          "startSec": 32.4,
+          "endSec": 33.04
+        },
+        {
+          "text": "versions",
+          "startSec": 33.12,
+          "endSec": 33.6
+        },
+        {
+          "text": "and",
+          "startSec": 33.68,
+          "endSec": 33.76
+        },
+        {
+          "text": "release",
+          "startSec": 33.92,
+          "endSec": 34.08
+        },
+        {
+          "text": "dates.",
+          "startSec": 34.16,
+          "endSec": 35.12
+        },
+        {
+          "text": "When",
+          "startSec": 35.2,
+          "endSec": 35.28
+        },
+        {
+          "text": "a",
+          "startSec": 35.32,
+          "endSec": 35.36
+        },
+        {
+          "text": "match",
+          "startSec": 35.48,
+          "endSec": 35.6
+        },
+        {
+          "text": "is",
+          "startSec": 35.64,
+          "endSec": 35.68
+        },
+        {
+          "text": "unsure,",
+          "startSec": 35.76,
+          "endSec": 36.56
+        },
+        {
+          "text": "Overheard",
+          "startSec": 36.72,
+          "endSec": 37.12
+        },
+        {
+          "text": "says:",
+          "startSec": 37.28,
+          "endSec": 37.64
+        },
+        {
+          "text": "possible",
+          "startSec": 37.84,
+          "endSec": 38.16
+        },
+        {
+          "text": "match,",
+          "startSec": 38.24,
+          "endSec": 38.8
+        },
+        {
+          "text": "check",
+          "startSec": 38.88,
+          "endSec": 39.04
+        },
+        {
+          "text": "it.",
+          "startSec": 39.12,
+          "endSec": 39.6
+        },
+        {
+          "text": "And",
+          "startSec": 39.68,
+          "endSec": 39.76
+        },
+        {
+          "text": "it",
+          "startSec": 39.84,
+          "endSec": 39.92
+        },
+        {
+          "text": "drafts",
+          "startSec": 40.08,
+          "endSec": 40.4
+        },
+        {
+          "text": "nothing.",
+          "startSec": 40.48,
+          "endSec": 41.12
+        }
+      ]
+    },
+    {
+      "id": "results",
+      "narration": "We tested it on three made-up games, each with a backlog full of decoy tickets. [pause] It read fifty-nine of sixty reviews correctly. It grouped fifty-two of fifty-three problems correctly. [proudly] And it matched all eighteen groups to the right ticket... or to none.",
+      "note": "Does it work? (3:30–3:50). Screen: a card with three numbers: 59 of 60 reviews read correctly, 52 of 53 problems grouped correctly, 18 of 18 matched correctly, across three demo games.",
+      "kind": "card",
+      "title": "Tested on three made-up games",
+      "subtitle": "59 of 60 reviews read · 52 of 53 problems grouped · 18 of 18 matched",
+      "audio": "audio/results.mp3",
+      "words": "audio/results.words.json",
+      "narrationSec": 17.6,
+      "durationSec": 18.05,
+      "animation": "results",
+      "wordTimings": [
+        {
+          "text": "We",
+          "startSec": 0,
+          "endSec": 0.16
+        },
+        {
+          "text": "tested",
+          "startSec": 0.36,
+          "endSec": 0.56
+        },
+        {
+          "text": "it",
+          "startSec": 0.64,
+          "endSec": 0.72
+        },
+        {
+          "text": "on",
+          "startSec": 0.84,
+          "endSec": 0.96
+        },
+        {
+          "text": "three",
+          "startSec": 1.04,
+          "endSec": 1.28
+        },
+        {
+          "text": "made-up",
+          "startSec": 1.36,
+          "endSec": 1.68
+        },
+        {
+          "text": "games,",
+          "startSec": 1.76,
+          "endSec": 2.4
+        },
+        {
+          "text": "each",
+          "startSec": 2.48,
+          "endSec": 2.72
+        },
+        {
+          "text": "with",
+          "startSec": 2.8,
+          "endSec": 2.88
+        },
+        {
+          "text": "a",
+          "startSec": 2.92,
+          "endSec": 2.96
+        },
+        {
+          "text": "backlog",
+          "startSec": 3.04,
+          "endSec": 3.6
+        },
+        {
+          "text": "full",
+          "startSec": 3.68,
+          "endSec": 3.92
+        },
+        {
+          "text": "of",
+          "startSec": 4,
+          "endSec": 4.08
+        },
+        {
+          "text": "decoy",
+          "startSec": 4.16,
+          "endSec": 4.48
+        },
+        {
+          "text": "tickets.",
+          "startSec": 4.56,
+          "endSec": 5.067
+        },
+        {
+          "text": "It",
+          "startSec": 6.16,
+          "endSec": 6.24
+        },
+        {
+          "text": "read",
+          "startSec": 6.36,
+          "endSec": 6.48
+        },
+        {
+          "text": "fifty-nine",
+          "startSec": 6.64,
+          "endSec": 7.2
+        },
+        {
+          "text": "of",
+          "startSec": 7.28,
+          "endSec": 7.52
+        },
+        {
+          "text": "sixty",
+          "startSec": 7.64,
+          "endSec": 7.84
+        },
+        {
+          "text": "reviews",
+          "startSec": 7.92,
+          "endSec": 8.4
+        },
+        {
+          "text": "correctly.",
+          "startSec": 8.48,
+          "endSec": 9.44
+        },
+        {
+          "text": "It",
+          "startSec": 9.52,
+          "endSec": 9.6
+        },
+        {
+          "text": "grouped",
+          "startSec": 9.72,
+          "endSec": 10
+        },
+        {
+          "text": "fifty-two",
+          "startSec": 10.107,
+          "endSec": 10.64
+        },
+        {
+          "text": "of",
+          "startSec": 10.72,
+          "endSec": 10.88
+        },
+        {
+          "text": "fifty-three",
+          "startSec": 10.92,
+          "endSec": 11.52
+        },
+        {
+          "text": "problems",
+          "startSec": 11.6,
+          "endSec": 12
+        },
+        {
+          "text": "correctly.",
+          "startSec": 12.08,
+          "endSec": 12.96
+        },
+        {
+          "text": "And",
+          "startSec": 13.234,
+          "endSec": 13.28
+        },
+        {
+          "text": "it",
+          "startSec": 13.36,
+          "endSec": 13.52
+        },
+        {
+          "text": "matched",
+          "startSec": 13.6,
+          "endSec": 14
+        },
+        {
+          "text": "all",
+          "startSec": 14.08,
+          "endSec": 14.32
+        },
+        {
+          "text": "eighteen",
+          "startSec": 14.44,
+          "endSec": 14.64
+        },
+        {
+          "text": "groups",
+          "startSec": 14.8,
+          "endSec": 15.04
+        },
+        {
+          "text": "to",
+          "startSec": 15.12,
+          "endSec": 15.2
+        },
+        {
+          "text": "the",
+          "startSec": 15.28,
+          "endSec": 15.36
+        },
+        {
+          "text": "right",
+          "startSec": 15.44,
+          "endSec": 15.68
+        },
+        {
+          "text": "ticket...",
+          "startSec": 15.76,
+          "endSec": 16.48
+        },
+        {
+          "text": "or",
+          "startSec": 16.6,
+          "endSec": 16.72
+        },
+        {
+          "text": "to",
+          "startSec": 16.88,
+          "endSec": 16.96
+        },
+        {
+          "text": "none.",
+          "startSec": 17.04,
+          "endSec": 17.68
+        }
+      ]
+    },
+    {
+      "id": "your-call",
+      "narration": "You stay in charge. Link a group to a different ticket, or clear it. [reassuring] Overheard keeps your choice, and never posts anything for you.",
+      "note": "Your call (3:50–4:00). Screen: the ticket picker on a row, linking a group by hand, then \"(linked by you)\".",
+      "kind": "demo",
+      "target": "web",
+      "audio": "audio/your-call.mp3",
+      "words": "audio/your-call.words.json",
+      "narrationSec": 8.88,
+      "durationSec": 9.33,
+      "actions": "actions/your-call.json",
+      "video": "clips/your-call.mp4",
+      "events": [
+        {
+          "type": "click",
+          "atMs": 296,
+          "x": 1077,
+          "y": 539,
+          "label": "ticket picker",
+          "selector": "text=/^HOLC-2: Crash when a parcel/"
+        },
+        {
+          "type": "key",
+          "atMs": 5453,
+          "key": "Escape",
+          "label": "close"
+        }
+      ],
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "wordTimings": [
+        {
+          "text": "You",
+          "startSec": 0,
+          "endSec": 0.24
+        },
+        {
+          "text": "stay",
+          "startSec": 0.32,
+          "endSec": 0.56
+        },
+        {
+          "text": "in",
+          "startSec": 0.6,
+          "endSec": 0.64
+        },
+        {
+          "text": "charge.",
+          "startSec": 0.8,
+          "endSec": 1.52
+        },
+        {
+          "text": "Link",
+          "startSec": 1.76,
+          "endSec": 1.92
+        },
+        {
+          "text": "a",
+          "startSec": 1.96,
+          "endSec": 2
+        },
+        {
+          "text": "group",
+          "startSec": 2.08,
+          "endSec": 2.32
+        },
+        {
+          "text": "to",
+          "startSec": 2.36,
+          "endSec": 2.4
+        },
+        {
+          "text": "a",
+          "startSec": 2.48,
+          "endSec": 2.56
+        },
+        {
+          "text": "different",
+          "startSec": 2.64,
+          "endSec": 2.96
+        },
+        {
+          "text": "ticket,",
+          "startSec": 3.16,
+          "endSec": 3.6
+        },
+        {
+          "text": "or",
+          "startSec": 3.68,
+          "endSec": 3.76
+        },
+        {
+          "text": "clear",
+          "startSec": 3.92,
+          "endSec": 4.16
+        },
+        {
+          "text": "it.",
+          "startSec": 4.24,
+          "endSec": 4.4
+        },
+        {
+          "text": "Overheard",
+          "startSec": 4.88,
+          "endSec": 5.36
+        },
+        {
+          "text": "keeps",
+          "startSec": 5.44,
+          "endSec": 5.76
+        },
+        {
+          "text": "your",
+          "startSec": 5.84,
+          "endSec": 5.92
+        },
+        {
+          "text": "choice,",
+          "startSec": 6,
+          "endSec": 6.56
+        },
+        {
+          "text": "and",
+          "startSec": 6.68,
+          "endSec": 6.8
+        },
+        {
+          "text": "never",
+          "startSec": 6.88,
+          "endSec": 7.12
+        },
+        {
+          "text": "posts",
+          "startSec": 7.2,
+          "endSec": 7.6
+        },
+        {
+          "text": "anything",
+          "startSec": 7.76,
+          "endSec": 8.16
+        },
+        {
+          "text": "for",
+          "startSec": 8.32,
+          "endSec": 8.48
+        },
+        {
+          "text": "you.",
+          "startSec": 8.56,
+          "endSec": 8.96
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "narration": "[warmly] Overheard. Games are just the start. Any team with public reviews, from mobile apps to hardware, has the same gap between what customers say and what Jira knows. [pause] Try it on a demo game, or point it at your own game's reviews. The install link is in the description.",
+      "note": "Close (4:00–4:10). Screen: end card: Overheard, \"What players say, matched to what your team knows\", \"Built on Atlassian Forge for Codegeist 2026\".",
+      "kind": "card",
+      "title": "Overheard",
+      "subtitle": "Built on Atlassian Forge for Codegeist 2026",
+      "cta": "Install link in the description",
+      "audio": "audio/outro.mp3",
+      "words": "audio/outro.words.json",
+      "narrationSec": 17.04,
+      "durationSec": 17.49,
+      "wordTimings": [
+        {
+          "text": "Overheard.",
+          "startSec": 0.336,
+          "endSec": 1.04
+        },
+        {
+          "text": "Games",
+          "startSec": 1.28,
+          "endSec": 1.6
+        },
+        {
+          "text": "are",
+          "startSec": 1.72,
+          "endSec": 1.84
+        },
+        {
+          "text": "just",
+          "startSec": 1.92,
+          "endSec": 2.16
+        },
+        {
+          "text": "the",
+          "startSec": 2.24,
+          "endSec": 2.32
+        },
+        {
+          "text": "start.",
+          "startSec": 2.56,
+          "endSec": 3.04
+        },
+        {
+          "text": "Any",
+          "startSec": 3.28,
+          "endSec": 3.52
+        },
+        {
+          "text": "team",
+          "startSec": 3.6,
+          "endSec": 3.76
+        },
+        {
+          "text": "with",
+          "startSec": 3.84,
+          "endSec": 4
+        },
+        {
+          "text": "public",
+          "startSec": 4.08,
+          "endSec": 4.32
+        },
+        {
+          "text": "reviews,",
+          "startSec": 4.4,
+          "endSec": 5.04
+        },
+        {
+          "text": "from",
+          "startSec": 5.16,
+          "endSec": 5.28
+        },
+        {
+          "text": "mobile",
+          "startSec": 5.36,
+          "endSec": 5.68
+        },
+        {
+          "text": "apps",
+          "startSec": 5.76,
+          "endSec": 6
+        },
+        {
+          "text": "to",
+          "startSec": 6.08,
+          "endSec": 6.16
+        },
+        {
+          "text": "hardware,",
+          "startSec": 6.4,
+          "endSec": 6.96
+        },
+        {
+          "text": "has",
+          "startSec": 7.04,
+          "endSec": 7.12
+        },
+        {
+          "text": "the",
+          "startSec": 7.2,
+          "endSec": 7.36
+        },
+        {
+          "text": "same",
+          "startSec": 7.44,
+          "endSec": 7.68
+        },
+        {
+          "text": "gap",
+          "startSec": 7.76,
+          "endSec": 8
+        },
+        {
+          "text": "between",
+          "startSec": 8.16,
+          "endSec": 8.32
+        },
+        {
+          "text": "what",
+          "startSec": 8.4,
+          "endSec": 8.48
+        },
+        {
+          "text": "customers",
+          "startSec": 8.56,
+          "endSec": 9.04
+        },
+        {
+          "text": "say",
+          "startSec": 9.12,
+          "endSec": 9.52
+        },
+        {
+          "text": "and",
+          "startSec": 9.6,
+          "endSec": 9.68
+        },
+        {
+          "text": "what",
+          "startSec": 9.76,
+          "endSec": 9.84
+        },
+        {
+          "text": "Jira",
+          "startSec": 9.92,
+          "endSec": 10.24
+        },
+        {
+          "text": "knows.",
+          "startSec": 10.36,
+          "endSec": 10.864
+        },
+        {
+          "text": "Try",
+          "startSec": 11.52,
+          "endSec": 11.68
+        },
+        {
+          "text": "it",
+          "startSec": 11.72,
+          "endSec": 11.76
+        },
+        {
+          "text": "on",
+          "startSec": 11.84,
+          "endSec": 11.92
+        },
+        {
+          "text": "a",
+          "startSec": 11.96,
+          "endSec": 12
+        },
+        {
+          "text": "demo",
+          "startSec": 12.08,
+          "endSec": 12.32
+        },
+        {
+          "text": "game,",
+          "startSec": 12.4,
+          "endSec": 12.88
+        },
+        {
+          "text": "or",
+          "startSec": 13,
+          "endSec": 13.12
+        },
+        {
+          "text": "point",
+          "startSec": 13.2,
+          "endSec": 13.36
+        },
+        {
+          "text": "it",
+          "startSec": 13.44,
+          "endSec": 13.52
+        },
+        {
+          "text": "at",
+          "startSec": 13.56,
+          "endSec": 13.6
+        },
+        {
+          "text": "your",
+          "startSec": 13.68,
+          "endSec": 13.76
+        },
+        {
+          "text": "own",
+          "startSec": 13.84,
+          "endSec": 13.92
+        },
+        {
+          "text": "game's",
+          "startSec": 14,
+          "endSec": 14.24
+        },
+        {
+          "text": "reviews.",
+          "startSec": 14.48,
+          "endSec": 15.12
+        },
+        {
+          "text": "The",
+          "startSec": 15.16,
+          "endSec": 15.2
+        },
+        {
+          "text": "install",
+          "startSec": 15.4,
+          "endSec": 15.6
+        },
+        {
+          "text": "link",
+          "startSec": 15.68,
+          "endSec": 15.92
+        },
+        {
+          "text": "is",
+          "startSec": 16,
+          "endSec": 16.08
+        },
+        {
+          "text": "in",
+          "startSec": 16.12,
+          "endSec": 16.16
+        },
+        {
+          "text": "the",
+          "startSec": 16.24,
+          "endSec": 16.28
+        },
+        {
+          "text": "description.",
+          "startSec": 16.32,
+          "endSec": 17.12
+        }
+      ]
+    }
+  ]
+}

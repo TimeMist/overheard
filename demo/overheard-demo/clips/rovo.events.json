@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "clip": "rovo.mp4",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "durationSec": 19.3,
+  "events": [
+    {
+      "type": "click",
+      "atMs": 3226,
+      "x": 1701,
+      "y": 986,
+      "label": "chat box",
+      "selector": "[data-testid=\"chat-input-wrapper\"]"
+    },
+    {
+      "type": "type",
+      "atMs": 5617,
+      "text": "Is the train crash known?",
+      "label": "question"
+    },
+    {
+      "type": "key",
+      "atMs": 5664,
+      "key": "Enter",
+      "label": "send"
+    }
+  ]
+}

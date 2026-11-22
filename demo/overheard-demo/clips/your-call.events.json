@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "clip": "your-call.mp4",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "durationSec": 11.1,
+  "events": [
+    {
+      "type": "click",
+      "atMs": 296,
+      "x": 1077,
+      "y": 539,
+      "label": "ticket picker",
+      "selector": "text=/^HOLC-2: Crash when a parcel/"
+    },
+    {
+      "type": "key",
+      "atMs": 5453,
+      "key": "Escape",
+      "label": "close"
+    }
+  ]
+}

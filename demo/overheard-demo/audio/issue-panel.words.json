@@ -1,0 +1,213 @@
+{
+  "text": "[warmly] Developers get the other side. On any ticket, the Player reports panel shows how many players hit this problem... and what they said. Three reviews. All negative. On a ticket marked done. [pause] That's the context a developer needs to reopen it.",
+  "voice": "eRP4lt8urq24DVJq1sTT",
+  "model": "eleven_v4",
+  "provider": "elevenlabs",
+  "timestamps": [
+    {
+      "text": "Developers",
+      "startSec": 0.08,
+      "endSec": 0.72
+    },
+    {
+      "text": "get",
+      "startSec": 0.88,
+      "endSec": 1.04
+    },
+    {
+      "text": "the",
+      "startSec": 1.12,
+      "endSec": 1.2
+    },
+    {
+      "text": "other",
+      "startSec": 1.28,
+      "endSec": 1.44
+    },
+    {
+      "text": "side.",
+      "startSec": 1.52,
+      "endSec": 2.16
+    },
+    {
+      "text": "On",
+      "startSec": 2.4,
+      "endSec": 2.56
+    },
+    {
+      "text": "any",
+      "startSec": 2.64,
+      "endSec": 2.8
+    },
+    {
+      "text": "ticket,",
+      "startSec": 2.88,
+      "endSec": 3.4
+    },
+    {
+      "text": "the",
+      "startSec": 3.52,
+      "endSec": 3.6
+    },
+    {
+      "text": "Player",
+      "startSec": 3.68,
+      "endSec": 3.92
+    },
+    {
+      "text": "reports",
+      "startSec": 4,
+      "endSec": 4.4
+    },
+    {
+      "text": "panel",
+      "startSec": 4.48,
+      "endSec": 4.8
+    },
+    {
+      "text": "shows",
+      "startSec": 4.88,
+      "endSec": 5.12
+    },
+    {
+      "text": "how",
+      "startSec": 5.2,
+      "endSec": 5.36
+    },
+    {
+      "text": "many",
+      "startSec": 5.44,
+      "endSec": 5.6
+    },
+    {
+      "text": "players",
+      "startSec": 5.68,
+      "endSec": 6
+    },
+    {
+      "text": "hit",
+      "startSec": 6.08,
+      "endSec": 6.24
+    },
+    {
+      "text": "this",
+      "startSec": 6.36,
+      "endSec": 6.48
+    },
+    {
+      "text": "problem...",
+      "startSec": 6.88,
+      "endSec": 7.32
+    },
+    {
+      "text": "and",
+      "startSec": 7.36,
+      "endSec": 7.6
+    },
+    {
+      "text": "what",
+      "startSec": 7.68,
+      "endSec": 7.76
+    },
+    {
+      "text": "they",
+      "startSec": 7.84,
+      "endSec": 7.92
+    },
+    {
+      "text": "said.",
+      "startSec": 8,
+      "endSec": 8.72
+    },
+    {
+      "text": "Three",
+      "startSec": 8.84,
+      "endSec": 8.96
+    },
+    {
+      "text": "reviews.",
+      "startSec": 9.04,
+      "endSec": 10
+    },
+    {
+      "text": "All",
+      "startSec": 10.12,
+      "endSec": 10.24
+    },
+    {
+      "text": "negative.",
+      "startSec": 10.32,
+      "endSec": 11.2
+    },
+    {
+      "text": "On",
+      "startSec": 11.24,
+      "endSec": 11.28
+    },
+    {
+      "text": "a",
+      "startSec": 11.36,
+      "endSec": 11.4
+    },
+    {
+      "text": "ticket",
+      "startSec": 11.44,
+      "endSec": 11.76
+    },
+    {
+      "text": "marked",
+      "startSec": 11.84,
+      "endSec": 12.16
+    },
+    {
+      "text": "done.",
+      "startSec": 12.4,
+      "endSec": 13.28
+    },
+    {
+      "text": "That's",
+      "startSec": 13.72,
+      "endSec": 13.92
+    },
+    {
+      "text": "the",
+      "startSec": 14,
+      "endSec": 14.08
+    },
+    {
+      "text": "context",
+      "startSec": 14.32,
+      "endSec": 14.56
+    },
+    {
+      "text": "a",
+      "startSec": 14.6,
+      "endSec": 14.64
+    },
+    {
+      "text": "developer",
+      "startSec": 14.88,
+      "endSec": 15.12
+    },
+    {
+      "text": "needs",
+      "startSec": 15.28,
+      "endSec": 15.6
+    },
+    {
+      "text": "to",
+      "startSec": 15.64,
+      "endSec": 15.68
+    },
+    {
+      "text": "reopen",
+      "startSec": 15.76,
+      "endSec": 16.16
+    },
+    {
+      "text": "it.",
+      "startSec": 16.24,
+      "endSec": 16.64
+    }
+  ]
+}

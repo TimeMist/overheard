@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "id": "rovo",
+  "target": "web",
+  "url": "https://one-atlas-twto.atlassian.net/browse/HOLC-5",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "setup": [
+    {
+      "type": "wait",
+      "selector": "role=button[name=\"Expand sidebar\"]",
+      "label": "sidebar collapsed"
+    },
+    {
+      "type": "wait",
+      "selector": "text=\"3 player reviews mention this\"",
+      "label": "panel loaded"
+    },
+    {
+      "type": "hover",
+      "selectors": [
+        "text=\"Steps to reproduce\""
+      ],
+      "label": "ticket description"
+    },
+    {
+      "type": "scroll",
+      "dy": 520,
+      "label": "to panel"
+    },
+    {
+      "type": "click",
+      "selectors": [
+        "role=button[name=\"Ask Rovo\"]"
+      ],
+      "label": "Ask Rovo",
+      "dwellMs": 2500
+    },
+    {
+      "type": "click",
+      "point": [
+        1591,
+        78
+      ],
+      "label": "agent picker",
+      "dwellMs": 800
+    },
+    {
+      "type": "type",
+      "text": "Overheard",
+      "selectors": [
+        "role=textbox[name=\"Search agents\"]"
+      ],
+      "label": "search agents",
+      "dwellMs": 1500
+    },
+    {
+      "type": "click",
+      "point": [
+        1613,
+        226
+      ],
+      "label": "Overheard agent",
+      "dwellMs": 2500
+    }
+  ],
+  "steps": [
+    {
+      "type": "dwell",
+      "ms": 2500
+    },
+    {
+      "type": "click",
+      "selectors": [
+        "[data-testid=\"chat-input-wrapper\"]"
+      ],
+      "label": "chat box"
+    },
+    {
+      "type": "type",
+      "text": "Is the train crash known?",
+      "label": "question"
+    },
+    {
+      "type": "key",
+      "key": "Enter",
+      "label": "send"
+    },
+    {
+      "type": "wait",
+      "ms": 11000,
+      "label": "agent answers"
+    },
+    {
+      "type": "dwell",
+      "ms": 2000
+    }
+  ]
+}

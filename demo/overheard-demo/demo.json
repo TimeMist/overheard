@@ -1,0 +1,222 @@
+{
+  "version": 1,
+  "slug": "overheard-demo",
+  "product": {
+    "name": "Overheard",
+    "tagline": "What players say, matched to what your team knows",
+    "audience": "Game studios' community managers and developers using Jira",
+    "valueProps": [
+      "Every player problem matched to its Jira ticket",
+      "Replies built only from Jira facts",
+      "Player impact inside each ticket"
+    ]
+  },
+  "brand": {
+    "colors": {
+      "primary": "#5B8DEF",
+      "bg": "#0B0D12",
+      "text": "#FFFFFF"
+    },
+    "logo": null,
+    "font": "Inter"
+  },
+  "format": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "model": "eleven_v4",
+    "voiceId": "eRP4lt8urq24DVJq1sTT",
+    "voiceName": "Filipe Alves",
+    "designPrompt": null,
+    "languageCode": "en",
+    "speed": 0.95
+  },
+  "presenter": {
+    "mode": "none",
+    "description": "",
+    "characterImage": null,
+    "engine": "fal-ai/kling-video/ai-avatar/v2/standard"
+  },
+  "music": {
+    "enabled": false,
+    "bed": null,
+    "duckDb": -14
+  },
+  "captions": {
+    "enabled": true,
+    "style": "clean"
+  },
+  "pacing": {
+    "breathSec": 0.45
+  },
+  "cover": null,
+  "timeline": [
+    {
+      "id": "hook",
+      "narration": "[reading aloud, a little fed up] \"The falling parcel bug is back.\" [pause] [thoughtful] You run the community. Is it back? Was it ever fixed? [pause] The answer is in Jira. [wryly] But you can't search Jira for a review.",
+      "note": "Hook (0:00–0:15). Screen: a single negative review, large: \"The falling parcel bug is back.\"",
+      "kind": "card",
+      "title": "“The falling parcel bug is back.”",
+      "subtitle": "A player review of Hollow Courier, a made-up game",
+      "audio": "audio/hook.mp3",
+      "words": "audio/hook.words.json",
+      "narrationSec": 11.28,
+      "durationSec": 11.73
+    },
+    {
+      "id": "what-it-does",
+      "narration": "[warmly] Overheard is a Jira app. It reads a game's Steam reviews, groups the problems players describe, and matches each one to a ticket in your Jira space. [pause] This is Hollow Courier... a made-up co-op game, with twenty reviews.",
+      "note": "What Overheard does (0:15–0:35). Screen: the Overheard page, scroll slowly from \"1. Choose a game\" down to the problems table.",
+      "kind": "demo",
+      "target": "web",
+      "audio": "audio/what-it-does.mp3",
+      "words": "audio/what-it-does.words.json",
+      "narrationSec": 15.04,
+      "durationSec": 15.49,
+      "actions": "actions/what-it-does.json",
+      "video": "clips/what-it-does.mp4",
+      "events": "clips/what-it-does.events.json"
+    },
+    {
+      "id": "in-beta",
+      "narration": "Three players say the game crashes when a parcel lands on a train. Overheard found the ticket. It's done, and its fix version is a beta. So the status is: In beta. [pause] And here's a reply you can post. It names the beta, and its release date. [confident] Those come from Jira, not from the AI. So the reply can't promise something Jira doesn't say.",
+      "note": "A fix players can get today (0:35–1:05). Screen: zoom on the train crash row: quotes, HOLC-2, the **In beta** status, the suggested reply.",
+      "kind": "demo",
+      "target": "web",
+      "audio": "audio/in-beta.mp3",
+      "words": "audio/in-beta.words.json",
+      "narrationSec": 23.44,
+      "durationSec": 23.89,
+      "actions": "actions/in-beta.json",
+      "video": "clips/in-beta.mp4",
+      "events": "clips/in-beta.events.json"
+    },
+    {
+      "id": "regression",
+      "narration": "Now, that first review. [pause] Jira says the parcel bug was fixed in one point one. Players say it's back. [concerned] So Overheard flags a possible regression. The reply admits it was meant to be fixed, and says you're looking into it. [pause] That's a message for the team... before it's a message for players.",
+      "note": "The regression (1:05–1:30). Screen: the parcel row: **Regression?** in red, then the reply.",
+      "kind": "demo",
+      "target": "web",
+      "audio": "audio/regression.mp3",
+      "words": "audio/regression.words.json",
+      "narrationSec": 19.68,
+      "durationSec": 20.13,
+      "actions": "actions/regression.json",
+      "video": "clips/regression.mp4",
+      "events": "clips/regression.events.json"
+    },
+    {
+      "id": "file-bug",
+      "narration": "Voice chat drops for controller players. [curious] Nobody has filed it. [pause] One click files it as a bug, with the player quotes already in it. The status changes from New, to Known. And the reply changes with it. [confident] Every status here comes from Jira. So when Jira changes, the answers do too.",
+      "note": "Something nobody filed (1:30–2:00). Screen: the voice chat row, status **New**, select **File as bug**. Then open the new ticket and show the description: review count and quotes.",
+      "kind": "demo",
+      "target": "web",
+      "audio": "audio/file-bug.mp3",
+      "words": "audio/file-bug.words.json",
+      "narrationSec": 18.88,
+      "durationSec": 19.33,
+      "actions": "actions/file-bug.json",
+      "video": "clips/file-bug.mp4",
+      "events": "clips/file-bug.events.json"
+    },
+    {
+      "id": "issue-panel",
+      "narration": "[warmly] Developers get the other side. On any ticket, the Player reports panel shows how many players hit this problem... and what they said. Three reviews. All negative. On a ticket marked done. [pause] That's the context a developer needs to reopen it.",
+      "note": "Inside the ticket (2:00–2:25). Screen: open HOLC-5, scroll to the **Player reports** panel.",
+      "kind": "demo",
+      "target": "web",
+      "audio": "audio/issue-panel.mp3",
+      "words": "audio/issue-panel.words.json",
+      "narrationSec": 16.56,
+      "durationSec": 17.01,
+      "actions": "actions/issue-panel.json",
+      "video": "clips/issue-panel.mp4",
+      "events": "clips/issue-panel.events.json"
+    },
+    {
+      "id": "rovo",
+      "narration": "And anyone can just ask. The Overheard agent in Rovo answers from the same data. [curious] Is the train crash known? [pause] Yes. It's in beta. Here's the ticket, and here's the reply. Ask about something players never mentioned... and it says so. [firmly] It doesn't invent an answer.",
+      "note": "Ask in plain words (2:25–2:50). Screen: **Ask Rovo**, pick the Overheard agent, type \"Is the train crash known?\" Show the answer.",
+      "kind": "demo",
+      "target": "web",
+      "audio": "audio/rovo.mp3",
+      "words": "audio/rovo.words.json",
+      "narrationSec": 18.48,
+      "durationSec": 18.93,
+      "actions": "actions/rovo.json",
+      "video": "clips/rovo.mp4",
+      "events": "clips/rovo.events.json"
+    },
+    {
+      "id": "story-close",
+      "narration": "[warmly] Overheard. What players say, matched to what your team knows. [pause] So every reply is true... and every ticket knows who it hurts.",
+      "note": "Close of the story (2:50–3:00). Screen: back to the problems table.",
+      "kind": "card",
+      "title": "Overheard",
+      "subtitle": "What players say, matched to what your team knows",
+      "audio": "audio/story-close.mp3",
+      "words": "audio/story-close.words.json",
+      "narrationSec": 9.76,
+      "durationSec": 10.21
+    },
+    {
+      "id": "how-it-works",
+      "narration": "Under the hood, it runs entirely on Atlassian Forge. Every hour, it reads new and updated reviews from Steam's public review feed. No key, no login, and no player IDs are stored. [pause] That connector is the only part that knows about Steam... so other review sites, like app stores, could plug in the same way. [pause] Forge LLMs pull out each problem, group similar ones, and match them to tickets. [pause] Then plain code decides the status, and writes the reply, from the ticket's status, versions and release dates. When a match is unsure, Overheard says: possible match, check it. And it drafts nothing.",
+      "note": "How it works (3:00–3:30). Screen: a simple diagram: Steam reviews → Forge LLMs (extract, group, match) → statuses and replies in code → page, panel, Rovo agent.",
+      "kind": "card",
+      "title": "How it works",
+      "subtitle": "Review connector → Forge LLMs: extract, group, match → status and reply in code → page, panel, Rovo",
+      "audio": "audio/how-it-works.mp3",
+      "words": "audio/how-it-works.words.json",
+      "narrationSec": 41.04,
+      "durationSec": 41.49,
+      "animation": "how-it-works"
+    },
+    {
+      "id": "results",
+      "narration": "We tested it on three made-up games, each with a backlog full of decoy tickets. [pause] It read fifty-nine of sixty reviews correctly. It grouped fifty-two of fifty-three problems correctly. [proudly] And it matched all eighteen groups to the right ticket... or to none.",
+      "note": "Does it work? (3:30–3:50). Screen: a card with three numbers: 59 of 60 reviews read correctly, 52 of 53 problems grouped correctly, 18 of 18 matched correctly, across three demo games.",
+      "kind": "card",
+      "title": "Tested on three made-up games",
+      "subtitle": "59 of 60 reviews read · 52 of 53 problems grouped · 18 of 18 matched",
+      "audio": "audio/results.mp3",
+      "words": "audio/results.words.json",
+      "narrationSec": 17.6,
+      "durationSec": 18.05,
+      "animation": "results"
+    },
+    {
+      "id": "your-call",
+      "narration": "You stay in charge. Link a group to a different ticket, or clear it. [reassuring] Overheard keeps your choice, and never posts anything for you.",
+      "note": "Your call (3:50–4:00). Screen: the ticket picker on a row, linking a group by hand, then \"(linked by you)\".",
+      "kind": "demo",
+      "target": "web",
+      "audio": "audio/your-call.mp3",
+      "words": "audio/your-call.words.json",
+      "narrationSec": 8.88,
+      "durationSec": 9.33,
+      "actions": "actions/your-call.json",
+      "video": "clips/your-call.mp4",
+      "events": "clips/your-call.events.json"
+    },
+    {
+      "id": "outro",
+      "narration": "[warmly] Overheard. Games are just the start. Any team with public reviews, from mobile apps to hardware, has the same gap between what customers say and what Jira knows. [pause] Try it on a demo game, or point it at your own game's reviews. The install link is in the description.",
+      "note": "Close (4:00–4:10). Screen: end card: Overheard, \"What players say, matched to what your team knows\", \"Built on Atlassian Forge for Codegeist 2026\".",
+      "kind": "card",
+      "title": "Overheard",
+      "subtitle": "Built on Atlassian Forge for Codegeist 2026",
+      "cta": "Install link in the description",
+      "audio": "audio/outro.mp3",
+      "words": "audio/outro.words.json",
+      "narrationSec": 17.04,
+      "durationSec": 17.49
+    }
+  ],
+  "transitions": [],
+  "style": "explainer",
+  "targetLengthSec": 250
+}

@@ -1,0 +1,158 @@
+{
+  "text": "[reading aloud, a little fed up] \"The falling parcel bug is back.\" [pause] [thoughtful] You run the community. Is it back? Was it ever fixed? [pause] The answer is in Jira. [wryly] But you can't search Jira for a review.",
+  "voice": "eRP4lt8urq24DVJq1sTT",
+  "model": "eleven_v4",
+  "provider": "elevenlabs",
+  "timestamps": [
+    {
+      "text": "\"The",
+      "startSec": 0.227,
+      "endSec": 0.24
+    },
+    {
+      "text": "falling",
+      "startSec": 0.32,
+      "endSec": 0.64
+    },
+    {
+      "text": "parcel",
+      "startSec": 0.8,
+      "endSec": 1.2
+    },
+    {
+      "text": "bug",
+      "startSec": 1.28,
+      "endSec": 1.44
+    },
+    {
+      "text": "is",
+      "startSec": 1.52,
+      "endSec": 1.76
+    },
+    {
+      "text": "back.\"",
+      "startSec": 1.96,
+      "endSec": 2.28
+    },
+    {
+      "text": "You",
+      "startSec": 3.2,
+      "endSec": 3.36
+    },
+    {
+      "text": "run",
+      "startSec": 3.44,
+      "endSec": 3.52
+    },
+    {
+      "text": "the",
+      "startSec": 3.6,
+      "endSec": 3.68
+    },
+    {
+      "text": "community.",
+      "startSec": 4.16,
+      "endSec": 4.68
+    },
+    {
+      "text": "Is",
+      "startSec": 4.72,
+      "endSec": 4.8
+    },
+    {
+      "text": "it",
+      "startSec": 4.88,
+      "endSec": 4.96
+    },
+    {
+      "text": "back?",
+      "startSec": 5.04,
+      "endSec": 5.56
+    },
+    {
+      "text": "Was",
+      "startSec": 5.76,
+      "endSec": 5.84
+    },
+    {
+      "text": "it",
+      "startSec": 5.92,
+      "endSec": 5.96
+    },
+    {
+      "text": "ever",
+      "startSec": 6,
+      "endSec": 6.24
+    },
+    {
+      "text": "fixed?",
+      "startSec": 6.32,
+      "endSec": 6.96
+    },
+    {
+      "text": "The",
+      "startSec": 7.408,
+      "endSec": 7.44
+    },
+    {
+      "text": "answer",
+      "startSec": 7.52,
+      "endSec": 7.76
+    },
+    {
+      "text": "is",
+      "startSec": 7.84,
+      "endSec": 7.92
+    },
+    {
+      "text": "in",
+      "startSec": 8,
+      "endSec": 8.08
+    },
+    {
+      "text": "Jira.",
+      "startSec": 8.16,
+      "endSec": 8.88
+    },
+    {
+      "text": "But",
+      "startSec": 8.96,
+      "endSec": 9.12
+    },
+    {
+      "text": "you",
+      "startSec": 9.2,
+      "endSec": 9.28
+    },
+    {
+      "text": "can't",
+      "startSec": 9.36,
+      "endSec": 9.6
+    },
+    {
+      "text": "search",
+      "startSec": 9.76,
+      "endSec": 9.92
+    },
+    {
+      "text": "Jira",
+      "startSec": 10,
+      "endSec": 10.32
+    },
+    {
+      "text": "for",
+      "startSec": 10.4,
+      "endSec": 10.48
+    },
+    {
+      "text": "a",
+      "startSec": 10.56,
+      "endSec": 10.64
+    },
+    {
+      "text": "review.",
+      "startSec": 10.72,
+      "endSec": 11.36
+    }
+  ]
+}

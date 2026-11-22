@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "clip": "what-it-does.mp4",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "durationSec": 15.2,
+  "events": [
+    {
+      "type": "hover",
+      "atMs": 2978,
+      "x": 665,
+      "y": 361,
+      "label": "what players say"
+    },
+    {
+      "type": "hover",
+      "atMs": 4694,
+      "x": 241,
+      "y": 361,
+      "label": "grouped problems"
+    },
+    {
+      "type": "hover",
+      "atMs": 6562,
+      "x": 1093,
+      "y": 361,
+      "label": "matched tickets"
+    },
+    {
+      "type": "highlight",
+      "atMs": 10355,
+      "x": 304,
+      "y": 172,
+      "width": 528,
+      "height": 17,
+      "label": "the demo game"
+    },
+    {
+      "type": "hover",
+      "atMs": 12212,
+      "x": 135,
+      "y": 258,
+      "label": "summary tiles"
+    }
+  ]
+}

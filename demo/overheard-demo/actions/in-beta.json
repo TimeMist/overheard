@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "id": "in-beta",
+  "target": "web",
+  "url": "https://one-atlas-twto.atlassian.net/jira/apps/203d734a-f2ca-48a7-b22f-f7b9d6e12be4/0ae4e132-f0a2-4937-bd08-fed4ebdb53ee",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "setup": [
+    {
+      "type": "wait",
+      "selector": "role=button[name=\"Expand sidebar\"]",
+      "label": "sidebar collapsed"
+    },
+    {
+      "type": "wait",
+      "selector": "text=\"Status and suggested reply\"",
+      "label": "page loaded"
+    },
+    {
+      "type": "wait",
+      "ms": 3500,
+      "label": "settle"
+    }
+  ],
+  "steps": [
+    {
+      "type": "hover",
+      "selectors": [
+        "text=/don.t drop packages on the moving trains/"
+      ],
+      "label": "crash quotes"
+    },
+    {
+      "type": "highlight",
+      "selectors": [
+        "role=link[name=\"HOLC-2\"]"
+      ],
+      "label": "ticket HOLC-2",
+      "ms": 1600
+    },
+    {
+      "type": "highlight",
+      "selectors": [
+        "text=\"In beta\""
+      ],
+      "label": "In beta status",
+      "ms": 2200
+    },
+    {
+      "type": "highlight",
+      "selectors": [
+        "text=/A fix is available now on the beta branch/"
+      ],
+      "label": "suggested reply",
+      "ms": 4500
+    },
+    {
+      "type": "dwell",
+      "ms": 1000
+    }
+  ]
+}

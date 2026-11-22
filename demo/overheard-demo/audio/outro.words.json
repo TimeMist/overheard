@@ -1,0 +1,253 @@
+{
+  "text": "[warmly] Overheard. Games are just the start. Any team with public reviews, from mobile apps to hardware, has the same gap between what customers say and what Jira knows. [pause] Try it on a demo game, or point it at your own game's reviews. The install link is in the description.",
+  "voice": "eRP4lt8urq24DVJq1sTT",
+  "model": "eleven_v4",
+  "provider": "elevenlabs",
+  "timestamps": [
+    {
+      "text": "Overheard.",
+      "startSec": 0.336,
+      "endSec": 1.04
+    },
+    {
+      "text": "Games",
+      "startSec": 1.28,
+      "endSec": 1.6
+    },
+    {
+      "text": "are",
+      "startSec": 1.72,
+      "endSec": 1.84
+    },
+    {
+      "text": "just",
+      "startSec": 1.92,
+      "endSec": 2.16
+    },
+    {
+      "text": "the",
+      "startSec": 2.24,
+      "endSec": 2.32
+    },
+    {
+      "text": "start.",
+      "startSec": 2.56,
+      "endSec": 3.04
+    },
+    {
+      "text": "Any",
+      "startSec": 3.28,
+      "endSec": 3.52
+    },
+    {
+      "text": "team",
+      "startSec": 3.6,
+      "endSec": 3.76
+    },
+    {
+      "text": "with",
+      "startSec": 3.84,
+      "endSec": 4
+    },
+    {
+      "text": "public",
+      "startSec": 4.08,
+      "endSec": 4.32
+    },
+    {
+      "text": "reviews,",
+      "startSec": 4.4,
+      "endSec": 5.04
+    },
+    {
+      "text": "from",
+      "startSec": 5.16,
+      "endSec": 5.28
+    },
+    {
+      "text": "mobile",
+      "startSec": 5.36,
+      "endSec": 5.68
+    },
+    {
+      "text": "apps",
+      "startSec": 5.76,
+      "endSec": 6
+    },
+    {
+      "text": "to",
+      "startSec": 6.08,
+      "endSec": 6.16
+    },
+    {
+      "text": "hardware,",
+      "startSec": 6.4,
+      "endSec": 6.96
+    },
+    {
+      "text": "has",
+      "startSec": 7.04,
+      "endSec": 7.12
+    },
+    {
+      "text": "the",
+      "startSec": 7.2,
+      "endSec": 7.36
+    },
+    {
+      "text": "same",
+      "startSec": 7.44,
+      "endSec": 7.68
+    },
+    {
+      "text": "gap",
+      "startSec": 7.76,
+      "endSec": 8
+    },
+    {
+      "text": "between",
+      "startSec": 8.16,
+      "endSec": 8.32
+    },
+    {
+      "text": "what",
+      "startSec": 8.4,
+      "endSec": 8.48
+    },
+    {
+      "text": "customers",
+      "startSec": 8.56,
+      "endSec": 9.04
+    },
+    {
+      "text": "say",
+      "startSec": 9.12,
+      "endSec": 9.52
+    },
+    {
+      "text": "and",
+      "startSec": 9.6,
+      "endSec": 9.68
+    },
+    {
+      "text": "what",
+      "startSec": 9.76,
+      "endSec": 9.84
+    },
+    {
+      "text": "Jira",
+      "startSec": 9.92,
+      "endSec": 10.24
+    },
+    {
+      "text": "knows.",
+      "startSec": 10.36,
+      "endSec": 10.864
+    },
+    {
+      "text": "Try",
+      "startSec": 11.52,
+      "endSec": 11.68
+    },
+    {
+      "text": "it",
+      "startSec": 11.72,
+      "endSec": 11.76
+    },
+    {
+      "text": "on",
+      "startSec": 11.84,
+      "endSec": 11.92
+    },
+    {
+      "text": "a",
+      "startSec": 11.96,
+      "endSec": 12
+    },
+    {
+      "text": "demo",
+      "startSec": 12.08,
+      "endSec": 12.32
+    },
+    {
+      "text": "game,",
+      "startSec": 12.4,
+      "endSec": 12.88
+    },
+    {
+      "text": "or",
+      "startSec": 13,
+      "endSec": 13.12
+    },
+    {
+      "text": "point",
+      "startSec": 13.2,
+      "endSec": 13.36
+    },
+    {
+      "text": "it",
+      "startSec": 13.44,
+      "endSec": 13.52
+    },
+    {
+      "text": "at",
+      "startSec": 13.56,
+      "endSec": 13.6
+    },
+    {
+      "text": "your",
+      "startSec": 13.68,
+      "endSec": 13.76
+    },
+    {
+      "text": "own",
+      "startSec": 13.84,
+      "endSec": 13.92
+    },
+    {
+      "text": "game's",
+      "startSec": 14,
+      "endSec": 14.24
+    },
+    {
+      "text": "reviews.",
+      "startSec": 14.48,
+      "endSec": 15.12
+    },
+    {
+      "text": "The",
+      "startSec": 15.16,
+      "endSec": 15.2
+    },
+    {
+      "text": "install",
+      "startSec": 15.4,
+      "endSec": 15.6
+    },
+    {
+      "text": "link",
+      "startSec": 15.68,
+      "endSec": 15.92
+    },
+    {
+      "text": "is",
+      "startSec": 16,
+      "endSec": 16.08
+    },
+    {
+      "text": "in",
+      "startSec": 16.12,
+      "endSec": 16.16
+    },
+    {
+      "text": "the",
+      "startSec": 16.24,
+      "endSec": 16.28
+    },
+    {
+      "text": "description.",
+      "startSec": 16.32,
+      "endSec": 17.12
+    }
+  ]
+}

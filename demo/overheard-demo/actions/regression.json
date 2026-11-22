@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "id": "regression",
+  "target": "web",
+  "url": "https://one-atlas-twto.atlassian.net/jira/apps/203d734a-f2ca-48a7-b22f-f7b9d6e12be4/0ae4e132-f0a2-4937-bd08-fed4ebdb53ee",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "setup": [
+    {
+      "type": "wait",
+      "selector": "role=button[name=\"Expand sidebar\"]",
+      "label": "sidebar collapsed"
+    },
+    {
+      "type": "wait",
+      "selector": "text=\"Status and suggested reply\"",
+      "label": "page loaded"
+    },
+    {
+      "type": "wait",
+      "ms": 3500,
+      "label": "settle"
+    }
+  ],
+  "steps": [
+    {
+      "type": "highlight",
+      "selectors": [
+        "text=\"“The falling parcel bug is back.”\""
+      ],
+      "label": "the review",
+      "ms": 1600
+    },
+    {
+      "type": "highlight",
+      "selectors": [
+        "role=link[name=\"HOLC-5\"]"
+      ],
+      "label": "ticket HOLC-5",
+      "ms": 1600
+    },
+    {
+      "type": "highlight",
+      "selectors": [
+        "text=\"Regression?\""
+      ],
+      "label": "possible regression",
+      "ms": 2200
+    },
+    {
+      "type": "highlight",
+      "selectors": [
+        "text=/We fixed this in 1.1, so it shouldn.t/"
+      ],
+      "label": "suggested reply",
+      "ms": 4500
+    },
+    {
+      "type": "dwell",
+      "ms": 1000
+    }
+  ]
+}

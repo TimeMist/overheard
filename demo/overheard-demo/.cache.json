@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "entries": {
+    "1419114810a2a425f171288f4170b6d5": {
+      "output": "audio/hook.mp3",
+      "bytes": 160121,
+      "kind": "tts",
+      "model": "eleven_multilingual_v2"
+    },
+    "3be5e2e689beec41008ac01e460a199e": {
+      "output": "audio/hook.mp3",
+      "bytes": 158031,
+      "kind": "tts",
+      "model": "eleven_multilingual_v2"
+    },
+    "372f493c7abb7d788711746a276745e6": {
+      "output": "audio/hook.mp3",
+      "bytes": 181437,
+      "kind": "tts",
+      "model": "eleven_v4"
+    },
+    "779ed7cf834302010ec3bc448deaa759": {
+      "output": "audio/what-it-does.mp3",
+      "bytes": 241623,
+      "kind": "tts",
+      "model": "eleven_v4"
+    },
+    "9446e2268d5d357b88c2cf79c2ef848f": {
+      "output": "audio/in-beta.mp3",
+      "bytes": 376206,
+      "kind": "tts",
+      "model": "eleven_v4"
+    },
+    "0116631e2585a0c16abbe5799bfe3fce": {
+      "output": "audio/regression.mp3",
+      "bytes": 316020,
+      "kind": "tts",
+      "model": "eleven_v4"
+    },
+    "7b20063e075881944152d4b581cd8d26": {
+      "output": "audio/file-bug.mp3",
+      "bytes": 303063,
+      "kind": "tts",
+      "model": "eleven_v4"
+    },
+    "eb3b7f4d45b70b88d72b2af2845863d1": {
+      "output": "audio/issue-panel.mp3",
+      "bytes": 265865,
+      "kind": "tts",
+      "model": "eleven_v4"
+    },
+    "a744986b1614f77b52a300c03505e5e8": {
+      "output": "audio/rovo.mp3",
+      "bytes": 296794,
+      "kind": "tts",
+      "model": "eleven_v4"
+    },
+    "ec85a7f3db1f0a96107199152507a853": {
+      "output": "audio/story-close.mp3",
+      "bytes": 157195,
+      "kind": "tts",
+      "model": "eleven_v4"
+    },
+    "1b64df266225ff2f6c271ba1a05bc7dd": {
+      "output": "audio/how-it-works.mp3",
+      "bytes": 418420,
+      "kind": "tts",
+      "model": "eleven_v4"
+    },
+    "67c289618fcb360138c9b327d9c539e5": {
+      "output": "audio/results.mp3",
+      "bytes": 282583,
+      "kind": "tts",
+      "model": "eleven_v4"
+    },
+    "47c36a8372864d4d28588efd6c801d3d": {
+      "output": "audio/your-call.mp3",
+      "bytes": 142985,
+      "kind": "tts",
+      "model": "eleven_v4"
+    },
+    "08e15a5b8dc6a5ea6472ead1bfe6c025": {
+      "output": "audio/outro.mp3",
+      "bytes": 114981,
+      "kind": "tts",
+      "model": "eleven_v4"
+    },
+    "fb9b3a9f91799a31008e3fdb5ffb322b": {
+      "output": "audio/how-it-works.mp3",
+      "bytes": 657910,
+      "kind": "tts",
+      "model": "eleven_v4"
+    },
+    "fac32350b94a22407bdc54352d79f9dc": {
+      "output": "audio/outro.mp3",
+      "bytes": 273806,
+      "kind": "tts",
+      "model": "eleven_v4"
+    }
+  }
+}

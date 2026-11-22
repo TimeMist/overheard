@@ -58,6 +58,7 @@ async function runIngest() {
   await migrate();
   const source = await getSetting('steamAppId');
   if (!source) return { ingested: 0, reason: 'No Steam app ID set yet' };
+  await setSetting('lastCheckedAt', Math.floor(Date.now() / 1000));
   let reviews;
   if (isDemo(source)) {
     // Dated once, when the demo is loaded: re-dating every hour would drift reviews past the Jira release dates.
@@ -102,6 +103,9 @@ resolver.define('getState', async () => {
     extracting: Number(await getSetting('extractLockUntil')) > Date.now(),
     tokensToday: usage.input + usage.output,
     tokenCap: DAILY_TOKEN_CAP,
+    lastCheckedAt: Number(await getSetting('lastCheckedAt')) || null,
+    // A demo's reviews are dated once, when it's loaded.
+    loadedAt: isDemo(source) ? Number(await getSetting('lastUpdatedAt')) || null : null,
   };
 });
 
@@ -113,6 +117,7 @@ resolver.define('setAppId', async ({ payload }) => {
   const previous = await getSetting('steamAppId');
   if (appId !== previous) {
     await setSetting('lastUpdatedAt', 0); // new game: start fresh
+    await setSetting('lastCheckedAt', 0);
     if (demo) await deleteAppData(DEMO_APP_ID); // one demo game at a time
   }
   await setSetting('steamAppId', appId);

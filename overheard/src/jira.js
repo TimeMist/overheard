@@ -14,6 +14,36 @@ const post = (path, body, what) => jira(path, {
   body: JSON.stringify(body),
 }).then((r) => json(r, what));
 
+const put = (path, body, what) => jira(path, {
+  method: 'PUT',
+  headers: { Accept: 'application/json', 'Content-Type': 'application/json' },
+  body: JSON.stringify(body),
+}).then((r) => json(r, what));
+
+const para = (text) => ({ type: 'paragraph', content: [{ type: 'text', text }] });
+const heading = (text) => ({ type: 'heading', attrs: { level: 3 }, content: [{ type: 'text', text }] });
+const list = (type, items) => ({ type, content: items.map((t) => ({ type: 'listItem', content: [para(t)] })) });
+
+// Our own demo ticket text to ADF: "## " headings, "- " bullets, "1. " steps, blank lines between paragraphs.
+export function textToAdf(text) {
+  const content = [];
+  let lines = [];
+  let kind = null;
+  const flush = () => {
+    if (kind === 'p') content.push(para(lines.join(' ')));
+    else if (kind) content.push(list(kind, lines));
+    lines = []; kind = null;
+  };
+  for (const line of String(text).split('\n')) {
+    const k = line.startsWith('## ') ? 'h' : /^- /.test(line) ? 'bulletList' : /^\d+\. /.test(line) ? 'orderedList' : line.trim() ? 'p' : null;
+    if (k !== kind || k === 'h') flush();
+    if (k === 'h') content.push(heading(line.slice(3)));
+    else if (k) { kind = k; lines.push(k === 'p' ? line.trim() : line.replace(/^(- |\d+\. )/, '')); }
+  }
+  flush();
+  return { type: 'doc', version: 1, content };
+}
+
 export async function listProjects() {
   const data = await json(await jira(route`/rest/api/3/project/search?maxResults=100&orderBy=name`), 'project list');
   return (data.values ?? []).map((p) => ({ id: p.id, key: p.key, name: p.name }));
@@ -78,9 +108,13 @@ export async function loadDemoBacklog(project, demo, now = Date.now()) {
         issuetype: { id: typeId(t.type) },
         labels: ['overheard-demo'],
         fixVersions: t.fixVersions.map((name) => ({ id: versionIds.get(name) })),
+        ...(t.description ? { description: textToAdf(t.description) } : {}),
       } }, `create ${t.summary}`);
       key = res.key;
       created += 1;
+    } else if (t.description) {
+      // Tickets from an older load had no description.
+      await put(route`/rest/api/3/issue/${key}`, { fields: { description: textToAdf(t.description) } }, `describe ${key}`);
     }
     if (t.done && !bySummary.get(t.summary)?.done) {
       const { transitions } = await json(await jira(route`/rest/api/3/issue/${key}/transitions`), 'transitions');
@@ -94,17 +128,18 @@ export async function loadDemoBacklog(project, demo, now = Date.now()) {
 // Jira description (Atlassian Document Format) for a bug filed from a group of player reviews.
 // Quotes are player text: inserted as plain text nodes only, never as markup.
 export function bugDescription(group, game) {
-  const p = (text) => ({ type: 'paragraph', content: [{ type: 'text', text }] });
   const quotes = (group.quotes ?? []).slice(0, 5);
   return {
     type: 'doc',
     version: 1,
     content: [
-      p(`Reported by players in ${group.reviews} review${group.reviews === 1 ? '' : 's'} of ${game}, ${group.negative} of them negative. Filed from Overheard.`),
-      ...(quotes.length ? [{
-        type: 'bulletList',
-        content: quotes.map((q) => ({ type: 'listItem', content: [p(`“${q}”`)] })),
-      }] : []),
+      para(`Reported by players in ${group.reviews} review${group.reviews === 1 ? '' : 's'} of ${game}, ${group.negative} of them negative. Filed from Overheard.`),
+      ...(quotes.length ? [heading('What players say'), list('bulletList', quotes.map((q) => `“${q}”`))] : []),
+      heading('Next steps'),
+      list('orderedList', [
+        'Reproduce the problem and add steps, expected and actual results.',
+        'Set a fix version when it is scheduled. Overheard uses it to tell players when the fix ships.',
+      ]),
     ],
   };
 }

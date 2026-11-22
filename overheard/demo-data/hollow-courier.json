@@ -6,50 +6,343 @@
     "projectKey": "HOLC"
   },
   "versions": [
-    { "name": "1.0", "released": true, "releasedDaysAgo": 75 },
-    { "name": "1.1", "released": true, "releasedDaysAgo": 40 },
-    { "name": "1.2", "released": true, "releasedDaysAgo": 6 },
-    { "name": "1.3-beta", "released": true, "releasedDaysAgo": 3 },
-    { "name": "1.3", "released": false }
+    {
+      "name": "1.0",
+      "released": true,
+      "releasedDaysAgo": 75
+    },
+    {
+      "name": "1.1",
+      "released": true,
+      "releasedDaysAgo": 40
+    },
+    {
+      "name": "1.2",
+      "released": true,
+      "releasedDaysAgo": 6
+    },
+    {
+      "name": "1.3-beta",
+      "released": true,
+      "releasedDaysAgo": 3
+    },
+    {
+      "name": "1.3",
+      "released": false
+    }
   ],
   "tickets": [
-    { "key": "HOLC-301", "type": "Bug", "summary": "Clients disconnect when the host changes level", "done": true, "fixVersions": ["1.2"] },
-    { "key": "HOLC-318", "type": "Bug", "summary": "Crash when a parcel lands on a moving train", "done": true, "fixVersions": ["1.3-beta"] },
-    { "key": "HOLC-325", "type": "Story", "summary": "Solo mode difficulty scaling", "done": false, "fixVersions": ["1.3"] },
-    { "key": "HOLC-290", "type": "Bug", "summary": "Input lag in four-player matches", "done": false, "fixVersions": [] },
-    { "key": "HOLC-266", "type": "Bug", "summary": "Parcels fall through collapsing floors", "done": true, "fixVersions": ["1.1"] },
-    { "key": "HOLC-280", "type": "Story", "summary": "Rooftop zipline route in the Old Quarter", "done": true, "fixVersions": ["1.1"] },
-    { "key": "HOLC-295", "type": "Bug", "summary": "Courier outfits reset after closing the game", "done": false, "fixVersions": ["1.3"] },
-    { "key": "HOLC-298", "type": "Task", "summary": "Add cross-play invites", "done": true, "fixVersions": ["1.2"] },
-    { "key": "HOLC-305", "type": "Bug", "summary": "Delivery timer pauses incorrectly in menus", "done": false, "fixVersions": [] },
-    { "key": "HOLC-322", "type": "Story", "summary": "Weekly courier contracts", "done": false, "fixVersions": ["1.3"] }
+    {
+      "key": "HOLC-301",
+      "type": "Bug",
+      "summary": "Clients disconnect when the host changes level",
+      "done": true,
+      "fixVersions": [
+        "1.2"
+      ],
+      "description": "When the host moves the party to a new district, clients sometimes drop back to the main menu with \"Connection to host lost\". Seen in roughly 1 in 6 level changes in 4-player sessions, rarely with 2 players.\n\n## Steps to reproduce\n1. Host a 4-player session (any region).\n2. Finish a delivery route and vote to travel to the Docks.\n3. Watch the clients during the loading screen.\n\n## Expected\nAll clients load into the new district with the host.\n\n## Actual\nOne or more clients time out during the load and return to the main menu. Their parcels are lost.\n\n## Notes\nThe level transition RPC is sent before the clients finish unloading the old scene, so the handshake times out on slower machines. Fix: wait for every client's unload acknowledgement before starting the transition, with a 20-second timeout."
+    },
+    {
+      "key": "HOLC-318",
+      "type": "Bug",
+      "summary": "Crash when a parcel lands on a moving train",
+      "done": true,
+      "fixVersions": [
+        "1.3-beta"
+      ],
+      "description": "The game crashes to desktop when a parcel lands on a train carriage while the train is moving. Affects every platform. Crash reports point to the physics step.\n\n## Steps to reproduce\n1. Start any route in the Rail Yards.\n2. Wait for a train to pass.\n3. Throw a parcel so it lands on the roof of a moving carriage.\n\n## Expected\nThe parcel rides the carriage, or slides off.\n\n## Actual\nCrash to desktop within a second. The whole party disconnects.\n\n## Notes\nThe parcel gets re-parented to the carriage while the carriage is being moved by the spline system, and the physics body is used after it's freed. Fixed by deferring the re-parent to the end of the frame. In 1.3-beta; please check the crash dashboard before promoting to 1.3."
+    },
+    {
+      "key": "HOLC-325",
+      "type": "Story",
+      "summary": "Solo mode difficulty scaling",
+      "done": false,
+      "fixVersions": [
+        "1.3"
+      ],
+      "description": "As a solo player, I want the city to scale to one courier, so that a solo run is as fair as a co-op run.\n\n## Background\nRoutes are tuned for 2 to 4 couriers. Solo players hit the same parcel counts and timers, and solo completion of the Docks is 18% against 61% in co-op.\n\n## Acceptance criteria\n- Parcel count, timers and hazard frequency scale with party size (1 to 4).\n- Solo values are set from playtest data, aiming for a 50 to 60% Docks completion rate.\n- Scaling updates when a player joins or leaves mid-route.\n- The difficulty shown in the lobby reflects the party size.\n\n## Out of scope\nNew solo-only content."
+    },
+    {
+      "key": "HOLC-290",
+      "type": "Bug",
+      "summary": "Input lag in four-player matches",
+      "done": false,
+      "fixVersions": [],
+      "description": "Four-player matches have noticeable input lag for clients, about 150 to 250 ms between pressing a button and the courier reacting. Two-player matches feel fine.\n\n## Steps to reproduce\n1. Start a 4-player session, with the host on a mid-range PC.\n2. As a client, sprint and jump repeatedly.\n\n## Expected\nMovement responds within one or two frames, as in a 2-player session.\n\n## Actual\nVisible delay, worst during busy scenes with many parcels in flight.\n\n## Notes\nThe host's network tick drops from 30 to about 12 Hz with 4 players, because every parcel's physics state is replicated each tick. Investigating client-side prediction for movement, and sending parcel state only when it changes. Not yet scheduled."
+    },
+    {
+      "key": "HOLC-266",
+      "type": "Bug",
+      "summary": "Parcels fall through collapsing floors",
+      "done": true,
+      "fixVersions": [
+        "1.1"
+      ],
+      "description": "Parcels fall through the floor when a building collapses, and are lost under the map.\n\n## Steps to reproduce\n1. Start the Old Quarter route.\n2. Carry a parcel into a building marked as unstable.\n3. Trigger the collapse and drop the parcel during it.\n\n## Expected\nThe parcel lands on the rubble and can be picked up.\n\n## Actual\nThe parcel falls through the floor and the delivery fails.\n\n## Notes\nThe floor collider is removed one frame before the rubble collider is added. Fixed in 1.1 by spawning the rubble collider before removing the floor. Added a regression test in the collapse test scene."
+    },
+    {
+      "key": "HOLC-280",
+      "type": "Story",
+      "summary": "Rooftop zipline route in the Old Quarter",
+      "done": true,
+      "fixVersions": [
+        "1.1"
+      ],
+      "description": "As a courier, I want a rooftop zipline through the Old Quarter, so that I have a faster, riskier route between the market and the clock tower.\n\n## Acceptance criteria\n- Zipline from the market roof to the clock tower, about 120 m.\n- Parcels can be carried on the zipline; fragile parcels take damage on a hard landing.\n- Up to two couriers can ride at once.\n- Shown on the map once discovered.\n\n## Design notes\nMockups and timings are in the level design doc for the Old Quarter."
+    },
+    {
+      "key": "HOLC-295",
+      "type": "Bug",
+      "summary": "Courier outfits reset after closing the game",
+      "done": false,
+      "fixVersions": [
+        "1.3"
+      ],
+      "description": "Outfit and colour choices reset to the default courier after the game is closed and reopened.\n\n## Steps to reproduce\n1. Change outfit and colours in the Locker.\n2. Play a route, then quit to desktop.\n3. Reopen the game.\n\n## Expected\nThe chosen outfit is still selected.\n\n## Actual\nThe default outfit is selected. Unlocked items are still owned.\n\n## Notes\nThe selection is only saved when leaving the Locker through the Back button, not when the game quits. Save on every change instead. Planned for 1.3."
+    },
+    {
+      "key": "HOLC-298",
+      "type": "Task",
+      "summary": "Add cross-play invites",
+      "done": true,
+      "fixVersions": [
+        "1.2"
+      ],
+      "description": "Let players invite friends on other platforms to a session.\n\n## Tasks\n- Add a cross-play friend code to the profile screen.\n- Join by code from the main menu.\n- Show the friend's platform icon in the lobby.\n- Keep voice chat working across platforms (tested in the 1.2 test pass).\n\n## Done when\nA PC player and a console player can join each other's sessions by code. Shipped in 1.2."
+    },
+    {
+      "key": "HOLC-305",
+      "type": "Bug",
+      "summary": "Delivery timer pauses incorrectly in menus",
+      "done": false,
+      "fixVersions": [],
+      "description": "The delivery timer pauses when any player opens a menu, including the pause menu in online games, where the game doesn't actually pause.\n\n## Steps to reproduce\n1. Start an online route with 2 players.\n2. As a client, open the pause menu during a timed delivery.\n\n## Expected\nIn online games the timer keeps running. Only solo games pause.\n\n## Actual\nThe timer pauses for everyone while that menu is open, which players use to extend deliveries.\n\n## Notes\nThe timer listens for the local pause event without checking the session type. Low priority; not scheduled."
+    },
+    {
+      "key": "HOLC-322",
+      "type": "Story",
+      "summary": "Weekly courier contracts",
+      "done": false,
+      "fixVersions": [
+        "1.3"
+      ],
+      "description": "As a returning player, I want weekly courier contracts, so that I have a reason to come back each week.\n\n## Acceptance criteria\n- Three contracts a week, the same for every player, reset on Monday 00:00 UTC.\n- Each contract is a route with a modifier, for example \"no sprinting\" or \"double parcels\".\n- Completing a contract awards a cosmetic token.\n- Contract progress is shown on the main menu.\n\n## Open questions\n- Do contracts need a leaderboard? Decide after the 1.3 beta feedback."
+    }
   ],
   "reviews": [
-    { "id": "holc-r01", "votedUp": false, "daysAgo": 12, "playtimeMin": 1100, "text": "Every time the host moves us to the next district, my friends get kicked back to the menu.", "expect": { "ticket": "HOLC-301", "status": "fixed" } },
-    { "id": "holc-r02", "votedUp": false, "daysAgo": 19, "playtimeMin": 600, "text": "Multiplayer is broken. People drop out whenever the level changes.", "expect": { "ticket": "HOLC-301", "status": "fixed" } },
-    { "id": "holc-r03", "votedUp": true, "daysAgo": 8, "playtimeMin": 1900, "text": "Chaotic fun with friends, if you can survive the disconnects between levels.", "expect": { "ticket": "HOLC-301", "status": "fixed" } },
-
-    { "id": "holc-r04", "votedUp": false, "daysAgo": 4, "playtimeMin": 450, "text": "Threw a parcel onto a train and the whole game crashed for all four of us.", "expect": { "ticket": "HOLC-318", "status": "in_beta" } },
-    { "id": "holc-r05", "votedUp": false, "daysAgo": 9, "playtimeMin": 300, "text": "Crash on the train level. Every single time.", "expect": { "ticket": "HOLC-318", "status": "in_beta" } },
-    { "id": "holc-r06", "votedUp": true, "daysAgo": 2, "playtimeMin": 1500, "text": "Good game, but don't drop packages on the moving trains or it crashes.", "expect": { "ticket": "HOLC-318", "status": "in_beta" } },
-
-    { "id": "holc-r07", "votedUp": false, "daysAgo": 5, "playtimeMin": 900, "text": "Solo is way too hard. The timers are clearly built for four players.", "expect": { "ticket": "HOLC-325", "status": "planned" } },
-    { "id": "holc-r08", "votedUp": false, "daysAgo": 12, "playtimeMin": 700, "text": "Don't buy this to play alone. You can't finish deliveries in time.", "expect": { "ticket": "HOLC-325", "status": "planned" } },
-    { "id": "holc-r09", "votedUp": true, "daysAgo": 15, "playtimeMin": 1300, "text": "Great with friends, frustrating solo.", "expect": { "ticket": "HOLC-325", "status": "planned" } },
-
-    { "id": "holc-r10", "votedUp": false, "daysAgo": 3, "playtimeMin": 1000, "text": "Four-player games have noticeable input lag. Jumps happen half a second late.", "expect": { "ticket": "HOLC-290", "status": "known" } },
-    { "id": "holc-r11", "votedUp": true, "daysAgo": 17, "playtimeMin": 800, "text": "Fun, but controls feel sluggish with a full lobby.", "expect": { "ticket": "HOLC-290", "status": "known" } },
-    { "id": "holc-r12", "votedUp": false, "daysAgo": 23, "playtimeMin": 200, "text": "Laggy.", "expect": { "ticket": "HOLC-290", "status": "known" } },
-
-    { "id": "holc-r13", "votedUp": false, "daysAgo": 5, "playtimeMin": 1400, "text": "Parcels are falling through the floor again when buildings collapse. I thought 1.1 fixed this.", "expect": { "ticket": "HOLC-266", "status": "regression?" } },
-    { "id": "holc-r14", "votedUp": false, "daysAgo": 10, "playtimeMin": 650, "text": "Lost three deliveries because the package clipped through the ground.", "expect": { "ticket": "HOLC-266", "status": "regression?" } },
-    { "id": "holc-r15", "votedUp": false, "daysAgo": 2, "playtimeMin": 2000, "text": "The falling parcel bug is back.", "expect": { "ticket": "HOLC-266", "status": "regression?" } },
-
-    { "id": "holc-r16", "votedUp": false, "daysAgo": 3, "playtimeMin": 550, "text": "Voice chat cuts out for anyone on a controller since the update.", "expect": { "ticket": null, "status": "new" } },
-    { "id": "holc-r17", "votedUp": false, "daysAgo": 2, "playtimeMin": 900, "text": "My friend on a gamepad can't hear us any more after 1.2.", "expect": { "ticket": null, "status": "new" } },
-    { "id": "holc-r18", "votedUp": true, "daysAgo": 1, "playtimeMin": 1600, "text": "Still fun, but voice chat dropping for controller players is a pain.", "expect": { "ticket": null, "status": "new" } },
-
-    { "id": "holc-r19", "votedUp": true, "daysAgo": 7, "playtimeMin": 2800, "text": "Funniest co-op game we've played this year. Constant screaming.", "expect": null },
-    { "id": "holc-r20", "votedUp": false, "daysAgo": 14, "playtimeMin": 60, "text": "Not my thing.", "expect": null }
+    {
+      "id": "holc-r01",
+      "votedUp": false,
+      "daysAgo": 12,
+      "playtimeMin": 1100,
+      "text": "Every time the host moves us to the next district, my friends get kicked back to the menu.",
+      "expect": {
+        "ticket": "HOLC-301",
+        "status": "fixed"
+      }
+    },
+    {
+      "id": "holc-r02",
+      "votedUp": false,
+      "daysAgo": 19,
+      "playtimeMin": 600,
+      "text": "Multiplayer is broken. People drop out whenever the level changes.",
+      "expect": {
+        "ticket": "HOLC-301",
+        "status": "fixed"
+      }
+    },
+    {
+      "id": "holc-r03",
+      "votedUp": true,
+      "daysAgo": 8,
+      "playtimeMin": 1900,
+      "text": "Chaotic fun with friends, if you can survive the disconnects between levels.",
+      "expect": {
+        "ticket": "HOLC-301",
+        "status": "fixed"
+      }
+    },
+    {
+      "id": "holc-r04",
+      "votedUp": false,
+      "daysAgo": 4,
+      "playtimeMin": 450,
+      "text": "Threw a parcel onto a train and the whole game crashed for all four of us.",
+      "expect": {
+        "ticket": "HOLC-318",
+        "status": "in_beta"
+      }
+    },
+    {
+      "id": "holc-r05",
+      "votedUp": false,
+      "daysAgo": 9,
+      "playtimeMin": 300,
+      "text": "Crash on the train level. Every single time.",
+      "expect": {
+        "ticket": "HOLC-318",
+        "status": "in_beta"
+      }
+    },
+    {
+      "id": "holc-r06",
+      "votedUp": true,
+      "daysAgo": 2,
+      "playtimeMin": 1500,
+      "text": "Good game, but don't drop packages on the moving trains or it crashes.",
+      "expect": {
+        "ticket": "HOLC-318",
+        "status": "in_beta"
+      }
+    },
+    {
+      "id": "holc-r07",
+      "votedUp": false,
+      "daysAgo": 5,
+      "playtimeMin": 900,
+      "text": "Solo is way too hard. The timers are clearly built for four players.",
+      "expect": {
+        "ticket": "HOLC-325",
+        "status": "planned"
+      }
+    },
+    {
+      "id": "holc-r08",
+      "votedUp": false,
+      "daysAgo": 12,
+      "playtimeMin": 700,
+      "text": "Don't buy this to play alone. You can't finish deliveries in time.",
+      "expect": {
+        "ticket": "HOLC-325",
+        "status": "planned"
+      }
+    },
+    {
+      "id": "holc-r09",
+      "votedUp": true,
+      "daysAgo": 15,
+      "playtimeMin": 1300,
+      "text": "Great with friends, frustrating solo.",
+      "expect": {
+        "ticket": "HOLC-325",
+        "status": "planned"
+      }
+    },
+    {
+      "id": "holc-r10",
+      "votedUp": false,
+      "daysAgo": 3,
+      "playtimeMin": 1000,
+      "text": "Four-player games have noticeable input lag. Jumps happen half a second late.",
+      "expect": {
+        "ticket": "HOLC-290",
+        "status": "known"
+      }
+    },
+    {
+      "id": "holc-r11",
+      "votedUp": true,
+      "daysAgo": 17,
+      "playtimeMin": 800,
+      "text": "Fun, but controls feel sluggish with a full lobby.",
+      "expect": {
+        "ticket": "HOLC-290",
+        "status": "known"
+      }
+    },
+    {
+      "id": "holc-r12",
+      "votedUp": false,
+      "daysAgo": 23,
+      "playtimeMin": 200,
+      "text": "Laggy.",
+      "expect": {
+        "ticket": "HOLC-290",
+        "status": "known"
+      }
+    },
+    {
+      "id": "holc-r13",
+      "votedUp": false,
+      "daysAgo": 5,
+      "playtimeMin": 1400,
+      "text": "Parcels are falling through the floor again when buildings collapse. I thought 1.1 fixed this.",
+      "expect": {
+        "ticket": "HOLC-266",
+        "status": "regression?"
+      }
+    },
+    {
+      "id": "holc-r14",
+      "votedUp": false,
+      "daysAgo": 10,
+      "playtimeMin": 650,
+      "text": "Lost three deliveries because the package clipped through the ground.",
+      "expect": {
+        "ticket": "HOLC-266",
+        "status": "regression?"
+      }
+    },
+    {
+      "id": "holc-r15",
+      "votedUp": false,
+      "daysAgo": 2,
+      "playtimeMin": 2000,
+      "text": "The falling parcel bug is back.",
+      "expect": {
+        "ticket": "HOLC-266",
+        "status": "regression?"
+      }
+    },
+    {
+      "id": "holc-r16",
+      "votedUp": false,
+      "daysAgo": 3,
+      "playtimeMin": 550,
+      "text": "Voice chat cuts out for anyone on a controller since the update.",
+      "expect": {
+        "ticket": null,
+        "status": "new"
+      }
+    },
+    {
+      "id": "holc-r17",
+      "votedUp": false,
+      "daysAgo": 2,
+      "playtimeMin": 900,
+      "text": "My friend on a gamepad can't hear us any more after 1.2.",
+      "expect": {
+        "ticket": null,
+        "status": "new"
+      }
+    },
+    {
+      "id": "holc-r18",
+      "votedUp": true,
+      "daysAgo": 1,
+      "playtimeMin": 1600,
+      "text": "Still fun, but voice chat dropping for controller players is a pain.",
+      "expect": {
+        "ticket": null,
+        "status": "new"
+      }
+    },
+    {
+      "id": "holc-r19",
+      "votedUp": true,
+      "daysAgo": 7,
+      "playtimeMin": 2800,
+      "text": "Funniest co-op game we've played this year. Constant screaming.",
+      "expect": null
+    },
+    {
+      "id": "holc-r20",
+      "votedUp": false,
+      "daysAgo": 14,
+      "playtimeMin": 60,
+      "text": "Not my thing.",
+      "expect": null
+    }
   ]
 }

@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import ForgeReconciler, { Button, DynamicTable, Heading, Inline, Label, Link, Lozenge, Modal, ModalBody, ModalFooter, ModalHeader, ModalTitle, ModalTransition, SectionMessage, Select, Spinner, Stack, Strong, Text, Textfield } from '@forge/react';
+import ForgeReconciler, { Box, Button, DynamicTable, Heading, Inline, Label, Link, Lozenge, Modal, ModalBody, ModalFooter, ModalHeader, ModalTitle, ModalTransition, SectionMessage, Select, Spinner, Stack, Strong, Tab, TabList, TabPanel, Tabs, Text, Textfield, xcss } from '@forge/react';
 import { invoke } from '@forge/bridge';
 import { STATUS, errorText } from './status-lozenges';
 
@@ -10,14 +10,33 @@ const head = { cells: [
   { key: 'date', content: 'Updated' },
 ] };
 
-// Widths are percentages; five columns keep the table readable at normal Jira widths.
+// Widths are percentages. Status sits on top of the reply, so it lines up with the other columns.
 const clusterHead = { cells: [
-  { key: 'title', content: 'Problem', width: 20 },
-  { key: 'quote', content: 'What players say', width: 20 },
-  { key: 'ticket', content: 'Jira ticket', width: 20 },
-  { key: 'status', content: 'Status', width: 16 },
-  { key: 'reply', content: 'Suggested reply', width: 24 },
+  { key: 'title', content: 'Problem', width: 22 },
+  { key: 'quote', content: 'What players say', width: 24 },
+  { key: 'ticket', content: 'Jira ticket', width: 22 },
+  { key: 'reply', content: 'Status and suggested reply', width: 32 },
 ] };
+
+const tile = (backgroundColor) => xcss({ backgroundColor, padding: 'space.200', borderRadius: 'border.radius.200', minWidth: '150px' });
+const TILE = { neutral: tile('color.background.neutral'), danger: tile('color.background.danger'), warning: tile('color.background.warning'), success: tile('color.background.success') };
+const panel = xcss({ paddingBlock: 'space.200', width: '100%' });
+const Tile = ({ value, label, tone }) => (
+  <Box xcss={TILE[tone]}>
+    <Stack space="space.050">
+      <Heading as="h2">{String(value)}</Heading>
+      <Text>{label}</Text>
+    </Stack>
+  </Box>
+);
+
+const ago = (sec) => {
+  const min = Math.round((Date.now() / 1000 - sec) / 60);
+  if (min < 1) return 'just now';
+  if (min < 60) return `${min} minute${min === 1 ? '' : 's'} ago`;
+  const h = Math.round(min / 60);
+  return h < 24 ? `${h} hour${h === 1 ? '' : 's'} ago` : dateOf(sec);
+};
 
 
 const dateOf = (sec) => new Date(Number(sec) * 1000).toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
@@ -114,8 +133,12 @@ const App = () => {
           )}
         </Stack>
       ) },
-      { key: 'status', content: STATUS[c.status] ? <Lozenge appearance={STATUS[c.status][0]}>{STATUS[c.status][1]}</Lozenge> : <Text>Pick a Jira space</Text> },
-      { key: 'reply', content: <Text>{c.reply ?? (c.status === 'possible' || c.status === 'caused' ? 'Check the match before replying.' : '—')}</Text> },
+      { key: 'reply', content: (
+        <Stack space="space.075">
+          <Inline>{STATUS[c.status] ? <Lozenge appearance={STATUS[c.status][0]} isBold>{STATUS[c.status][1]}</Lozenge> : <Text>Pick a Jira space</Text>}</Inline>
+          <Text>{c.reply ?? (c.status === 'possible' || c.status === 'caused' ? 'Check the match before replying.' : '')}</Text>
+        </Stack>
+      ) },
     ],
   }));
   const pending = p.done < p.total || (state?.unclustered ?? 0) > 0 || (state?.unmatched ?? 0) > 0;
@@ -130,10 +153,57 @@ const App = () => {
     ],
   }));
 
+  const clusters = state?.clusters ?? [];
+  const count = (...st) => clusters.filter((c) => st.includes(c.status)).length;
+  const ready = Boolean(state?.appId && state?.project);
+  const source = !state?.appId ? 'No game chosen yet'
+    : [demo ? `${demo.name} (demo game)` : `Steam app ${state.appId}`,
+      `${p.total} review${p.total === 1 ? '' : 's'}`,
+      demo ? (state.loadedAt ? `demo reviews loaded ${dateOf(state.loadedAt)}` : 'demo reviews not loaded yet')
+        : (state.lastCheckedAt ? `last checked ${ago(state.lastCheckedAt)}, then every hour` : 'not checked yet'),
+    ].join(' · ');
+
   return (
     <Stack space="space.200">
       {message && <SectionMessage appearance={message.appearance}><Text>{message.text}</Text></SectionMessage>}
       <Text>Overheard reads a game's Steam reviews, groups the problems players describe, and matches each one to a ticket in your Jira space.</Text>
+      {state && (
+        <Inline space="space.100" alignBlock="center" shouldWrap>
+          {state.extracting && <Spinner size="small" label="Processing reviews" />}
+          <Text><Strong>{source}</Strong>{state.extracting ? ` · processing ${p.done} of ${p.total}` : ''}</Text>
+          <Button appearance="subtle" spacing="compact" onClick={() => run(async () => {})} isDisabled={busy}>Refresh</Button>
+        </Inline>
+      )}
+      {clusters.length > 0 && state?.project && (
+        <Inline space="space.150" shouldWrap>
+          <Tile value={clusters.length} label="problems players report" tone="neutral" />
+          <Tile value={count('regression?', 'caused')} label="possible regressions" tone={count('regression?', 'caused') ? 'danger' : 'neutral'} />
+          <Tile value={count('new')} label="not in Jira yet" tone={count('new') ? 'warning' : 'neutral'} />
+          <Tile value={count('fixed', 'in_beta')} label="with a fix players can get" tone={count('fixed', 'in_beta') ? 'success' : 'neutral'} />
+        </Inline>
+      )}
+      {state && (
+      <Tabs id="overheard-tabs" defaultSelected={ready ? 0 : 2}>
+        <TabList>
+          <Tab>Player problems</Tab>
+          <Tab>Reviews</Tab>
+          <Tab>Setup</Tab>
+        </TabList>
+        <TabPanel>
+          <Box xcss={panel}>
+            {clusterRows.length > 0
+              ? <DynamicTable head={clusterHead} rows={clusterRows} isLoading={busy} isFixedSize />
+              : <Text>{ready ? 'No problems grouped yet. They appear here once the reviews are processed.' : 'Choose a game and a Jira space in Setup to see what players report.'}</Text>}
+          </Box>
+        </TabPanel>
+        <TabPanel>
+          <Box xcss={panel}>
+            <DynamicTable head={head} rows={rows} rowsPerPage={10} isLoading={busy} emptyView="No reviews yet. Choose a demo game, or enter a Steam app ID and fetch its reviews." />
+          </Box>
+        </TabPanel>
+        <TabPanel>
+          <Box xcss={panel}>
+          <Stack space="space.200">
       <Heading as="h3">1. Choose a game</Heading>
       <Inline space="space.100" alignBlock="center" shouldWrap>
         <Text>Try a demo game:</Text>
@@ -148,6 +218,7 @@ const App = () => {
           <Button onClick={save} isDisabled={busy}>Save</Button>
           <Button appearance="primary" onClick={fetchNow} isDisabled={busy || !state?.appId}>Fetch reviews now</Button>
         </Inline>
+        <Text>Overheard checks Steam for new and updated reviews every hour. The first fetch reads the last 30 days.</Text>
       </Stack>
       <Heading as="h3">2. Choose the Jira space with the game's backlog</Heading>
       <Stack space="space.050">
@@ -157,25 +228,25 @@ const App = () => {
             onChange={(o) => o && setProject(o.value)} isDisabled={busy} placeholder="Pick a space" />
           {demo && state?.project && <Button onClick={loadBacklog} isDisabled={busy}>{`Load ${demo.name} backlog into ${state.project}`}</Button>}
         </Inline>
-        {demo && state?.project && !(state.clusters ?? []).some((c) => c.ticket) && <Text>{`A demo game needs its backlog: loading it creates 10 tickets in ${state.project}.`}</Text>}
-        {projects.length === 0 && state && <Text>No Jira spaces found. Create a Software space, then reload this page.</Text>}
+        {demo && state?.project && !clusters.some((c) => c.ticket) && <Text>{`A demo game needs its backlog: loading it creates 10 tickets in ${state.project}.`}</Text>}
+        {projects.length === 0 && <Text>No Jira spaces found. Create a Software space, then reload this page.</Text>}
       </Stack>
       {state?.appId && (
         <Stack space="space.050">
-        <Inline space="space.100" alignBlock="center" shouldWrap>
-          {state.extracting && <Spinner size="small" label="Processing reviews" />}
-          <Text>{`${demo ? `Demo game: ${demo.name}. ` : ''}${state.extracting ? 'Processing: issues' : 'Issues'} extracted for ${p.done} of ${p.total} reviews${state.unclustered ? `, ${state.unclustered} waiting to be grouped` : ''}.`}</Text>
-        </Inline>
+        <Heading as="h3">Processing</Heading>
+        <Text>{`Issues extracted for ${p.done} of ${p.total} reviews${state.unclustered ? `, ${state.unclustered} waiting to be grouped` : ''}.`}</Text>
         <Text>{`AI usage today: ${state.tokensToday.toLocaleString()} of ${state.tokenCap.toLocaleString()} tokens.`}</Text>
         <Inline space="space.100" alignBlock="center" shouldWrap>
           <Button onClick={extractNow} isDisabled={busy || state.extracting || !pending}>Process now</Button>
-          <Button appearance="subtle" onClick={() => setConfirmRegroup(true)} isDisabled={busy || state.extracting || !(state.clusters ?? []).length}>Regroup</Button>
-          <Button appearance="subtle" onClick={() => run(async () => {})} isDisabled={busy}>Refresh</Button>
+          <Button appearance="subtle" onClick={() => setConfirmRegroup(true)} isDisabled={busy || state.extracting || !clusters.length}>Regroup</Button>
         </Inline>
         </Stack>
       )}
-      {clusterRows.length > 0 && <DynamicTable caption="Top problems players report" head={clusterHead} rows={clusterRows} isLoading={busy} isFixedSize />}
-      <DynamicTable caption="Latest reviews" head={head} rows={rows} rowsPerPage={10} isLoading={!state || busy} emptyView="No reviews yet. Choose a demo game, or enter a Steam app ID and fetch its reviews." />
+          </Stack>
+          </Box>
+        </TabPanel>
+      </Tabs>
+      )}
       <ModalTransition>
         {confirmRegroup && (
           <Modal onClose={() => setConfirmRegroup(false)}>

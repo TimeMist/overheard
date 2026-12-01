@@ -55,6 +55,18 @@
   "cover": null,
   "timeline": [
     {
+      "id": "title",
+      "kind": "card",
+      "title": "Overheard",
+      "titleSize": 150,
+      "subtitle": "What players say, matched to what your team knows.",
+      "narration": "",
+      "note": "Opening title, silent, about 3 seconds.",
+      "durationSec": 3,
+      "fadeOutSec": 0.4,
+      "subtitleSize": 44
+    },
+    {
       "id": "hook",
       "narration": "[reading aloud, a little fed up] \"The falling parcel bug is back.\" [pause] [thoughtful] You run the community. Is it back? Was it ever fixed? [pause] The answer is in Jira. [wryly] But you can't search Jira for a review.",
       "note": "Hook (0:00–0:15). Screen: a single negative review, large: \"The falling parcel bug is back.\"",

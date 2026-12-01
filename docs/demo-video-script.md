@@ -14,6 +14,8 @@
 
 ## Part 1: the story (0:00–3:00)
 
+The video opens on a silent 3-second title: "Overheard" and "What players say, matched to what your team knows." Times below don't count it.
+
 ### 1. Hook (0:00–0:15)
 **Screen:** a single negative review, large: "The falling parcel bug is back."
 **Narration (33 words):**

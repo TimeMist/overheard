@@ -11,7 +11,7 @@ import { typeScale } from "../theme.js";
  */
 export const Card = ({ scene, theme, band = null }) => {
   const frame = useCurrentFrame();
-  const { fps, width, height } = useVideoConfig();
+  const { fps, width, height, durationInFrames } = useVideoConfig();
   const scale = typeScale(width, height);
 
   const rise = (delayFrames) =>
@@ -20,6 +20,12 @@ export const Card = ({ scene, theme, band = null }) => {
   const titleIn = rise(0);
   const subIn = rise(Math.round(fps * 0.18));
   const ruleIn = rise(Math.round(fps * 0.32));
+
+  // scene.fadeOutSec clears the text before the cut, so it never overlaps the next card's.
+  const fadeOut = (scene.fadeOutSec || 0) * fps;
+  const out = fadeOut
+    ? interpolate(frame, [durationInFrames - 1 - fadeOut, durationInFrames - 1], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })
+    : 1;
 
   // Band mode (the dynamic style's `face-band` closer): the presenter owns the
   // top of the frame, so the card is a strip along the bottom — logo left of
@@ -100,7 +106,7 @@ export const Card = ({ scene, theme, band = null }) => {
       {scene.logo ? (
         <Img
           src={staticFile(scene.logo)}
-          style={{ width: Math.round(width * 0.09), marginBottom: 34, opacity: titleIn }}
+          style={{ width: Math.round(width * 0.09), marginBottom: 34, opacity: titleIn * out }}
         />
       ) : null}
 
@@ -108,7 +114,7 @@ export const Card = ({ scene, theme, band = null }) => {
         style={{
           font: `800 ${Math.round((scene.titleSize || 84) * scale)}px ${theme.font}`,
           color: theme.text,
-          opacity: titleIn,
+          opacity: titleIn * out,
           transform: `translateY(${interpolate(titleIn, [0, 1], [26, 0])}px)`,
           lineHeight: 1.12,
         }}
@@ -120,6 +126,7 @@ export const Card = ({ scene, theme, band = null }) => {
         style={{
           width: interpolate(ruleIn, [0, 1], [0, Math.round(width * 0.09)]),
           height: 5,
+          opacity: out,
           background: theme.primary,
           borderRadius: 3,
           margin: "30px 0",
@@ -129,9 +136,9 @@ export const Card = ({ scene, theme, band = null }) => {
       {scene.subtitle ? (
         <div
           style={{
-            font: `500 ${Math.round(38 * scale)}px ${theme.font}`,
+            font: `500 ${Math.round((scene.subtitleSize || 38) * scale)}px ${theme.font}`,
             color: theme.muted,
-            opacity: subIn,
+            opacity: subIn * out,
             transform: `translateY(${interpolate(subIn, [0, 1], [18, 0])}px)`,
             maxWidth: "70%",
           }}
@@ -149,7 +156,7 @@ export const Card = ({ scene, theme, band = null }) => {
             background: theme.primary,
             padding: "16px 40px",
             borderRadius: 14,
-            opacity: subIn,
+            opacity: subIn * out,
           }}
         >
           {scene.cta}
